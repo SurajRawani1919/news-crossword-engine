@@ -49,8 +49,8 @@ def run_training(rounds: int, submission: date, llm: LLM) -> list[dict[str, Any]
     if load_json(schedule_path)["player_fingerprint"] != player_fingerprint():
         raise PipelineError("The player changed since this run started. Players must stay fixed; use --fresh.")
 
-    with ThreadPoolExecutor(2) as pool:  # collecting news early does not touch the learning order
-        list(pool.map(lambda d: fetch_news(d, llm), dates))
+    for news_date in dates:  # collect first, so a news problem shows up before any round is played
+        fetch_news(news_date, llm)
 
     entries = load_log()
     for number in range(len(entries) + 1, rounds + 1):

@@ -12,9 +12,9 @@ from app.news.news_fetcher import Link
 # Sections whose category is certain. A None section needs a judgement from the headline.
 # Local-city, opinion, gallery and press-release sections are left out altogether.
 SECTIONS: dict[str, Category | None] = {
-    "sports": "sports", "sport": "sports", "entertainment": "entertainment", "business": "business",
-    "tech": "tech", "technology": "tech", "india": None, "nation": None, "world": None,
-    "lifestyle": None, "viral": None,
+    "sports": "sports", "sport": "sports", "cricket": "sports", "entertainment": "entertainment", "business": "business",
+    "tech": "tech", "technology": "tech", "india": None, "india-news": None, "world": None, "world-news": None,
+    "lifestyle": None, "trending": None,
 }
 
 

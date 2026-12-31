@@ -6,9 +6,12 @@ import random
 import pytest
 
 import app.learning.learning_repository as learning_repository
+import app.news.news_fetcher as news_fetcher
 import app.news.news_repository as news_repository
 import app.orchestration.pipeline as pipeline
 import app.orchestration.round_manager as round_manager
+import app.utils.retry as retry
+from app.config import load_settings
 from app.creator.candidate_ranker import Plan
 from app.creator.creator_agent import assemble
 from app.creator.crossword_builder import build_layout
@@ -43,6 +46,17 @@ def make_candidates(articles: list[Article]) -> list[Candidate]:
             in_headline=answer in article.title.upper(), clues={lv: f"Clue ({lv})" for lv in ("easy", "medium", "hard")},
             source=Source(title=article.title, url=article.url, published_date=article.published_date)))
     return out
+
+
+@pytest.fixture(autouse=True)
+def no_waiting(monkeypatch):
+    """Fresh site gates without pauses, and instant retries."""
+    news = load_settings()["news"]
+    monkeypatch.setitem(news, "seconds_between_requests", 0)
+    monkeypatch.setitem(news, "cooldown_seconds", 0)
+    monkeypatch.setattr(news_fetcher, "GATES", {})
+    monkeypatch.setattr(news_fetcher, "SITEMAPS", {})
+    monkeypatch.setattr(retry.time, "sleep", lambda seconds: None)
 
 
 @pytest.fixture

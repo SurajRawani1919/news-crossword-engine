@@ -19,7 +19,7 @@ def extract_article(html: str) -> dict[str, str] | None:
         for item in data if isinstance(data, list) else [data]:
             if isinstance(item, dict) and "NewsArticle" in str(item.get("@type")) and item.get("articleBody"):
                 return {
-                    "title": best_title(clean_text(item.get("headline") or ""), html),
+                    "title": best_title(drop_site_label(clean_text(item.get("headline") or "")), html),
                     "content": clean_text(item["articleBody"]),
                     "published_at": item.get("datePublished") or "",
                 }
@@ -29,9 +29,14 @@ def extract_article(html: str) -> dict[str, str] | None:
 def best_title(headline: str, html: str) -> str:
     """Some pages lose apostrophes in the headline field; og:title has the same words intact."""
     match = re.search(r'<meta[^>]*property="og:title"[^>]*content="([^"]*)"', html)
-    shown = clean_text(match.group(1)) if match else ""
+    shown = drop_site_label(clean_text(match.group(1))) if match else ""
     same = re.sub(r"\W", "", shown) == re.sub(r"\W", "", headline)
     return shown if shown and same else headline
+
+
+def drop_site_label(title: str) -> str:
+    """'Kohli wins it | Cricket' -> 'Kohli wins it'."""
+    return re.sub(r"\s+\|\s+[^|]{1,30}$", "", title)
 
 
 def clean_text(text: str) -> str:

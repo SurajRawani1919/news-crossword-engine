@@ -23,7 +23,7 @@ def test_publication_date_uses_indian_time():
 
 
 def test_extracts_and_cleans_article():
-    found = extract_article(page(title="A &amp; B", body="<p>Hello&nbsp;there</p>"))
+    found = extract_article(page(title="A &amp; B | Cricket", body="<p>Hello&nbsp;there</p>"))
     assert found == {"title": "A & B", "content": "Hello there", "published_at": "2026-12-20T10:00:00+05:30"}
     assert extract_article("<html>no data</html>") is None
     assert clean_text("a \n b") == "a b"
@@ -45,9 +45,11 @@ def test_long_text_is_cut_at_a_sentence():
     assert limit_length("One two. Three four. Five", 22) == "One two. Three four."
 
 
-def test_sitemap_links_have_sections():
-    links = parse_sitemap("<url><loc> https://x.in/sports/a-b-c </loc></url><loc>https://x.in/</loc>", "X")
-    assert [(link.section, link.slug) for link in links] == [("sports", "a b c")]
+def test_sitemap_links_have_sections_and_skip_other_days():
+    xml = """<url><loc> https://x.in/sports/a-b-101798736079531.html </loc><lastmod>2026-12-20T01:00:00+05:30</lastmod></url>
+             <url><loc>https://x.in/sports/late</loc><lastmod>2026-12-21T01:00:00+05:30</lastmod></url>
+             <url><loc>https://x.in/tech/undated</loc></url><url><loc>https://x.in/</loc></url>"""
+    assert [(k.section, k.slug) for k in parse_sitemap(xml, "X", "2026-12-20")] == [("sports", "a b"), ("tech", "undated")]
 
 
 def fetcher_for(handler):
@@ -72,11 +74,25 @@ def test_missing_day_raises_instead_of_using_another_day():
         fetcher_for(handler).list_links("2026-12-20")
 
 
+def test_stops_asking_a_site_that_keeps_refusing():
+    asked = []
+
+    def handler(request):
+        asked.append(request.url)
+        return httpx.Response(429)
+
+    fetcher = fetcher_for(handler)
+    for _ in range(3):
+        with pytest.raises(NewsError):
+            fetcher._get("https://x.in/a")
+    assert len(asked) == 3
+
+
 def test_edition_drops_wrong_dates_and_duplicates(workspace):
     topics = {"sports": "sports", "entertainment": "entertainment", "business": "business"}
     subjects = "alpha bravo carol delta eagle fjord".split()
-    urls = [f"https://www.freepressjournal.in/{t}/{s}" for t in topics for s in subjects]
-    urls += ["https://www.freepressjournal.in/sports/old", "https://www.freepressjournal.in/sports/copy"]
+    urls = [f"https://www.hindustantimes.com/{t}/{s}" for t in topics for s in subjects]
+    urls += ["https://www.hindustantimes.com/sports/old", "https://www.hindustantimes.com/sports/copy"]
 
     def handler(request):
         path = request.url.path
@@ -85,7 +101,7 @@ def test_edition_drops_wrong_dates_and_duplicates(workspace):
         if "sitemap" in path:
             if "newindianexpress" in request.url.host:
                 return httpx.Response(404)
-            return httpx.Response(200, text="".join(f"<loc>{u}</loc>" for u in urls))
+            return httpx.Response(200, text="".join(f"<url><loc>{u}</loc></url>" for u in urls))
         section, slug = path.strip("/").split("/")
         if slug == "old":
             return httpx.Response(200, text=page("Yesterday news", when="2026-12-19T10:00:00+05:30"))

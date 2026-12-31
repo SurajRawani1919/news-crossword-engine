@@ -13,15 +13,30 @@
   "news": {
     "timezone": "Asia/Kolkata",
     "user_agent": "NewsCrosswordEngine/1.0 (educational project)",
-    "max_concurrency": 4,
+    "seconds_between_requests": 1.5,
+    "cooldown_seconds": 60,
     "max_article_chars": 6000,
     "min_article_chars": 500,
     "sources": [
-      {"name": "Free Press Journal", "host": "www.freepressjournal.in"},
-      {"name": "The New Indian Express", "host": "www.newindianexpress.com"}
+      {
+        "name": "Hindustan Times",
+        "host": "www.hindustantimes.com",
+        "archive": "/sitemap/{month}-{year}.xml"
+      },
+      {
+        "name": "The New Indian Express",
+        "host": "www.newindianexpress.com",
+        "archive": "/sitemap/sitemap-daily-{date}.xml"
+      }
     ],
-    "sitemap_path": "/sitemap/sitemap-daily-{date}.xml",
-    "quotas": {"sports": 14, "entertainment": 14, "politics": 6, "business": 6, "tech": 4, "other": 4},
+    "quotas": {
+      "sports": 14,
+      "entertainment": 14,
+      "politics": 6,
+      "business": 6,
+      "tech": 4,
+      "other": 4
+    },
     "min_per_topic": 5
   },
   "creator": {
@@ -30,5 +45,9 @@
     "search_iterations": 3000,
     "seed": 20270101
   },
-  "target": {"low": 5, "high": 6, "centre": 5.5}
+  "target": {
+    "low": 5,
+    "high": 6,
+    "centre": 5.5
+  }
 }
