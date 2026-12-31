@@ -33,6 +33,9 @@ class LLM(Protocol):
     def ask(self, system: str, prompt: str, schema: type[M], model: str, effort: str) -> M: ...
 
 
+MAX_PARALLEL = 9  # requests in flight across all threads; each CLI request is its own process
+
+
 class BaseClient:
     def __init__(self) -> None:
         cfg = load_settings()["llm"]
@@ -41,11 +44,13 @@ class BaseClient:
         self.calls = 0
         self.cost_usd = 0.0
         self._lock = threading.Lock()
+        self._slots = threading.BoundedSemaphore(MAX_PARALLEL)
 
     def ask(self, system: str, prompt: str, schema: type[M], model: str, effort: str) -> M:
         """Send one stateless request and return the validated JSON reply."""
         def once() -> M:
-            text, cost = self._complete(system, prompt, model, effort)
+            with self._slots:
+                text, cost = self._complete(system, prompt, model, effort)
             with self._lock:
                 self.calls += 1
                 self.cost_usd += cost
