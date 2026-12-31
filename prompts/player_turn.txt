@@ -1,0 +1,7 @@
+Clues still open, with known letters filled in:
+$clues
+
+Your tries so far:
+$marks
+
+Reply with JSON only, for one clue: {"word": "3A", "guess": "ANSWER"}

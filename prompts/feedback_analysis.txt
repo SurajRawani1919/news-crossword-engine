@@ -1,0 +1,13 @@
+Your news crosswords are played by three simulated readers: a sports fan, an entertainment fan and a current affairs fan. Each has read the full stories on their own topic and only headlines for the rest. Each should solve 5 or 6 of the 8 words. Fewer means too hard, more means too easy.
+
+How the last puzzle was played (null guess = gave up before trying, "" = left blank):
+$results
+
+Your current clue-writing lessons:
+$guidelines
+
+A separate numerical model already picks which words to use and how hard each clue should be. Your job is only the craft of clues: look at wrong guesses and blanks, and find what in the wording misled players or left them without a way in, or what gave an answer away when the puzzle was too easy.
+
+Return the full updated list of lessons, at most 5, each under 25 words. Keep lessons that still hold, drop or rewrite those the results speak against, and add one only when this puzzle gives evidence for it. Lessons must apply to any day's news: name no answers, people or events.
+
+Reply with JSON only: {"analysis": "two or three sentences on what happened", "guidelines": ["...", "..."]}

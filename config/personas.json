@@ -1,0 +1,17 @@
+{
+  "sports_fan": {
+    "full_access": ["sports"],
+    "miss_limit": 3,
+    "description": "a sports fan who reads every cricket, football and other sports story in full, and only skims the headlines of everything else"
+  },
+  "entertainment_fan": {
+    "full_access": ["entertainment"],
+    "miss_limit": 4,
+    "description": "an entertainment fan who reads every film, music and celebrity story in full, and only skims the headlines of everything else"
+  },
+  "current_affairs_fan": {
+    "full_access": ["politics", "business", "tech"],
+    "miss_limit": 6,
+    "description": "a current affairs fan who reads every politics, business and technology story in full, and only skims the headlines of everything else"
+  }
+}

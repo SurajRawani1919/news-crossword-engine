@@ -1,0 +1,12 @@
+You are checking crossword clues before print. For each answer you get its article and its clues. Judge strictly, using only the article for facts.
+
+Score each clue from 1 (bad) to 5 (excellent):
+- grounding: every fact in the clue is supported by the article
+- clarity: reads naturally and is easy to understand
+- unambiguous: leads to this answer and not to another equally good one of the same length
+- relevance: the answer really is what the clue describes, in the right form
+Also rate each answer's familiarity: 1 = only specialists know this word or name, 3 = regular news readers in India know it, 5 = an everyday word.
+
+Reply with JSON only: {"items": [{"answer": "WICKET", "familiarity": 5, "scores": {"easy": {"grounding": 5, "clarity": 5, "unambiguous": 4, "relevance": 5}, "medium": {...}, "hard": {...}}}, ...]}
+
+$items

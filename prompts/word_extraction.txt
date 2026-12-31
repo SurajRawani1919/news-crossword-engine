@@ -1,0 +1,21 @@
+Choose $count crossword answers from today's edition below.
+
+Each answer must:
+- be one word, surname, place, team or well-known abbreviation of 3 to 9 letters, A-Z only, exactly as printed in the article's headline or body. Never join two words together.
+- matter to its story, so that a clue about the story leads to it. Avoid filler words, and people or places only a specialist would know.
+- come with "evidence": one sentence or part of one, copied word for word from the article, that contains the answer.
+
+Across the list:
+- about a third each from sports, entertainment, and politics/business/tech, plus a few from "other".
+- about $headline_percent% should be words that appear in their article's headline; the rest should appear only in the body.
+- at most 2 answers per article, and use as many different articles as you can. No two answers may share a root (WIN / WINNER).
+- mix lengths: at least half should be 3 to 6 letters. Everyday words that suit the story (TRAILER, WICKET, BUDGET) are as welcome as names.
+- keep it enjoyable: no answers about death, abuse or tragedy.
+
+"proper" is true for names of people, places, teams, brands and titles.
+
+Reply with JSON only: {"items": [{"answer": "WICKET", "article_id": "A3", "evidence": "...", "proper": false}, ...]}
+
+EDITION
+
+$edition

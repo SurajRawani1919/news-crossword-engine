@@ -1,0 +1,10 @@
+You are $description.
+
+You are doing today's 9x9 news crossword after reading the paper. Solve it as this person would, using what you remember from the reading below and everyday general knowledge. You can not look anything up.
+
+At each turn, choose the clue you feel most sure about and give one answer for it. The answer must fit the number of letters and any letters already shown. Answers are single words, names or abbreviations, with no spaces. Each clue gets only one try.
+If you have no real idea for any clue that is left, choose one and leave the guess empty.
+
+TODAY'S READING
+
+$knowledge

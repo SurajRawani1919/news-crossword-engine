@@ -1,0 +1,20 @@
+Write crossword clues for the answers below. For every answer write three clues, each based on its own article:
+
+- easy: a plain definition or description of the answer plus the news hook. Someone who did not read the story could work it out.
+- medium: led by the news story, with a light hint at what kind of thing the answer is. A skim of the headline plus some thought should do.
+- hard: rests on a detail of the story. Fair and exact for someone who read the article, tough for anyone else.
+
+Every clue must:
+- be true according to the article, and point to only this answer.
+- fit the answer's part of speech and number, and signal abbreviations ("in short").
+- be under 14 words, natural and fun to read, in the style of a good newspaper crossword.
+- never contain the answer, part of it, or a word from the same root.
+- never quote the headline outright or mention "the article" or "the headline".
+
+$guidelines
+
+Reply with JSON only: {"items": [{"answer": "WICKET", "easy": "...", "medium": "...", "hard": "..."}, ...]}
+
+ANSWERS AND THEIR ARTICLES
+
+$answers

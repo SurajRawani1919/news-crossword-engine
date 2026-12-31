@@ -1,0 +1,13 @@
+Below are the pages two newspapers published on one day, as "number. [section] headline words".
+Choose the stories for a general-interest edition that a crossword will be built from.
+
+Pick about: $quotas.
+
+- Prefer stories many Indian readers would hear about or enjoy, and a spread of different subjects.
+- For each event pick only one story, even if several pages cover it.
+- Skip live blogs, horoscopes, lottery results, listicles, product deals, photo galleries, press releases and stories centred on sexual violence, suicide or the death of a private person.
+- category is one of: sports, entertainment, politics, business, tech, other. Government, diplomacy, courts and elections are politics. Weather, crime, science and human interest are other.
+
+Reply with JSON only: {"picks": [{"n": 12, "category": "sports"}, ...]}
+
+$listing

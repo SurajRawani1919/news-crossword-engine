@@ -1,0 +1,19 @@
+{
+  "version": 0,
+  "trained_rounds": 0,
+  "player_model": {
+    "weights": [
+      0.7884573603642703,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "headline_share": 0.5,
+  "guidelines": []
+}
