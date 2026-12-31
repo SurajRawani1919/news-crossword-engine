@@ -1,6 +1,7 @@
 import pytest
 
 from app.creator.clue_generator import Review, Scores, apply_reviews, gives_away
+from app.creator.test_solver import rate_access
 from app.creator.word_selector import RawItem, reject_reason, same_root, select_words, words_in
 from app.player.answer_evaluator import normalise
 from tests.conftest import FakeLLM
@@ -57,3 +58,14 @@ def test_ungrounded_clues_are_dropped(candidates):
     })
     assert [c.answer for c in kept] == [first.answer]
     assert set(kept[0].clues) == {"easy", "hard"} and kept[0].familiarity == 5
+
+
+def test_blind_test_solver_never_sees_answers_or_stories(candidates, articles):
+    first = candidates[0].answer
+    llm = FakeLLM(lambda s, prompt, schema: {"items": [{"n": 0, "guess": first.lower()}, {"n": 1, "guess": "NOPE"}]})
+    plain = [a.model_copy(update={"title": "Some headline"}) for a in articles]
+    rate_access(candidates, plain, llm)
+    assert candidates[0].access == {"easy": 1.0, "medium": 1.0, "hard": 1.0}
+    assert set(candidates[1].access.values()) == {0.0}
+    for _, _, prompt, *_ in llm.prompts:
+        assert not any(c.answer in prompt.upper() for c in candidates)

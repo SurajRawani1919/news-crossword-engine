@@ -24,14 +24,13 @@ def test_untrained_model_predicts_target_for_everything():
 
 def test_model_recovers_known_player_behaviour():
     rng = random.Random(0)
-    truth = [-1.0, 3.0, 2.0, -1.0, 0.0, 0.5, 0.0, 0.0, 0.0]
+    truth = [-0.5, 2.0, 1.5, -1.0]
     rows = []
     for _ in range(3000):
         own = rng.random() < 0.33
-        x = [1.0, float(own), float(not own and rng.random() < 0.5), rng.choice([-1.0, 0.0, 1.0]),
-             float(rng.random() < 0.5), rng.choice([-1, -0.5, 0, 0.5, 1]), rng.random(), 0.0, 0.0]
+        x = [1.0, float(own), 0.0 if own else rng.choice([-1, -0.2, 0.2, 1]), rng.choice([-1.0, 0.0, 1.0])]
         rows.append((x, rng.random() < sigmoid(sum(a * b for a, b in zip(truth, x)))))
-    assert fit(rows).weights[:4] == pytest.approx(truth[:4], abs=0.5)
+    assert fit(rows).weights == pytest.approx(truth, abs=0.3)
 
 
 def test_headline_share_moves_in_small_bounded_steps():
@@ -52,9 +51,11 @@ def test_update_uses_play_results_and_saves(puzzle, workspace):
     plays = [Play(persona=name, gave_up=True, words_solved=0,
                   attempts=[Attempt(word=w.id, guess="") for w in puzzle.words[:limit]])
              for name, limit in (("sports_fan", 3), ("entertainment_fan", 4), ("current_affairs_fan", 6))]
-    rows = observations(puzzle, plays)
-    assert len(rows) == 24 and sum(r["tried"] for r in rows) == 13
-    feedback = analyse(puzzle, plays, rows)
+    games = [plays, plays]
+    rows = observations(puzzle, games)
+    assert len(rows) == 48 and sum(r["tried"] for r in rows) == 26
+    feedback = analyse(puzzle, games, rows)
+    assert feedback["personas"]["sports_fan"]["words_solved"] == [0, 0]
     assert feedback["personas"]["sports_fan"]["verdict"] == "too hard"
     assert feedback["personas"]["sports_fan"]["longest_miss_streak"] == 3
     assert len(feedback["difficult_clues"]) == 8

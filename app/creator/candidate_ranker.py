@@ -6,7 +6,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 
 from app.config import load_settings
-from app.creator.crossword_builder import Placement, build_layout, crossed_share, vary_layout
+from app.creator.crossword_builder import Placement, build_layout, vary_layout
 from app.learning.player_model import PlayerModel
 from app.models import Candidate, Level, export_topic
 from app.player.personas import Persona
@@ -57,9 +57,8 @@ class PuzzlePlanner:
         An untrained model rates all levels alike, so in round one the random start stands.
         """
         words = [self.by_answer[p.answer] for p in layout]
-        crossed = crossed_share(layout)
         table = [
-            {lv: [self.model.probability(w, lv, crossed[w.answer], p) for p in self.personas] for lv in w.clues}
+            {lv: [self.model.probability(w, lv, p) for p in self.personas] for lv in w.clues}
             for w in words
         ]
         levels = [self.rng.choice(sorted(row)) for row in table]

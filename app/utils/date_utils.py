@@ -17,9 +17,9 @@ def to_local_date(timestamp: str, timezone: str) -> str:
     return moment.astimezone(ZoneInfo(timezone)).date().isoformat()
 
 
-def training_dates(submission: date, rounds: int, finals: int = 3) -> list[str]:
-    """The days just before the final-evaluation window, oldest first."""
-    last = submission - timedelta(days=finals + 1)
+def training_dates(submission: date, rounds: int, gap: int = 0, finals: int = 3) -> list[str]:
+    """The days before the final-evaluation window, leaving out the `gap` nearest ones, oldest first."""
+    last = submission - timedelta(days=finals + gap + 1)
     return [(last - timedelta(days=i)).isoformat() for i in range(rounds)][::-1]
 
 

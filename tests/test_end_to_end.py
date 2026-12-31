@@ -32,6 +32,9 @@ def simulated_llm():
             score = dict(grounding=5, clarity=5, unambiguous=5, relevance=5)
             return {"items": [{"answer": a, "familiarity": 3, "scores": dict.fromkeys(("easy", "medium", "hard"), score)}
                               for a in answers]}
+        if name == "Guesses":
+            assert "ANSWER" not in prompt.replace("Answer each", "")
+            return {"items": [{"n": 0, "guess": "WICKET"}]}
         if name == "Reflection":
             return {"analysis": "Simulated.", "guidelines": ["Simulated lesson"]}
         reading = {normalise(w) for w in system.split("TODAY'S READING")[1].split()}
@@ -57,7 +60,7 @@ def world(workspace, monkeypatch):
 
 
 def test_dates_never_overlap():
-    train, final = training_dates(SUBMISSION, 5), final_dates(SUBMISSION)
+    train, final = training_dates(SUBMISSION, 5, 5), final_dates(SUBMISSION)
     assert len(set(train)) == 5 and final[-1] == "2026-12-31"
     assert not set(train) & set(final) and max(train) < min(final)
 
@@ -82,7 +85,7 @@ def test_full_run(world):
     strategy_file = world / "config" / "creator_strategy.json"
     frozen = strategy_file.read_text(encoding="utf-8")
     assert set(pipeline.run_evaluation(3, SUBMISSION, llm)) == {"final-1", "final-2", "final-3"}
-    assert set(pipeline.run_control(llm, replays=1)) == {"control", "final"}
+    assert set(pipeline.run_control(llm, puzzles=2, games=2)) == {"control", "final"}
     assert strategy_file.read_text(encoding="utf-8") == frozen  # evaluation never learns
 
     manifest = load_json(world / "data" / "final" / "manifest.json")
@@ -114,4 +117,4 @@ def test_evaluation_refuses_training_dates(world):
     llm = simulated_llm()
     pipeline.run_training(5, SUBMISSION, llm)
     with pytest.raises(pipeline.PipelineError, match="unseen"):
-        pipeline.run_evaluation(3, date(2026, 12, 29), llm)
+        pipeline.run_evaluation(3, date(2026, 12, 24), llm)

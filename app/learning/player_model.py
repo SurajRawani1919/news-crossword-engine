@@ -1,7 +1,8 @@
 """The creator's learned picture of its players: P(persona solves word).
 
 A small logistic regression with a Gaussian prior, refitted on all observed plays after every
-round. With 24 observations a round, the prior keeps the weights from chasing noise.
+round. It has few inputs on purpose: a nine-input version fitted noise and predicted unseen
+rounds worse than a constant did.
 """
 from __future__ import annotations
 
@@ -13,15 +14,10 @@ from app.models import Candidate, Level
 from app.player.personas import Persona
 
 FEATURES = (
-    "base",              # everyone, every word
-    "own_topic",         # the persona reads this category in full
-    "seen_in_headline",  # not its topic, but the answer is printed in the headline it saw
-    "clue_hardness",     # easy -1, medium 0, hard +1
-    "proper_name",
-    "familiarity",       # 1..5 scaled to -1..1
-    "crossed_letters",   # share of letters given by crossing words
-    "sports_fan",
-    "entertainment_fan",
+    "base",             # everyone, every word
+    "own_topic",        # the persona reads this category in full
+    "outsider_access",  # other topics only: blind test-solve hit rate, scaled to -1..1
+    "clue_hardness",    # easy -1, medium 0, hard +1
 )
 HARDNESS = {"easy": -1.0, "medium": 0.0, "hard": 1.0}
 # Before any play the creator assumes every word is solved at the target rate, 5.5 in 8.
@@ -30,13 +26,9 @@ PRIOR_PRECISION = 0.5
 WEIGHT_LIMIT = 6.0
 
 
-def featurise(word: Candidate, level: Level, crossed: float, persona: Persona) -> list[float]:
+def featurise(word: Candidate, level: Level, persona: Persona) -> list[float]:
     own = word.category in persona.full_access
-    return [
-        1.0, float(own), float(not own and word.in_headline), HARDNESS[level], float(word.proper),
-        (word.familiarity - 3) / 2, crossed,
-        float(persona.name == "sports_fan"), float(persona.name == "entertainment_fan"),
-    ]
+    return [1.0, float(own), 0.0 if own else 2 * word.access.get(level, 0.5) - 1, HARDNESS[level]]
 
 
 def sigmoid(x: float) -> float:
@@ -49,8 +41,8 @@ class PlayerModel(BaseModel):
     def predict(self, features: list[float]) -> float:
         return sigmoid(sum(w * x for w, x in zip(self.weights, features)))
 
-    def probability(self, word: Candidate, level: Level, crossed: float, persona: Persona) -> float:
-        return self.predict(featurise(word, level, crossed, persona))
+    def probability(self, word: Candidate, level: Level, persona: Persona) -> float:
+        return self.predict(featurise(word, level, persona))
 
     def named(self) -> dict[str, float]:
         return {name: round(w, 3) for name, w in zip(FEATURES, self.weights)}

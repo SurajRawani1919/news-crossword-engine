@@ -44,6 +44,7 @@ class Candidate(BaseModel):
     familiarity: int = 3
     quality: float = 4.0
     clues: dict[Level, str] = Field(default_factory=dict)
+    access: dict[Level, float] = Field(default_factory=dict)  # blind test-solve hit rate
     source: Source
 
 
@@ -55,7 +56,6 @@ class PlacedWord(BaseModel):
     answer: str
     clue: str
     level: Level
-    crossed: float
     candidate: Candidate
 
 

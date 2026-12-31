@@ -11,6 +11,7 @@ class Reply(BaseModel):
 
 def test_parses_json_inside_other_text():
     assert parse_json('Sure:\n```json\n{"n": 3}\n```', Reply).n == 3
+    assert parse_json('{"n": 1}\n{"n": 2}', Reply).n == 1
 
 
 @pytest.mark.parametrize("text", ["", "no json", '{"n": "x"}', '{"n": 1', "{}"])

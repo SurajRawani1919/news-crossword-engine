@@ -33,7 +33,8 @@ def build_parser() -> argparse.ArgumentParser:
         command.add_argument("--submission-date", type=date.fromisoformat, metavar="YYYY-MM-DD",
                              help="default: today in India; the last final puzzle uses the day before")
     control = commands.add_parser("control", help="compare with an untrained creator on the final days")
-    control.add_argument("--replays", type=int, default=2)
+    control.add_argument("--puzzles", type=int, default=4, help="puzzles per day for each creator")
+    control.add_argument("--games", type=int, default=3, help="games per puzzle")
     commands.add_parser("validate", help="run check_puzzle.py over every puzzle")
     commands.add_parser("report", help="write docs/results.md")
     back = commands.add_parser("rollback", help="restore a saved creator strategy")
@@ -68,7 +69,7 @@ def run(args: argparse.Namespace) -> int:
 
     llm = create_client()
     if args.command == "control":
-        result = run_control(llm, args.replays)
+        result = run_control(llm, args.puzzles, args.games)
     else:
         submission = args.submission_date or today(load_settings()["news"]["timezone"])
         if args.command == "train":

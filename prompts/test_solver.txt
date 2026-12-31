@@ -1,0 +1,9 @@
+You glanced at today's headlines but did not read the stories. Answer each clue with one word, name or abbreviation of exactly the given number of letters. Leave the guess empty when you do not know.
+
+HEADLINES
+$headlines
+
+CLUES
+$clues
+
+Reply with JSON only: {"items": [{"n": 0, "guess": "WORD"}, ...]}

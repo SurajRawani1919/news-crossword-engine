@@ -14,11 +14,11 @@ class LLMResponseError(ValueError):
 
 
 def parse_json(text: str, schema: type[M]) -> M:
-    """Validate the outermost JSON object in text against schema."""
-    start, end = text.find("{"), text.rfind("}")
-    if start < 0 or end < start:
+    """Validate the first JSON object in text against schema."""
+    start = text.find("{")
+    if start < 0:
         raise LLMResponseError(f"no JSON object in reply: {text[:200]!r}")
     try:
-        return schema.model_validate(json.loads(text[start : end + 1], strict=False))
+        return schema.model_validate(json.JSONDecoder(strict=False).raw_decode(text[start:])[0])
     except (json.JSONDecodeError, ValidationError) as error:
         raise LLMResponseError(f"bad JSON reply: {str(error)[:300]}") from error

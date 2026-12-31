@@ -23,7 +23,7 @@ class Reflection(BaseModel):
     guidelines: list[str]
 
 
-def next_headline_share(share: float, solved: list[int]) -> float:
+def next_headline_share(share: float, solved: list[float]) -> float:
     """Ask for more headline words when puzzles run hard, fewer when easy. Bounded small steps."""
     mean = sum(solved) / len(solved)
     target = load_settings()["target"]
@@ -51,10 +51,10 @@ def update_strategy(
 ) -> tuple[Strategy, str, list[str]]:
     """Return the new strategy, the LLM's analysis, and a plain-language list of changes."""
     model = fit([(r["features"], r["solved"]) for r in all_rows])
-    share = next_headline_share(old.headline_share, [p["words_solved"] for p in feedback["personas"].values()])
+    share = next_headline_share(old.headline_share, [p["mean_solved"] for p in feedback["personas"].values()])
     reflection = _reflect(old, round_rows, llm)
     guidelines = [g.strip()[:250] for g in reflection.guidelines if g.strip()][:MAX_GUIDELINES]
-    changes = [f"Refitted player model on {len(all_rows)} persona-word results"]
+    changes = [f"Refitted player model on {len(all_rows)} results (game x persona x word)"]
     before, after = old.player_model.named(), model.named()
     moved = sorted(after, key=lambda k: -abs(after[k] - before[k]))[:4]
     changes += [f"{k}: {before[k]:+.2f} -> {after[k]:+.2f}" for k in moved if abs(after[k] - before[k]) >= 0.05]
@@ -73,11 +73,18 @@ def update_strategy(
 
 def _reflect(old: Strategy, rows: list[dict[str, Any]], llm: LLM) -> Reflection:
     cfg = load_settings()["llm"]
-    shown = ("persona", "answer", "clue", "level", "topic", "own_topic", "in_headline", "guess", "solved")
+    grouped: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for r in rows:
+        grouped.setdefault((r["word"], r["persona"]), []).append(r)
+    shown = ("persona", "answer", "clue", "level", "topic", "own_topic", "in_headline")
+    results = "\n".join(json.dumps({
+        **{k: g[0][k] for k in shown}, "solved": f"{sum(r['solved'] for r in g)} of {len(g)} games",
+        "misses": [r["guess"] for r in g if not r["solved"]],
+    }, ensure_ascii=False) for g in grouped.values())
     return llm.ask(
         "You are a crossword setter learning from how people play your puzzles. Reply with JSON only.",
         render("feedback_analysis",
-               results="\n".join(json.dumps({k: r[k] for k in shown}, ensure_ascii=False) for r in rows),
+               results=results,
                guidelines="\n".join(f"- {g}" for g in old.guidelines) or "(none yet)"),
         Reflection, cfg["creator_model"], cfg["creator_effort"],
     )

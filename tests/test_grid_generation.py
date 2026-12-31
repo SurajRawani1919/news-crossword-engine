@@ -5,7 +5,7 @@ import pytest
 from app.creator.candidate_ranker import PuzzlePlanner, expected_loss
 from app.creator.crossword_builder import (Board, Placement, build_layout, is_connected, number_words, to_grid,
                                            vary_layout)
-from app.learning.player_model import FEATURES, PlayerModel
+from app.learning.player_model import PlayerModel
 from app.player.personas import load_personas
 from app.validation.grid_validator import find_entries, grid_errors
 from tests.conftest import WORDS
@@ -60,10 +60,9 @@ def test_expected_loss():
 
 def test_planner_is_reproducible_and_steers_to_target(candidates):
     personas = list(load_personas().values())
-    weights = [0.0] * len(FEATURES)
-    weights[FEATURES.index("base")], weights[FEATURES.index("own_topic")] = -0.5, 4.0
-    weights[FEATURES.index("seen_in_headline")], weights[FEATURES.index("clue_hardness")] = 2.0, -1.0
-    model = PlayerModel(weights=weights)
+    for i, c in enumerate(candidates):
+        c.access = {"easy": 0.9, "medium": 0.6, "hard": 0.1 * (i % 4)}
+    model = PlayerModel(weights=[0.0, 2.5, 2.5, 0.0])
     runs = [PuzzlePlanner(candidates, model, personas, seed=5).plan(300) for _ in range(2)]
     assert runs[0] == runs[1]
     assert all(4.8 <= p <= 6.2 for p in runs[0].predicted.values())

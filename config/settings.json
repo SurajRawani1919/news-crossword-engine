@@ -6,9 +6,11 @@
     "utility_model": "claude-haiku-5-5",
     "utility_effort": "low",
     "player_model": "claude-haiku-5-5",
-    "player_effort": "low",
+    "player_effort": "medium",
     "timeout_seconds": 420,
-    "max_attempts": 4
+    "max_attempts": 4,
+    "test_solver_model": "claude-haiku-5-5",
+    "test_solver_effort": "low"
   },
   "news": {
     "timezone": "Asia/Kolkata",
@@ -43,11 +45,16 @@
     "candidates_requested": 42,
     "min_candidates": 20,
     "search_iterations": 3000,
-    "seed": 20270101
+    "seed": 20270101,
+    "test_solves": 5
   },
   "target": {
     "low": 5,
     "high": 6,
     "centre": 5.5
+  },
+  "training": {
+    "games_per_round": 3,
+    "days_before_finals": 5
   }
 }

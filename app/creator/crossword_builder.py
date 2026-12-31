@@ -164,9 +164,3 @@ def number_words(layout: tuple[Placement, ...]) -> list[tuple[str, Placement]]:
     numbers = {cell: i + 1 for i, cell in enumerate(starts)}
     named = [(f"{numbers[(p.row, p.col)]}{'D' if p.down else 'A'}", p) for p in layout]
     return sorted(named, key=lambda item: (numbers[(item[1].row, item[1].col)], item[1].down))
-
-
-def crossed_share(layout: tuple[Placement, ...]) -> dict[str, float]:
-    """For each answer, the share of its letters that another word also gives."""
-    uses = Board(layout).uses
-    return {p.answer: sum(len(uses[c]) > 1 for c in p.cells()) / len(p.answer) for p in layout}
