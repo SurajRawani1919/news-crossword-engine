@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "3A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "THAILAND"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PATRA"
+        },
+        {
+          "word": "3A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ALEEN"
+        },
+        {
+          "word": "3A",
+          "guess": "NEWCOURT"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PANDA"
+        },
+        {
+          "word": "3A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "2D",
+          "guess": "PALINDROME"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "7A",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ALEEN"
+        },
+        {
+          "word": "3A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PANDA"
+        },
+        {
+          "word": "3A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "BAAHUBALI"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+]

@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-21",
+  "grid": [
+    "######T#M",
+    "##KEELADI",
+    "######R#S",
+    "KABADDI#T",
+    "H#O#U#F#R",
+    "A#C#N#F#Y",
+    "R#A#E####",
+    "G########",
+    "ECLIPSE##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TARIFF",
+      "clue": "Import tax, refunds of which are helping Costco cut prices",
+      "level": "easy",
+      "candidate": {
+        "answer": "TARIFF",
+        "article_id": "A38",
+        "category": "business",
+        "evidence": "Costco has been using millions of dollars in tariff refunds to slash prices on popular products",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Import tax, refunds of which are helping Costco cut prices",
+          "medium": "Trump-era duty whose refunds are trimming Costco bills",
+          "hard": "Hotel rate card, or a levy struck down by American judges in February"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Costco using millions of dollars in tariff refunds to slash prices on popular products, passing nearly $490m in savings back to shoppers",
+          "url": "https://www.hindustantimes.com/world-news/us-news/costco-using-millions-of-dollars-in-tariff-refunds-to-slash-prices-on-popular-products-passing-nearly-490m-in-savings-back-to-shoppers-101797843240930.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MISTRY",
+      "clue": "Sounds like a whodunit, but he had high tea at Cuffe Parade",
+      "level": "hard",
+      "candidate": {
+        "answer": "MISTRY",
+        "article_id": "A39",
+        "category": "business",
+        "evidence": "SP Group chairman Shapoor Mistry during a 90-minute high tea",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Shapoor, the SP Group chairman seeking a Tata Sons share buyback",
+          "medium": "Surname of the SP Group boss seeking cash for Tata Sons shares",
+          "hard": "Sounds like a whodunit, but he had high tea at Cuffe Parade"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Tata Trusts plan trustee, charity commissioner nod for SP buyback",
+          "url": "https://www.hindustantimes.com/business/tata-trusts-plan-trustee-charity-commissioner-nod-for-sp-buyback-101797817056829.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "KEELADI",
+      "clue": "Vaigai-side village with an open-air museum and an eleventh round of digging",
+      "level": "hard",
+      "candidate": {
+        "answer": "KEELADI",
+        "article_id": "A45",
+        "category": "other",
+        "evidence": "Keeladi village, located around 12 km from Madurai on the banks of the Vaigai river",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Sangam-era excavation site near Madurai, inspected by ASI experts",
+          "medium": "Not Tenkasi's skeleton site, but Tamil Nadu's Sangam-era dig in Sivaganga",
+          "hard": "Vaigai-side village with an open-air museum and an eleventh round of digging"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.6,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "2 skeletons believed to be 3,000 years old unearthed in Tamil Nadu's Tenkasi in ‘milestone’ discovery: CMO",
+          "url": "https://www.hindustantimes.com/india-news/2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tamil-nadus-tenkasi-in-milestone-discovery-101797844817125.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KABADDI",
+      "clue": "Breath-holding pursuit that Josh Kennedy trained for in New Delhi",
+      "level": "hard",
+      "candidate": {
+        "answer": "KABADDI",
+        "article_id": "A11",
+        "category": "sports",
+        "evidence": "Kabaddi is set to go global once again",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Raiders-and-defenders contact sport returning to Melbourne in February",
+          "medium": "Indian sport that former Aussie Rules stars will try again in Melbourne",
+          "hard": "Breath-holding pursuit that Josh Kennedy trained for in New Delhi"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "PKL Melbourne Raid returns for second edition on February 19 as Kabaddi goes global again",
+          "url": "https://www.hindustantimes.com/sports/others/pkl-melbourne-raid-returns-for-second-edition-on-february-19-as-kabaddi-goes-global-again-101797849922908.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "KHARGE",
+      "clue": "Mallikarjun, the Congress president who met Akhilesh Yadav over UP seats",
+      "level": "easy",
+      "candidate": {
+        "answer": "KHARGE",
+        "article_id": "A34",
+        "category": "politics",
+        "evidence": "met Congress leaders Mallikarjun Kharge, KC Venugopal and Priyanka Gandhi Vadra on Monday",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Mallikarjun, the Congress president who met Akhilesh Yadav over UP seats",
+          "medium": "Congress president across the table from Akhilesh in seat-sharing talks"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Akhilesh terms Uttar Pradesh seat-sharing talks 'positive’, says SP ‘bigger than' Congress in state",
+          "url": "https://www.hindustantimes.com/india-news/positive-conversation-akhilesh-yadav-amid-seat-sharing-talks-with-congress-says-sp-is-bigger-in-up-101797839270808.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "BOCA",
+      "clue": "___ Juniors, Buenos Aires club whose stadium hosted Carlos Tevez's farewell",
+      "level": "easy",
+      "candidate": {
+        "answer": "BOCA",
+        "article_id": "A13",
+        "category": "sports",
+        "evidence": "Tevez featured for the Boca Juniors legends in the first half before switching sides",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.75,
+        "clues": {
+          "easy": "___ Juniors, Buenos Aires club whose stadium hosted Carlos Tevez's farewell",
+          "medium": "___ Juniors, whose legends lost 7-5 at Tevez's testimonial",
+          "hard": "Spanish for 'mouth', and the side the man of the hour deserted at half-time"
+        },
+        "access": {
+          "easy": 0.6,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Messi hat-trick, Maradona tribute headline Carlos Tevez’s farewell as football legends reunite in Argentina",
+          "url": "https://www.hindustantimes.com/sports/football/messi-hat-trick-maradona-tribute-headline-carlos-tevez-s-farewell-as-football-legends-reunite-in-argentina-101797825114270.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "DUNE",
+      "clue": "Jaisalmer sight that managed ₹2.10 crore from 2,695 shows on Monday",
+      "level": "hard",
+      "candidate": {
+        "answer": "DUNE",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "continues to stay well ahead of its box-office rival, Dune: Part Three",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Sandy hill, or the sci-fi saga whose Part Three trails Avengers: Doomsday",
+          "medium": "Desert saga whose third film is losing to the Avengers in India",
+          "hard": "Jaisalmer sight that managed ₹2.10 crore from 2,695 shows on Monday"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Avengers Doomsday box office collection day 5: MCU film sees 74% drop on first Monday, crosses ₹378 crore",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-5-mcu-film-collects-11-crore-despite-monday-dip-crosses-368-crore-101797868593190.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ECLIPSE",
+      "clue": "Shadowy event pictured beside the words 'All signs lead to December 25'",
+      "level": "hard",
+      "candidate": {
+        "answer": "ECLIPSE",
+        "article_id": "A18",
+        "category": "entertainment",
+        "evidence": "with pictures of an eclipse",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Sun or moon blackout, used to tease Naga Chaitanya's Vrushakarma on Zee5",
+          "medium": "Celestial cover-up that teased Vrushakarma's arrival on Zee5",
+          "hard": "Shadowy event pictured beside the words 'All signs lead to December 25'"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Naga Chaitanya's Vrushakarma to stream on Zee5 from Christmas, just 21 days after theatrical release",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/vrushakarma-ott-release-naga-chaitanya-film-streaming-on-zee5-from-christmas-21-days-after-theatrical-release-101797851041149.html",
+          "published_date": "2026-12-21"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.88,
+    "entertainment_fan": 6.13,
+    "current_affairs_fan": 5.78
+  }
+}

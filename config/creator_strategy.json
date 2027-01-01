@@ -1,19 +1,20 @@
 {
-  "version": 0,
-  "trained_rounds": 0,
+  "version": 5,
+  "trained_rounds": 5,
   "player_model": {
     "weights": [
-      0.7884573603642703,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
+      1.7190366924011673,
+      0.7283586511243288,
+      1.2202569724007544,
+      -0.7577286059535173
     ]
   },
-  "headline_share": 0.5,
-  "guidelines": []
+  "headline_share": 0.3,
+  "guidelines": [
+    "For an obscure name or coined title, add clearly signposted wordplay or a sound-alike, and say whether it's a surname, place or title.",
+    "If any other word of the same length, even a less common one, or a variant spelling fits equally well, add a detail ruling it out.",
+    "Make clear what kind of answer is wanted, naming its field and whether it's plural; vague category words invite answers from unrelated fields.",
+    "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+    "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+  ]
 }

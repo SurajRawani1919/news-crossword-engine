@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "control-2-v2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "#GROK####",
+    "##A######",
+    "#MISRI###",
+    "##N#A#K##",
+    "#D##D#I##",
+    "AUCTION##",
+    "#N##O#G##",
+    "META#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "GROK",
+      "clue": "Musk's chatbot, whose trainers have lost access to Claude",
+      "level": "medium",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "had secretly used the technology to train Grok, a rival AI chatbot developed by xAI",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+          "medium": "Musk's chatbot, whose trainers have lost access to Claude",
+          "hard": "Distillation of a competitor's answers reportedly helped school this xAI product"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "RAIN",
+      "clue": "It stole six overs, then came back two balls after tea",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAIN",
+        "article_id": "A2",
+        "category": "sports",
+        "evidence": "It was the second rain delay on Wednesday, after six overs were lost earlier during a 55-minute break.",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Wet weather that denied Australia and New Zealand a result in Melbourne",
+          "medium": "Uninvited Melbourne visitor from the skies that left the Kiwis' chase unfinished",
+          "hard": "It stole six overs, then came back two balls after tea"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Rain plays a spoiler as 3rd test between Australia and New Zealand ends in a draw at the MCG",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/rain-plays-a-spoiler-as-3rd-test-between-australia-and-new-zealand-ends-in-a-draw-at-the-mcg-2",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "MISRI",
+      "clue": "Outgoing top diplomat who has made way for Pavan Kapoor",
+      "level": "medium",
+      "candidate": {
+        "answer": "MISRI",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Veteran diplomat Pavan Kapoor took over as foreign secretary on Wednesday, replacing Vikram Misri",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Vikram, the foreign secretary who has handed over to Pavan Kapoor",
+          "medium": "Outgoing top diplomat who has made way for Pavan Kapoor",
+          "hard": "Once private secretary to three prime ministers, he earned Jaishankar's praise on Tuesday"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.2,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Senior diplomat Pavan Kapoor assumes charge as new foreign secretary",
+          "url": "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "RADIO",
+      "clue": "A teacher bonds with a jockey through a community station of this kind",
+      "level": "hard",
+      "candidate": {
+        "answer": "RADIO",
+        "article_id": "A16",
+        "category": "entertainment",
+        "evidence": "It stars Vishnu and Mamitha as a teacher and a radio jockey who form an unlikely bond through a community radio station",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Broadcast medium of jockeys and FM, central to Tamil film Irandu Vaanam",
+          "medium": "Medium that brings Vishnu Vishal and Mamitha Baiju together in Irandu Vaanam",
+          "hard": "A teacher bonds with a jockey through a community station of this kind"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rajinikanth meets Irandu Vaanam star Vishnu Vishal, praises his script selection and performance amid record-breaking box office success of the film",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/rajiniknath-meets-irandu-vaanam-star-vishnu-vishal-praises-his-script-selection-and-performance-amid-record-breaking-box-office-success-of-the-film-101798632368055.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "KING",
+      "clue": "Shah Rukh's royal new release, already past Dilwale's lifetime total",
+      "level": "medium",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "Shah Rukh Khan proved that he is still the star to beat at the Hindi box office by delivering yet another impressive start with King.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Chess piece, or Shah Rukh Khan's new film nearing ₹400 crore",
+          "medium": "Shah Rukh's royal new release, already past Dilwale's lifetime total",
+          "hard": "Suhana's big-screen debut, with brother Aryan in an uncredited cameo"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross ₹400 crore amid slowdown",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-slowdown-400-crore-siddharth-anand-dilwale-happy-new-year-jawan-pathaan-101798602543243.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "DUNE",
+      "clue": "Sandy sci-fi saga reaching Chinese cinemas despite a robe row",
+      "level": "medium",
+      "candidate": {
+        "answer": "DUNE",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Denis Villeneuve returned to direct the final chapter of his Dune trilogy",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Sand hill, or Villeneuve's sci-fi saga whose third part opens in China",
+          "medium": "Sandy sci-fi saga reaching Chinese cinemas despite a robe row",
+          "hard": "Robert Pattinson joins this trilogy as the shapeshifter Scytale"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Dune: Part Three to release in China on December 31 despite Dalai Lama costume controversy that led to premiere cancellation",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-to-release-in-china-on-december-31-despite-dalai-lama-costume-controversy-that-led-to-premiere-cancellation-101798631412358.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "AUCTION",
+      "clue": "Eighteen offers for one item here, all to help a Karachi hospital",
+      "level": "hard",
+      "candidate": {
+        "answer": "AUCTION",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "The bidding intensified considerably in the final days of the auction.",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Sale to the highest bidder, where Imran Khan's signed bat fetched $651,000",
+          "medium": "Charity event where Imran's autographed bat went under the hammer",
+          "hard": "Eighteen offers for one item here, all to help a Karachi hospital"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Imran Khan's signed bat attracts staggering $651,000 bid at charity auction, winning bidder gets emptional",
+          "url": "https://www.hindustantimes.com/cricket/imran-khans-signed-bat-attracts-staggering-651-000-bid-at-charity-auction-winning-bidder-gets-emptional-101798648364877.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "META",
+      "clue": "Facebook's parent company, whose AI chief Alexandr Wang has apologised",
+      "level": "easy",
+      "candidate": {
+        "answer": "META",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "Alexandr Wang is an American AI engineer and entrepreneur currently associated with Meta.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Facebook's parent company, whose AI chief Alexandr Wang has apologised",
+          "medium": "Zuckerberg's company, left red-faced by its AI chief's leaked remarks",
+          "hard": "It bought 49% of Scale AI and now offers Muse"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+          "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

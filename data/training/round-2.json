@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#######V#",
+    "#J#LAZIO#",
+    "#A#####G#",
+    "#L#K###U#",
+    "#SPRINTER",
+    "#A#R##R##",
+    "##NIKHAT#",
+    "###S##D##",
+    "#AKHILESH"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "VOGUE",
+      "clue": "Magazine that traced a basketball romance back to an Uno game in Tokyo",
+      "topic": "sports",
+      "source": {
+        "title": "A’ja Wilson reveals pregnancy and engagement with Bam Adebayo; discusses motherhood and career after historic WNBA season",
+        "url": "https://www.hindustantimes.com/sports/us-sports/aja-wilson-reveals-pregnancy-and-engagement-with-bam-adebayo-discusses-motherhood-and-career-after-historic-wnba-season-101797701713000.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "JALSA",
+      "clue": "Juhu address once called Mansa and owned by producer N C Sippy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amitabh Bachchan’s former sister-in-law Ramola Bachchan says Jalsa bungalow's transfer to Jaya ‘fraudulent’, challenges it",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-former-sister-in-law-ramola-bachchan-challenges-jalsa-bungalow-transfer-to-jaya-bachchan-calls-it-fraudulent-101797756356133.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "LAZIO",
+      "clue": "Club sitting seven points above Fikayo Tomori's side after winning on Friday",
+      "topic": "sports",
+      "source": {
+        "title": "Raphinha double powers Barcelona to big lead in Spain, Pulisic scores as AC Milan draws with Como",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/20/raphinha-double-powers-barcelona-to-big-lead-in-spain-pulisic-scores-as-ac-milan-draws-with-como",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "KRRISH",
+      "clue": "Franchise whose three-film director says he has nothing new to add",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SPRINTER",
+      "clue": "Athul from Kerala, backed by Sanju Samson, is this kind of athlete",
+      "topic": "sports",
+      "source": {
+        "title": "Sanju Samson’s support helps Kerala fisherman’s son win 100m gold at Khelo India Youth Games",
+        "url": "https://www.hindustantimes.com/trending/sanju-samson-s-support-helps-kerala-fisherman-s-son-win-100m-gold-at-khelo-india-youth-games-101797753090575.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "TRADE",
+      "clue": "Negotiations on this stalled after 2007, said the PM, blaming UPA-era distrust",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet",
+        "url": "https://www.hindustantimes.com/india-news/pm-modi-hails-trade-deals-at-bjp-national-executive-meet-world-economy-women-quota-latest-news-101797776414118.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "NIKHAT",
+      "clue": "Boxer Zareen, two-time world champion, who won national gold on her comeback",
+      "topic": "sports",
+      "source": {
+        "title": "Nikhat Zareen seals India comeback with National Championships gold, secures World Champhionships berth",
+        "url": "https://www.hindustantimes.com/sports/others/nikhat-zareen-seals-india-comeback-with-national-championships-gold-secures-world-champhionships-berth-101797768008998.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "AKHILESH",
+      "clue": "Leader, by first name, proposing two lists of 403 probable nominees each",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress, SP to finalise seat-sharing over next couple of days, says senior party leader",
+        "url": "https://www.hindustantimes.com/india-news/congress-sp-to-finalise-seat-sharing-over-next-couple-of-days-says-senior-party-leader-101797786475519.html",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LAZIO"
+        },
+        {
+          "word": "5A",
+          "guess": "SPRINTER"
+        },
+        {
+          "word": "1D",
+          "guess": "VOGUE"
+        },
+        {
+          "word": "7A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "6D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "2D",
+          "guess": "JALSA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "AKHILESH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "3A",
+          "guess": "INTER"
+        },
+        {
+          "word": "4D",
+          "guess": "KRRISH"
+        },
+        {
+          "word": "2D",
+          "guess": "JALSA"
+        },
+        {
+          "word": "5A",
+          "guess": "SPRINTER"
+        },
+        {
+          "word": "8A",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "1D",
+          "guess": "VOGUE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "INTER"
+        },
+        {
+          "word": "8A",
+          "guess": "AKHILESH"
+        },
+        {
+          "word": "7A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "6D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "5A",
+          "guess": "SPRINTER"
+        },
+        {
+          "word": "1D",
+          "guess": "SLATE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

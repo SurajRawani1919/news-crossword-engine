@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "control-2-v1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#####N###",
+    "###GROK##",
+    "#B###E#T#",
+    "MARVEL#R#",
+    "#V#####I#",
+    "DUNE#K#B#",
+    "#M###I#A#",
+    "#ARSENAL#",
+    "#####G###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NOEL",
+      "clue": "Festive-sounding Tata whose lifetime trustee seat is in question",
+      "level": "medium",
+      "candidate": {
+        "answer": "NOEL",
+        "article_id": "A36",
+        "category": "business",
+        "evidence": "SDTT has five trustees, and only Noel Tata is its perpetual trustee.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Tata Trusts chair with a Christmassy name, facing a trustee shake-up",
+          "medium": "Festive-sounding Tata whose lifetime trustee seat is in question",
+          "hard": "Among five at the Dorabji body, only he holds a perpetual seat"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.8,
+          "hard": 0.4
+        },
+        "source": {
+          "title": "Regulator eases freeze on Sir Ratan Tata Trust; no lifetime tenure for 2 trustees",
+          "url": "https://www.hindustantimes.com/business/regulator-eases-freeze-on-sir-ratan-tata-trust-no-lifetime-tenure-for-2-trustees-101798593481683.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "GROK",
+      "clue": "Distillation of a competitor's answers reportedly helped school this xAI product",
+      "level": "hard",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "had secretly used the technology to train Grok, a rival AI chatbot developed by xAI",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+          "medium": "Musk's chatbot, whose trainers have lost access to Claude",
+          "hard": "Distillation of a competitor's answers reportedly helped school this xAI product"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BAVUMA",
+      "clue": "Temba, South Africa's captain, now second among Test batters",
+      "level": "easy",
+      "candidate": {
+        "answer": "BAVUMA",
+        "article_id": "A4",
+        "category": "sports",
+        "evidence": "South Africa captain Temba Bavuma jumped two spots to take the second position in the ICC Test rankings",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Temba, South Africa's captain, now second among Test batters",
+          "medium": "South Africa's skipper, now with only Joe Root above him in Tests",
+          "hard": "Scores of 84 and 56 helped him displace Harry Brook"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Vaibhav Sooryavanshi breaks into ICC T20I top 15 after 27-place jump; Temba Bavuma rises to career-best No. 2 in Test",
+          "url": "https://www.hindustantimes.com/cricket/vaibhav-sooryavanshi-breaks-into-icc-t20i-top-15-after-27-place-jump-temba-bavuma-rises-to-career-best-no-2-in-test-101798627534684.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "TRIBAL",
+      "clue": "Relating to Adivasi communities, whose welfare was debated in Parliament",
+      "level": "easy",
+      "candidate": {
+        "answer": "TRIBAL",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "centred on ensuring dignity, opportunities and inclusive development for tribal communities",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Relating to Adivasi communities, whose welfare was debated in Parliament",
+          "medium": "Like the communities at the centre of Modi's latest swipe at the Opposition",
+          "hard": "Describes the affairs that Jual Oram handles as Union Minister"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/30/parliament-discussion-exposed-lies-pm-modi-slams-opposition-over-tribal-debate",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MARVEL",
+      "clue": "Superhero studio behind the Avengers, now building a Canon Map of its stories",
+      "level": "easy",
+      "candidate": {
+        "answer": "MARVEL",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "The development comes as Marvel plans to conclude its multiverse saga",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Superhero studio behind the Avengers, now building a Canon Map of its stories",
+          "medium": "Kevin Feige's superhero studio, charting its own tangled continuity",
+          "hard": "Comics alone carried its storytelling for 65 of its 85 years"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Kevin Feige says Marvel Studios is developing 'Canon Map' database to track MCU continuity",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/kevin-feige-says-marvel-studios-is-developing-canon-map-database-to-track-mcu-continuity-101798621137766.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Sandy sci-fi saga reaching Chinese cinemas despite a robe row",
+      "level": "medium",
+      "candidate": {
+        "answer": "DUNE",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Denis Villeneuve returned to direct the final chapter of his Dune trilogy",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Sand hill, or Villeneuve's sci-fi saga whose third part opens in China",
+          "medium": "Sandy sci-fi saga reaching Chinese cinemas despite a robe row",
+          "hard": "Robert Pattinson joins this trilogy as the shapeshifter Scytale"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Dune: Part Three to release in China on December 31 despite Dalai Lama costume controversy that led to premiere cancellation",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-to-release-in-china-on-december-31-despite-dalai-lama-costume-controversy-that-led-to-premiere-cancellation-101798631412358.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Suhana's big-screen debut, with brother Aryan in an uncredited cameo",
+      "level": "hard",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "Shah Rukh Khan proved that he is still the star to beat at the Hindi box office by delivering yet another impressive start with King.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Chess piece, or Shah Rukh Khan's new film nearing ₹400 crore",
+          "medium": "Shah Rukh's royal new release, already past Dilwale's lifetime total",
+          "hard": "Suhana's big-screen debut, with brother Aryan in an uncredited cameo"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross ₹400 crore amid slowdown",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-slowdown-400-crore-siddharth-anand-dilwale-happy-new-year-jawan-pathaan-101798602543243.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "ARSENAL",
+      "clue": "Fulham away is their chance to stretch a three-point lead",
+      "level": "hard",
+      "candidate": {
+        "answer": "ARSENAL",
+        "article_id": "A9",
+        "category": "sports",
+        "evidence": "Manchester City blew the chance to apply pressure to Arsenal in the Premier League title race",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "North London's Gunners, still top as Manchester City slip up at Everton",
+          "medium": "League-leading London club smiling after Manchester City's goalless night at Everton",
+          "hard": "Fulham away is their chance to stretch a three-point lead"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.8,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Manchester City stumble, Brighton held by Spurs as Leeds thrash Hull 5-0",
+          "url": "https://www.hindustantimes.com/sports/football/manchester-city-stumble-brighton-held-by-spurs-as-leeds-thrash-hull-50-101798602696467.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

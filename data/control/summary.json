@@ -1,0 +1,16 @@
+{
+  "control": {
+    "puzzles": 12,
+    "mean_loss": 3.12,
+    "standard_error": 0.41,
+    "on_target": "32/108",
+    "mean_solved": 6.45
+  },
+  "final": {
+    "puzzles": 12,
+    "mean_loss": 1.99,
+    "standard_error": 0.35,
+    "on_target": "53/108",
+    "mean_solved": 5.48
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "trained_rounds": 2,
+  "player_model": {
+    "weights": [
+      1.652634195502359,
+      0.6756762788792673,
+      1.5631572809366747,
+      -0.27302235713538847
+    ]
+  },
+  "headline_share": 0.4,
+  "guidelines": [
+    "For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+    "If a better-known rival fits the clue equally well, add a detail that rules it out.",
+    "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+    "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+    "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+  ]
+}

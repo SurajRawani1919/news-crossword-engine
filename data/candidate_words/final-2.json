@@ -1,0 +1,1013 @@
+[
+  {
+    "answer": "PROTEAS",
+    "article_id": "A1",
+    "category": "sports",
+    "evidence": "Despite a couple of blips in this cycle, the Proteas have continued to play dominant cricket.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "South Africa's cricketers, named after a flower, leading the Test Championship race",
+      "medium": "Centurion win puts these floral-nicknamed cricketers on the brink of a Test final",
+      "hard": "Blooming title-holders: two wins from three matches will see them through"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "WTC final race heats up as Australia falter, India hopes hang by a thread; South Africa, New Zealand in pole position",
+      "url": "https://www.hindustantimes.com/cricket/wtc-final-race-heats-up-as-australia-falter-india-hopes-hang-by-a-thread-south-africa-new-zealand-in-pole-position-101798621586570.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "RAIN",
+    "article_id": "A2",
+    "category": "sports",
+    "evidence": "before rain halted the match, still 174 runs short of its target",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Wet weather that forced a draw in the Melbourne Test",
+      "medium": "Uninvited MCG visitor from above that denied Australia and New Zealand a result",
+      "hard": "What fell after tea, leaving Latham's men 174 short of their target?"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Rain plays a spoiler as 3rd test between Australia and New Zealand ends in a draw at the MCG",
+      "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/rain-plays-a-spoiler-as-3rd-test-between-australia-and-new-zealand-ends-in-a-draw-at-the-mcg-2",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "SWEEP",
+    "article_id": "A3",
+    "category": "sports",
+    "evidence": "Former chief selector Ajit Agarkar is hoping for a clean sweep when India take on Australia in the Border-Gavaskar Trophy Test series next month.",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Clean ___: winning every match, as Agarkar wants India to against Australia",
+      "medium": "Agarkar's 5-0 dream: a clean one, or a shot played on one knee",
+      "hard": "Broom's work that would lift India to 62.96 percentage points"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Agarkar's wish list for Indian cricket in 2027: A 5-0 win BGT and a World Cup",
+      "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/agarkars-wish-list-for-indian-cricket-in-2027-a-5-0-win-bgt-and-a-world-cup",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "BAVUMA",
+    "article_id": "A4",
+    "category": "sports",
+    "evidence": "Bavuma replaced England batter Harry Brook, who dropped to the fourth spot",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Temba, South Africa's captain, now second in the Test batting rankings",
+      "medium": "Surname of the Proteas skipper at a career-best second among Test batters",
+      "hard": "Surname of the batter whose 84 and 56 pushed Harry Brook down"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Vaibhav Sooryavanshi breaks into ICC T20I top 15 after 27-place jump; Temba Bavuma rises to career-best No. 2 in Test",
+      "url": "https://www.hindustantimes.com/cricket/vaibhav-sooryavanshi-breaks-into-icc-t20i-top-15-after-27-place-jump-temba-bavuma-rises-to-career-best-no-2-in-test-101798627534684.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "TRYON",
+    "article_id": "A5",
+    "category": "sports",
+    "evidence": "Tryon dismantled India's middle and lower order with an outstanding 5 for 16",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Chloe, South African spinner whose five wickets ended India's T20I streak",
+      "medium": "Surname of India's five-wicket tormentor; split it to test clothes for size",
+      "hard": "Left-arm spinner's surname: attempt, then working; she removed Harmanpreet with her third ball"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Marizanne Kapp, Chloe Tryon star as South Africa end India's record 12-match T20I winning streak",
+      "url": "https://www.hindustantimes.com/cricket/marizanne-kapp-chloe-tryon-star-as-south-africa-end-indias-record-12-match-t20i-winning-streak-101798599227047.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "CCTV",
+    "article_id": "A6",
+    "category": "sports",
+    "evidence": "his mother once caught the young batter leaving the house late at night on CCTV",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Security camera system, in short, that caught Abhishek's late-night outings",
+      "medium": "Abbreviated watcher that gave away Abhishek's night-time escapes from Yuvraj's house",
+      "hard": "What Yuvraj's mother checked to log a 10 PM departure, in short"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "'He wasn't listening to me': Yuvraj Singh recalls Abhishek Sharma's late-night escapes, reveals 90-run punishment",
+      "url": "https://www.hindustantimes.com/cricket/he-wasnt-listening-to-me-yuvraj-singh-recalls-abhishek-sharmas-late-night-escapes-reveals-90-run-punishment-101798610832058.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "BAT",
+    "article_id": "A7",
+    "category": "sports",
+    "evidence": "A cricket bat signed by former Pakistan captain Imran Khan has reportedly attracted a staggering winning bid",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Willow wielded by cricketers; one signed by Imran Khan fetched $651,000",
+      "medium": "Imran's autograph turned this piece of cricket gear into a $651,000 prize",
+      "hard": "Willow item listed at $15,000; it drew 18 bids for a Karachi hospital"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Imran Khan's signed bat attracts staggering $651,000 bid at charity auction, winning bidder gets emptional",
+      "url": "https://www.hindustantimes.com/cricket/imran-khans-signed-bat-attracts-staggering-651-000-bid-at-charity-auction-winning-bidder-gets-emptional-101798648364877.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "ARBITER",
+    "article_id": "A8",
+    "category": "sports",
+    "evidence": "He approached the arbiter immediately after the encounter ended to raise his concern.",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 3,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Chess's version of a referee, to whom Niemann complained about Carlsen's swearing",
+      "medium": "Chess official, beginning with A, who heard Niemann's complaint about Carlsen",
+      "hard": "Not a referee, but the board-game official who 'should have stepped in'"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "‘He swore quite loudly’: Hans Niemann takes issue with Magnus Carlsen after tense World Blitz draw",
+      "url": "https://www.hindustantimes.com/sports/others/he-swore-quite-loudly-hans-niemann-takes-issue-with-magnus-carlsen-after-tense-world-blitz-draw-101798625414271.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "EVERTON",
+    "article_id": "A9",
+    "category": "sports",
+    "evidence": "Everton are now winless in eight league games",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Liverpool's blue football club, nicknamed the Toffees, who held Manchester City 0-0",
+      "medium": "Merseyside club that frustrated Manchester City in a goalless draw",
+      "hard": "Sticky spell: Moyes's men are winless in eight league games"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Manchester City stumble, Brighton held by Spurs as Leeds thrash Hull 5-0",
+      "url": "https://www.hindustantimes.com/sports/football/manchester-city-stumble-brighton-held-by-spurs-as-leeds-thrash-hull-50-101798602696467.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "GIANTS",
+    "article_id": "A11",
+    "category": "sports",
+    "evidence": "The New York Giants have continued to struggle with injuries at quarterback this season",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "New York NFL team, or very large folk, needing a quarterback",
+      "medium": "New York's oversized NFL side, seeking quarterback cover for McCarthy",
+      "hard": "Beanstalk-dwellers' namesakes: their third starting quarterback broke a thumb against Detroit"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Aaron Rodgers among four potential QB additions Giants could explore after J.J. McCarthy’s injury",
+      "url": "https://www.hindustantimes.com/sports/us-sports/aaron-rodgers-among-four-potential-qb-additions-giants-could-explore-after-j-j-mccarthy-s-injury-101798584274992.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "CALICUT",
+    "article_id": "A12",
+    "category": "sports",
+    "evidence": "helping Calicut FC clinch the league title",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Kozhikode's older name, and Leo David's club before Chennaiyin FC",
+      "medium": "Kerala city whose football club has lost Leo David to Chennaiyin",
+      "hard": "Malabar city whose champions were fired by a Brazilian's seven goals"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Chennaiyin FC sign Super League Kerala star Leo David",
+      "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/30/chennaiyin-fc-sign-super-league-kerala-star-leo-david",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "HOCKEY",
+    "article_id": "A13",
+    "category": "sports",
+    "evidence": "The 30-year-old from Jalandhar took up hockey at the age of six",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Stick-and-ball sport in which Sukhjeet Singh won Olympic bronze for India",
+      "medium": "Sukhjeet's team sport, which brought India bronze at Paris 2024",
+      "hard": "Jalandhar boy stuck with this sport from six, inspired by father Ajit"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Sukhjeet ready for fresh challenge after Paris Olympics bronze",
+      "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/30/sukhjeet-ready-for-fresh-challenge-after-paris-olympics-bronze",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "ASHES",
+    "article_id": "A14",
+    "category": "sports",
+    "evidence": "his participation in Australia's next Ashes campaign in England remains uncertain",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Urn-sized prize contested by England and Australia; Steve Smith's next campaign is uncertain",
+      "medium": "Steve Smith isn't retiring, but may miss this cricket series in England",
+      "hard": "What's left after a fire; a 37-year-old New York resident may miss them"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "It's all news to me: Steve Smith dismisses retirement speculations",
+      "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/its-all-news-to-me-steve-smith-dismisses-retirement-speculations",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "A15",
+    "category": "entertainment",
+    "evidence": "marks the theatrical debut of Shah Rukh’s daughter Suhana Khan",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Shah Rukh Khan's daughter, making her theatrical debut in King",
+      "medium": "First name of the star kid making her big-screen bow in King"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross ₹400 crore amid slowdown",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-slowdown-400-crore-siddharth-anand-dilwale-happy-new-year-jawan-pathaan-101798602543243.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "RADIO",
+    "article_id": "A16",
+    "category": "entertainment",
+    "evidence": "It stars Vishnu and Mamitha as a teacher and a radio jockey who form an unlikely bond",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Broadcasting medium with jockeys, like Mamitha Baiju's character in Irandu Vaanam",
+      "medium": "Sound medium that brings Vishnu Vishal and Mamitha together in Irandu Vaanam",
+      "hard": "On-air medium through which Ram's teacher finds love across time"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.2,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rajinikanth meets Irandu Vaanam star Vishnu Vishal, praises his script selection and performance amid record-breaking box office success of the film",
+      "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/rajiniknath-meets-irandu-vaanam-star-vishnu-vishal-praises-his-script-selection-and-performance-amid-record-breaking-box-office-success-of-the-film-101798632368055.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "KOFFEE",
+    "article_id": "A17",
+    "category": "entertainment",
+    "evidence": "Kangana Ranaut appeared on the fifth season of Koffee with Karan in 2017",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Karan Johar's chat-show brew, spelt with a K, where Kangana cried nepotism",
+      "medium": "Misspelt drink in the talk-show title where Kangana's nepotism jibe stayed in",
+      "hard": "Title beverage, oddly spelt, on a show Rangoon's stars visited in 2017"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.2,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Karan Johar refused to remove Kangana Ranaut's ‘flag bearer of nepotism’ remark from Koffee with Karan episode, says there are repercussions still now",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-says-he-refused-to-remove-kangana-ranaut-flag-bearer-of-nepotism-remark-from-the-episode-admits-there-are-repercussions-still-now-101798644405245.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "RASHMIKA",
+    "article_id": "A18",
+    "category": "entertainment",
+    "evidence": "the film marked Rashmika's first time in front of the camera",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Actress Mandanna, left untagged in Rishab Shetty's Kirik Party anniversary post",
+      "medium": "First name of Kirik Party's heroine, pictured but not tagged by Rishab",
+      "hard": "Udaipur bride's first name; a 2016 campus film was her debut"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Internet reacts after Rishab Shetty skips tagging Rakshit's ex-fiancé Rashmika Mandanna in post on Kirik Party completing 10 years of release",
+      "url": "https://www.hindustantimes.com/entertainment/others/internet-reacts-after-rishab-shetty-skips-tagging-rakshit-shetty-ex-fiance-rashmika-mandanna-in-post-on-kirik-party-101798641098835.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "TRAILER",
+    "article_id": "A19",
+    "category": "entertainment",
+    "evidence": "The trailer ends with old footage of a young Ajith saying",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Short film promo, like the one just out for Ajith's Gladiators",
+      "medium": "Ajith's Gladiators got this multilingual preview ahead of its January 14 release",
+      "hard": "Something towed; this one runs 2 minutes 19 seconds, in several languages"
+    },
+    "access": {
+      "easy": 0.8,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Gladiators trailer: Ajith Kumar insists he loves both cinema and racing in documentary hitting screens on January 14",
+      "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/gladiators-trailer-ajith-kumar-insists-he-loves-both-cinema-and-racing-in-documentary-hitting-screens-on-january-14-101798634310093.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "ROBE",
+    "article_id": "A20",
+    "category": "entertainment",
+    "evidence": "the film's costume designer reportedly said in an interview that a robe worn by lead actor",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Monk's loose garment; Chalamet's in Dune sparked a row in China",
+      "medium": "Monkish garment Chalamet wears in Dune, at the heart of China's row",
+      "hard": "Bath-time wrap; a designer's remark about Paul Atreides's version caused a stir"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Dune: Part Three to release in China on December 31 despite Dalai Lama costume controversy that led to premiere cancellation",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-to-release-in-china-on-december-31-despite-dalai-lama-costume-controversy-that-led-to-premiere-cancellation-101798631412358.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "HOGWARTS",
+    "article_id": "A21",
+    "category": "entertainment",
+    "evidence": "The return to Hogwarts has clearly struck a chord with Indian audiences.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.875,
+    "clues": {
+      "easy": "Harry Potter's school of witchcraft, back on screen in HBO's record-breaking series",
+      "hard": "Its admission letter reaches Petunia's nephew; John Lithgow now plays its head"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Harry Potter series breaks records in India with 1.2 crore viewers in three days, becomes JioHotstar's biggest international show opener",
+      "url": "https://www.hindustantimes.com/entertainment/web-series/harry-potter-series-breaks-records-in-india-with-1-2-crore-viewers-in-three-days-becomes-jiohotstar-biggest-international-show-opener-101798630708092.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "BASSI",
+    "article_id": "A22",
+    "category": "entertainment",
+    "evidence": "Bassi's live show has travelled across 77 cities",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Surname of comedian Anubhav Singh, whose stand-up special is heading to cinemas",
+      "medium": "Stand-up comic's surname: his Kisi Ko Batana Mat reaches PVR INOX screens",
+      "hard": "Comic's surname, sounds like 'bus' plus 'see'; his show toured 77 cities"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Anubhav Singh Bassi's stand-up special 'Kisi Ko Batana Mat' to release in theatres on January 8",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/anubhav-singh-bassi-s-stand-up-special-kisi-ko-batana-mat-to-release-in-theatres-on-january-8-101798626969592.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "LAVANI",
+    "article_id": "A23",
+    "category": "entertainment",
+    "evidence": "the renowned Maharashtrian Lavani and Tamasha artist",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 3,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Maharashtrian folk dance performed by the artist who inspired Shraddha Kapoor's Eetha"
+    },
+    "access": {
+      "easy": 1.0
+    },
+    "source": {
+      "title": "Shraddha Kapoor calls word-of-mouth appreciation for Eetha her biggest award, says it cannot be bought",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/shraddha-kapoor-calls-word-of-mouth-appreciation-for-eetha-her-biggest-award-says-it-cannot-be-bought-laxman-utekar-101798624520696.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "KBC",
+    "article_id": "A24",
+    "category": "entertainment",
+    "evidence": "The veteran star has been the face of KBC since the quiz show's launch in 2000.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Amitabh Bachchan's quiz show, in short, where he recalled meeting Virat Kohli",
+      "medium": "Hot-seat show, in short, where Bachchan called Virat Kohli spiritual",
+      "hard": "Lock it in: this quiz, abbreviated, reached 100 episodes in season 18"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Amitabh Bachchan says Virat Kohli has a spiritual personality, recalls meeting cricketer in Rishikesh",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-says-virat-kohli-has-a-spiritual-personality-recalls-meeting-cricketer-in-rishikesh-101798620859047.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "MARVEL",
+    "article_id": "A25",
+    "category": "entertainment",
+    "evidence": "Marvel plans to conclude its multiverse saga",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Avengers studio building a 'Canon Map' to track its storylines",
+      "medium": "Superhero studio, or a wonder, whose boss Kevin Feige is mapping continuity",
+      "hard": "To be amazed; also a publisher with 85 years of stories to catalogue"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Kevin Feige says Marvel Studios is developing 'Canon Map' database to track MCU continuity",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/kevin-feige-says-marvel-studios-is-developing-canon-map-database-to-track-mcu-continuity-101798621137766.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "SHRIMP",
+    "article_id": "A27",
+    "category": "entertainment",
+    "evidence": "introduces him as an ordinary, bespectacled man working at a shrimp farm",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Small edible crustacean, farmed by Chiranjeevi's character in Kaaka",
+      "medium": "Crustacean raised at the farm where Chiranjeevi works in Kaaka",
+      "hard": "Slang for a small person; a magnet in its tank finds weapons"
+    },
+    "access": {
+      "easy": 0.6,
+      "medium": 0.6,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Chiranjeevi offered Bobby Kolli a car after Waltair Veerayya's ₹200 crore success, director reveals he turned it down",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-offered-bobby-kolli-a-car-after-waltair-veerayya-200-crore-success-director-reveals-he-turned-it-down-101798602413435.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "ANIME",
+    "article_id": "A28",
+    "category": "entertainment",
+    "evidence": "The makers of the popular anime, Demon Slayer, have acted on a viral AI movie made by fans",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Japanese cartoon style of Demon Slayer, whose AI fan film was removed",
+      "medium": "Demon Slayer's genre, a Japanese screen export hit by an AI copycat",
+      "hard": "Manga's moving counterpart; one fan spent five days and $2,000 imitating it"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Demon Slayer makers pull down fanmade AI Sunrise Countdown film after it goes viral",
+      "url": "https://www.hindustantimes.com/entertainment/others/demon-slayer-makers-pull-down-fanmade-ai-sunrise-countdown-film-after-it-goes-viral-101798597155431.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "ORAM",
+    "article_id": "A29",
+    "category": "politics",
+    "evidence": "Modi also praised Union Tribal Affairs Minister Jual Oram for his speech in Parliament",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Jual, Union Tribal Affairs Minister, praised by Modi for his Parliament speech",
+      "medium": "Tribal Affairs Minister's surname: Modi hailed his speech in the House debate",
+      "hard": "Roam around for this Odisha MP's surname; the PM praised his grassroots experience"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/30/parliament-discussion-exposed-lies-pm-modi-slams-opposition-over-tribal-debate",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "MISRI",
+    "article_id": "A30",
+    "category": "politics",
+    "evidence": "Veteran diplomat Pavan Kapoor took over as foreign secretary on Wednesday, replacing Vikram Misri",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Vikram, the foreign secretary who has handed over to Pavan Kapoor",
+      "medium": "Surname of the diplomat Pavan Kapoor has replaced as foreign secretary",
+      "hard": "Diplomat's surname, like sugar candy; he was private secretary to three prime ministers"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Senior diplomat Pavan Kapoor assumes charge as new foreign secretary",
+      "url": "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "MADURAI",
+    "article_id": "A34",
+    "category": "politics",
+    "evidence": "the Madurai bench of the Madras High Court struck down 10 Backward Class (BC) and Most Backward Class (MBC) reservation entries",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Tamil Nadu's Meenakshi temple city, whose High Court bench struck down quotas",
+      "medium": "Temple city whose High Court bench axed Tamil Nadu's Christian convert quotas",
+      "hard": "Vaigai-side city where judges struck out ten entries on December 22"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Tamil Nadu moves top court after HC strikes down quota for Christian communities",
+      "url": "https://www.hindustantimes.com/india-news/tamil-nadu-moves-supreme-court-court-against-madras-high-court-order-striking-down-quota-for-christian-fishing-communities-101798630662938.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "SEBI",
+    "article_id": "A35",
+    "category": "business",
+    "evidence": "SEBI employees will be required to obtain prior approval from the Office of the Ethics Committee",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "India's stock market regulator, in short, tightening staff property rules",
+      "medium": "Market watchdog, in short, that wants staff to clear property deals first",
+      "hard": "Mumbai-based body, in short, whose new Regulation 65A involves an ethics committee"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "SEBI tightens property transaction rules for employees, mandates prior nod for dealings with official contacts",
+      "url": "https://www.hindustantimes.com/business/sebi-tightens-property-transaction-rules-for-employees-mandates-prior-nod-for-dealings-with-official-contacts-101798627891429.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "NOEL",
+    "article_id": "A36",
+    "category": "business",
+    "evidence": "could create a fresh headache for Tata Trusts chair Noel Tata",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Christmassy first name of the Tata Trusts chair facing a trustee shake-up",
+      "medium": "First name of the Tata facing a decision over lifetime trustee seats",
+      "hard": "Carol word; he, Jimmy and Jehangir must choose one permanent seat-holder"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Regulator eases freeze on Sir Ratan Tata Trust; no lifetime tenure for 2 trustees",
+      "url": "https://www.hindustantimes.com/business/regulator-eases-freeze-on-sir-ratan-tata-trust-no-lifetime-tenure-for-2-trustees-101798593481683.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "PANIPAT",
+    "article_id": "A37",
+    "category": "business",
+    "evidence": "powered by blended fuel made at Indian Oil Corporation’s Panipat refinery",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Haryana city of three famous battles, whose refinery made green jet fuel",
+      "medium": "Haryana refinery city that fuelled Air India's greener flight to London",
+      "hard": "Old battlefield where used cooking oil helped a plane reach London"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "India drafts 5% SAF blending mandate for international flights by 2030, starting at 1% in 2027",
+      "url": "https://www.hindustantimes.com/business/india-drafts-5-saf-blending-mandate-for-international-flights-by-2030-starting-at-1-in-2027-101798606019089.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "FLAVOURS",
+    "article_id": "A40",
+    "category": "business",
+    "evidence": "The ice cream chain, which is famous for its 31 flavours",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Vanilla, chocolate and others; Baskin-Robbins, now closing stores, boasts 31",
+      "medium": "Tasty choices, 31 at Baskin-Robbins, that couldn't save 96 US stores",
+      "hard": "Tastes sampled from tiny pink spoons at a chain born in 1945"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Baskin-Robbins shuts 96 US stores in 2026 as falling ice cream sales hit demand across 26 states",
+      "url": "https://www.hindustantimes.com/world-news/us-news/baskinrobbins-shuts-96-us-stores-in-2026-as-falling-ice-cream-sales-hit-demand-across-26-states-101798641129615.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "GROK",
+    "article_id": "A41",
+    "category": "tech",
+    "evidence": "had secretly used the technology to train Grok, a rival AI chatbot developed by xAI",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+      "medium": "Musk's chatbot at the centre of Anthropic's block on SpaceX engineers"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+      "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "MUSE",
+    "article_id": "A42",
+    "category": "tech",
+    "evidence": "He concluded the post by talking about Meta’s new AI product Muse.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Artist's inspiration, and the Meta AI product praised in Alexandr Wang's apology",
+      "medium": "Meta AI product, named like a Greek goddess of arts, that Wang touts",
+      "hard": "Ponder this: the product plugged at the end of a tech chief's apology"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+      "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "NVIDIA",
+    "article_id": "A43",
+    "category": "tech",
+    "evidence": "In September 2026, Nvidia announced an agreement to acquire Hugging Face",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Chip giant that has agreed to buy AI startup Hugging Face",
+      "medium": "Chipmaker embracing Hugging Face in a deal worth about $12.93 billion",
+      "hard": "Graphics pioneer that invested in 2023, then agreed a near-tripled price in September"
+    },
+    "access": {
+      "easy": 0.6,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "The French co-founder of Hugging Face, a $12.9bn startup, started his career as an Infosys intern",
+      "url": "https://www.hindustantimes.com/trending/the-french-co-founder-of-hugging-face-a-12-9bn-startup-started-his-career-as-an-infosys-intern-101798599051622.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "ARTEMIS",
+    "article_id": "A44",
+    "category": "tech",
+    "evidence": "NASA aims to return astronauts to the lunar surface in 2028 through its Artemis program",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.625,
+    "clues": {
+      "easy": "NASA's moon programme, named after Apollo's twin, targeting a 2028 landing",
+      "medium": "NASA's lunar programme, named after a Greek goddess, as SpaceX plans moon satellites"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "SpaceX seeks US approval for 605 moon satellites as Elon Musk plans Lunarlink communications network",
+      "url": "https://www.hindustantimes.com/world-news/us-news/spacex-seeks-us-approval-for-605-moon-satellites-as-elon-musk-plans-lunarlink-communications-network-101798568818266.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "THRONE",
+    "article_id": "A45",
+    "category": "other",
+    "evidence": "Altannar sat on a throne dressed in colourful robes",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Monarch's ceremonial seat; an 11-year-old took one as Mongolia's Buddhist leader",
+      "medium": "Mongolia's new Buddhist leader, 11, took this ceremonial seat",
+      "hard": "Altannar's seat in Ulaanbaatar; in fiction, there's a game of them"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "US-born 11-year-old becomes Mongolia’s top Buddhist leader",
+      "url": "https://www.hindustantimes.com/trending/usborn-11-year-old-becomes-mongolia-s-top-buddhist-leader-101798650571821.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "SLOTH",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "The airport specimen is considered the most complete ground sloth skeleton of its kind found in Washington state.",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Slow-moving animal whose giant Ice Age cousin was found under Seattle's airport",
+      "medium": "Giant Ice Age beast, with a lazy name, unearthed during airport runway work"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Crews extending an airport runway in SeaTac, Washington, in 1961 found a giant ground sloth that lived 12,000 to 13,000 years ago",
+      "url": "https://www.hindustantimes.com/world-news/us-news/crews-extending-an-airport-runway-in-seatac-washington-in-1961-found-a-giant-ground-sloth-that-lived-12-000-to-13-000-years-ago-101798539624310.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "FOSSIL",
+    "article_id": "A47",
+    "category": "other",
+    "evidence": "the fossil was carefully taken to National Museum Cardiff",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Preserved prehistoric trace, like the dinosaur footprint a Welsh girl spotted",
+      "medium": "Rock-bound relic: what Lily, four, spotted on a Welsh beach",
+      "hard": "Old fogey, or Lily's ten-centimetre find now kept in Cardiff"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "A 4-year-old girl walking on a Welsh beach with her father in 2021 spotted a dinosaur footprint; it was 220 million years old",
+      "url": "https://www.hindustantimes.com/world-news/a-4-year-old-girl-walking-on-a-welsh-beach-with-her-father-in-2021-spotted-a-dinosaur-footprint-it-was-220-million-years-old-101798544750283.html",
+      "published_date": "2026-12-30"
+    }
+  },
+  {
+    "answer": "TURTLE",
+    "article_id": "A48",
+    "category": "other",
+    "evidence": "Myrtle is a green sea turtle",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Shelled sea creature like Myrtle, a Boston aquarium resident since 1970",
+      "medium": "Myrtle rhymes with this shelled reptile, her own kind, at Boston's aquarium",
+      "hard": "Salad-loving patient weighing 488 pounds, hoisted by crane for a shell check"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "A sea turtle named Myrtle arrived at a Boston aquarium in 1970; 56 years later, she is still there and weighs nearly 500 pounds",
+      "url": "https://www.hindustantimes.com/world-news/a-sea-turtle-named-myrtle-arrived-at-a-boston-aquarium-in-1970-56-years-later-she-is-still-there-and-weighs-nearly-500-pounds-101798543735699.html",
+      "published_date": "2026-12-30"
+    }
+  }
+]

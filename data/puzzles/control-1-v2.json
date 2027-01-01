@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "control-1-v2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#########",
+    "#HOGWARTS",
+    "########U",
+    "#SNOW#B#H",
+    "##V##TATA",
+    "##I###G#N",
+    "BODHANA#A",
+    "##I###N##",
+    "COAL#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "HOGWARTS",
+      "clue": "Showrunner Francesca Gardiner wanted this place to feel real enough to enter",
+      "level": "hard",
+      "candidate": {
+        "answer": "HOGWARTS",
+        "article_id": "A28",
+        "category": "entertainment",
+        "evidence": "as they embark on their first year at Hogwarts School of Witches and Wizardry",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Harry Potter's school of magic, back on screen in HBO's record-breaking series",
+          "medium": "Fictional school drawing millions of viewers to HBO",
+          "hard": "Showrunner Francesca Gardiner wanted this place to feel real enough to enter"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Harry Potter and the Philosopher’s Stone series sets HBO record with 46.8 million viewers in three days, beats House of the Dragon",
+          "url": "https://www.hindustantimes.com/entertainment/tv/harry-potter-tv-series-brings-record-audience-to-hbo-101798493654657.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+      "level": "easy",
+      "candidate": {
+        "answer": "SUHANA",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "marks the theatrical debut of his daughter Suhana Khan",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+          "medium": "Star kid sharing the screen with her father in King",
+          "hard": "Debutante praised with Abhishek and Anil, though the screenplay drew flak"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 5: Shah Rukh Khan film crosses ₹350 crore, still 30% behind the pace of Jawan, Pathaan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-5-shah-rukh-khan-film-crosses-rs-350-crore-still-30-behind-the-pace-of-jawan-pathaan-101798522365070.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SNOW",
+      "clue": "Winter fall that could bury parts of the Sierra Nevada",
+      "level": "medium",
+      "candidate": {
+        "answer": "SNOW",
+        "article_id": "A46",
+        "category": "other",
+        "evidence": "some higher-elevation locations in the Sierra Nevada could receive up to 12 feet of snow through the weekend",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "White winter flakes, up to 12 feet of which threaten California's mountains",
+          "medium": "Winter fall that could bury parts of the Sierra Nevada",
+          "hard": "Over two feet of it hit parts of the central Appalachians"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "California weather alert: Heavy rain, flooding and 12 feet of snow threaten New Year's Eve travel",
+          "url": "https://www.hindustantimes.com/world-news/us-news/california-weather-alert-heavy-rain-floods-12-feet-of-snow-threaten-new-years-eve-travel-in-san-francisco-lake-tahoe-santa-monica-santa-barbara-101798559725699.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Its shares barely moved premarket as Intel, AMD and Broadcom slipped",
+      "level": "hard",
+      "candidate": {
+        "answer": "NVIDIA",
+        "article_id": "A36",
+        "category": "business",
+        "evidence": "Nvidia CEO Jensen Huang and US Commerce Secretary Howard Lutnick have faced questions from lawmakers.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "AI chip giant led by Jensen Huang, facing heat over China exports",
+          "medium": "AI chipmaker under scrutiny over how its products reached China",
+          "hard": "Its shares barely moved premarket as Intel, AMD and Broadcom slipped"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Dow futures fall 105 points, S&P 500 and Nasdaq 100 dip as AI worries and rising Treasury yields weigh on Wall Street",
+          "url": "https://www.hindustantimes.com/world-news/us-news/dow-futures-fall-105-points-s-p-500-and-nasdaq-100-dip-as-ai-worries-and-rising-treasury-yields-weigh-on-wall-street-101798550948274.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "BAGAN",
+      "clue": "Mohun's partner in the name of the club Kratky now coaches",
+      "level": "medium",
+      "candidate": {
+        "answer": "BAGAN",
+        "article_id": "A6",
+        "category": "sports",
+        "evidence": "Mohun Bagan resume training on January 2 at the club ground.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Mohun ___, Kolkata football giants with Petr Kratky as new coach",
+          "medium": "Mohun's partner in the name of the club Kratky now coaches"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.6
+        },
+        "source": {
+          "title": "Petr Kratky, Mohun Bagan Super Giant's fourth coach in 13 months",
+          "url": "https://www.hindustantimes.com/sports/football/petr-kratky-mohun-bagan-super-giants-fourth-coach-in-13-months-101798547212519.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "TATA",
+      "clue": "Surname of Noel, who opposed a third term for Chandrasekaran",
+      "level": "hard",
+      "candidate": {
+        "answer": "TATA",
+        "article_id": "A40",
+        "category": "business",
+        "evidence": "a rift within the Tata Trusts over leadership and listing of the group’s holding company",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Salt-to-software business house whose trusts must settle their rift by January 15",
+          "medium": "Business family name on the trusts told to end their feud",
+          "hard": "Surname of Noel, who opposed a third term for Chandrasekaran"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Tata Trusts asked to resolve rift by January 15 'or face legal action’",
+          "url": "https://www.hindustantimes.com/business/tata-trusts-get-jan-15-deadline-to-resolve-rift-101798507645626.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BODHANA",
+      "clue": "She outlasted Humpy in 52 moves with Black to stay unbeaten",
+      "level": "hard",
+      "candidate": {
+        "answer": "BODHANA",
+        "article_id": "A2",
+        "category": "sports",
+        "evidence": "Bodhana capped her astonishing unbeaten run on Day 1 by beating Indian GM Koneru Humpy in 52 moves with Black pieces.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "First name of British chess prodigy Sivanandan, 11, starring at the World Blitz",
+          "medium": "British girl, 11, who ended day one second in women's world blitz",
+          "hard": "She outlasted Humpy in 52 moves with Black to stay unbeaten"
+        },
+        "access": {
+          "easy": 0.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Arjun Erigaisi, Magnus Carlsen one point from leader Niemann, Bodhana dazzles",
+          "url": "https://www.hindustantimes.com/sports/others/arjun-erigaisi-magnus-carlsen-one-point-from-leader-niemann-bodhana-dazzles-101798563154968.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "COAL",
+      "clue": "Thermal plants got a record daily delivery of this fuel",
+      "level": "medium",
+      "candidate": {
+        "answer": "COAL",
+        "article_id": "A37",
+        "category": "business",
+        "evidence": "Total coal stocks at thermal power plants stood at 27.214 MT as of December 27",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Black fuel that reached India's power plants in record quantity",
+          "medium": "Thermal plants got a record daily delivery of this fuel",
+          "hard": "About 482 rakes a day carried it to the power sector in December"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Coal supply to power plants hits record 2.778 MT in a day; stocks cross 27 MT",
+          "url": "https://www.hindustantimes.com/business/coal-supply-to-power-plants-hits-record-2-778-mt-in-a-day-stocks-cross-27-mt-101798538326340.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

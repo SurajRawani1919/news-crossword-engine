@@ -1,0 +1,290 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####GROK#",
+    "#####A##S",
+    "###B#S##W",
+    "###A#H##E",
+    "B##V#MUSE",
+    "A##U#I##P",
+    "S##M#KBC#",
+    "SUHANA###",
+    "I########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "GROK",
+      "clue": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+      "level": "easy",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "had secretly used the technology to train Grok, a rival AI chatbot developed by xAI",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+          "medium": "Musk's chatbot at the centre of Anthropic's block on SpaceX engineers"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "RASHMIKA",
+      "clue": "Udaipur bride's first name; a 2016 campus film was her debut",
+      "level": "hard",
+      "candidate": {
+        "answer": "RASHMIKA",
+        "article_id": "A18",
+        "category": "entertainment",
+        "evidence": "the film marked Rashmika's first time in front of the camera",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Actress Mandanna, left untagged in Rishab Shetty's Kirik Party anniversary post",
+          "medium": "First name of Kirik Party's heroine, pictured but not tagged by Rishab",
+          "hard": "Udaipur bride's first name; a 2016 campus film was her debut"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.8,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Internet reacts after Rishab Shetty skips tagging Rakshit's ex-fiancé Rashmika Mandanna in post on Kirik Party completing 10 years of release",
+          "url": "https://www.hindustantimes.com/entertainment/others/internet-reacts-after-rishab-shetty-skips-tagging-rakshit-shetty-ex-fiance-rashmika-mandanna-in-post-on-kirik-party-101798641098835.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SWEEP",
+      "clue": "Broom's work that would lift India to 62.96 percentage points",
+      "level": "hard",
+      "candidate": {
+        "answer": "SWEEP",
+        "article_id": "A3",
+        "category": "sports",
+        "evidence": "Former chief selector Ajit Agarkar is hoping for a clean sweep when India take on Australia in the Border-Gavaskar Trophy Test series next month.",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Clean ___: winning every match, as Agarkar wants India to against Australia",
+          "medium": "Agarkar's 5-0 dream: a clean one, or a shot played on one knee",
+          "hard": "Broom's work that would lift India to 62.96 percentage points"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Agarkar's wish list for Indian cricket in 2027: A 5-0 win BGT and a World Cup",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/agarkars-wish-list-for-indian-cricket-in-2027-a-5-0-win-bgt-and-a-world-cup",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "BAVUMA",
+      "clue": "Surname of the batter whose 84 and 56 pushed Harry Brook down",
+      "level": "hard",
+      "candidate": {
+        "answer": "BAVUMA",
+        "article_id": "A4",
+        "category": "sports",
+        "evidence": "Bavuma replaced England batter Harry Brook, who dropped to the fourth spot",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Temba, South Africa's captain, now second in the Test batting rankings",
+          "medium": "Surname of the Proteas skipper at a career-best second among Test batters",
+          "hard": "Surname of the batter whose 84 and 56 pushed Harry Brook down"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Vaibhav Sooryavanshi breaks into ICC T20I top 15 after 27-place jump; Temba Bavuma rises to career-best No. 2 in Test",
+          "url": "https://www.hindustantimes.com/cricket/vaibhav-sooryavanshi-breaks-into-icc-t20i-top-15-after-27-place-jump-temba-bavuma-rises-to-career-best-no-2-in-test-101798627534684.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "BASSI",
+      "clue": "Comic's surname, sounds like 'bus' plus 'see'; his show toured 77 cities",
+      "level": "hard",
+      "candidate": {
+        "answer": "BASSI",
+        "article_id": "A22",
+        "category": "entertainment",
+        "evidence": "Bassi's live show has travelled across 77 cities",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Surname of comedian Anubhav Singh, whose stand-up special is heading to cinemas",
+          "medium": "Stand-up comic's surname: his Kisi Ko Batana Mat reaches PVR INOX screens",
+          "hard": "Comic's surname, sounds like 'bus' plus 'see'; his show toured 77 cities"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Anubhav Singh Bassi's stand-up special 'Kisi Ko Batana Mat' to release in theatres on January 8",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/anubhav-singh-bassi-s-stand-up-special-kisi-ko-batana-mat-to-release-in-theatres-on-january-8-101798626969592.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "MUSE",
+      "clue": "Ponder this: the product plugged at the end of a tech chief's apology",
+      "level": "hard",
+      "candidate": {
+        "answer": "MUSE",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He concluded the post by talking about Meta’s new AI product Muse.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Artist's inspiration, and the Meta AI product praised in Alexandr Wang's apology",
+          "medium": "Meta AI product, named like a Greek goddess of arts, that Wang touts",
+          "hard": "Ponder this: the product plugged at the end of a tech chief's apology"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+          "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "KBC",
+      "clue": "Amitabh Bachchan's quiz show, in short, where he recalled meeting Virat Kohli",
+      "level": "easy",
+      "candidate": {
+        "answer": "KBC",
+        "article_id": "A24",
+        "category": "entertainment",
+        "evidence": "The veteran star has been the face of KBC since the quiz show's launch in 2000.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Amitabh Bachchan's quiz show, in short, where he recalled meeting Virat Kohli",
+          "medium": "Hot-seat show, in short, where Bachchan called Virat Kohli spiritual",
+          "hard": "Lock it in: this quiz, abbreviated, reached 100 episodes in season 18"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Amitabh Bachchan says Virat Kohli has a spiritual personality, recalls meeting cricketer in Rishikesh",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-says-virat-kohli-has-a-spiritual-personality-recalls-meeting-cricketer-in-rishikesh-101798620859047.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her theatrical debut in King",
+      "level": "easy",
+      "candidate": {
+        "answer": "SUHANA",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "marks the theatrical debut of Shah Rukh’s daughter Suhana Khan",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shah Rukh Khan's daughter, making her theatrical debut in King",
+          "medium": "First name of the star kid making her big-screen bow in King"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross ₹400 crore amid slowdown",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-slowdown-400-crore-siddharth-anand-dilwale-happy-new-year-jawan-pathaan-101798602543243.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.92,
+    "entertainment_fan": 5.89,
+    "current_affairs_fan": 5.5
+  }
+}

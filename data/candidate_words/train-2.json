@@ -1,0 +1,1028 @@
+[
+  {
+    "answer": "ANFIELD",
+    "article_id": "A1",
+    "category": "sports",
+    "evidence": "At Anfield, Gakpo extended his habit of scoring against Tottenham to lift Liverpool into third place.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Liverpool's home ground, where Gakpo's double sank Spurs",
+      "medium": "Merseyside stadium where Tottenham came unstuck on Saturday",
+      "hard": "Ground where a Dutchman has six goals in seven games against one visitor"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Erling Haaland fires Manchester City to victory over Hull, Liverpool sink Tottenham Hotspur",
+      "url": "https://www.hindustantimes.com/sports/football/erling-haaland-fires-manchester-city-to-victory-over-hull-liverpool-sink-tottenham-hotspur-101797733334690.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "ARTETA",
+    "article_id": "A2",
+    "category": "sports",
+    "evidence": "Arteta brought his own style to Arsenal",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.875,
+    "clues": {
+      "easy": "Mikel, the Arsenal manager defending the Premier League title",
+      "hard": "Boss who survived two eighth-place finishes before building a title-winning side"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Arsenal's steady climb to top and Manchester United's freefall set up a very different Premier League clash",
+      "url": "https://www.hindustantimes.com/sports/football/arsenals-steady-climb-to-top-and-manchester-uniteds-freefall-set-up-a-very-different-premier-league-clash-101797679554652.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "FLEMING",
+    "article_id": "A3",
+    "category": "sports",
+    "evidence": "England began life under new coach Stephen Fleming",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.625,
+    "clues": {
+      "easy": "Stephen, ex-New Zealand captain who began as England coach with a Test win",
+      "hard": "Coach whose reign opened with the hosts chasing 551 at the Wanderers"
+    },
+    "access": {
+      "easy": 0.6,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "England defeat South Africa by 218 runs to win first Test",
+      "url": "https://www.hindustantimes.com/cricket/england-defeat-south-africa-by-218-runs-to-win-first-test-101797777497651.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "SMRITI",
+    "article_id": "A4",
+    "category": "sports",
+    "evidence": "When Smriti Mandhana was named captain of the India women's team across formats",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.875,
+    "clues": {
+      "easy": "First name of captain Mandhana, ODI series winner in South Africa",
+      "hard": "Captain, by first name, who stuck with Satghare and hit a 46-ball 66"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Harmanpreet, skipper Smriti lead a transition as India seal ODI series vs SA",
+      "url": "https://www.hindustantimes.com/cricket/harmanpreet-skipper-smriti-lead-a-transition-as-india-seal-odi-series-vs-sa-101797779281154.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "NIKHAT",
+    "article_id": "A5",
+    "category": "sports",
+    "evidence": "Nikhat Zareen marked her return to the Indian team in style",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Boxer Zareen, two-time world champion, who won national gold on her comeback",
+      "hard": "First name of the boxer who edged Preeti Pawar 3-2 at 54kg"
+    },
+    "access": {
+      "easy": 0.8,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Nikhat Zareen seals India comeback with National Championships gold, secures World Champhionships berth",
+      "url": "https://www.hindustantimes.com/sports/others/nikhat-zareen-seals-india-comeback-with-national-championships-gold-secures-world-champhionships-berth-101797768008998.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "CUP",
+    "article_id": "A6",
+    "category": "sports",
+    "evidence": "to lift the U-19 Women's Asia Cup here on Sunday",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Tea holder, or the Asian prize India's U-19 women lifted",
+      "medium": "India's under-19 women beat Sri Lanka to lift this; tea optional",
+      "hard": "Silverware that runneth over after Deeya and Ira's opening stand of 88"
+    },
+    "access": {
+      "easy": 0.8,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "India beat Sri Lanka by 65 runs to win U-19 Women's Asia Cup",
+      "url": "https://www.newindianexpress.com/sport/2026/Dec/20/india-beat-sri-lanka-by-65-runs-to-win-u-19-womens-asia-cup",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "LAZIO",
+    "article_id": "A7",
+    "category": "sports",
+    "evidence": "surprise leader Lazio, which won convincingly on Friday",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Rome club, Roma's city rivals, surprisingly leading Serie A",
+      "medium": "Milan are chasing this sky-blue surprise package at Serie A's summit",
+      "hard": "Club sitting seven points above Fikayo Tomori's side after winning on Friday"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Raphinha double powers Barcelona to big lead in Spain, Pulisic scores as AC Milan draws with Como",
+      "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/20/raphinha-double-powers-barcelona-to-big-lead-in-spain-pulisic-scores-as-ac-milan-draws-with-como",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "BACKHAND",
+    "article_id": "A8",
+    "category": "sports",
+    "evidence": "The undisputed master of the one-handed backhand",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Tennis stroke, Wawrinka's one-handed trademark, played in his Geneva farewell",
+      "medium": "Stan the Man's signature shot, given a final outing in Geneva",
+      "hard": "Stroke that fittingly finished a doubles win over Monfils and Murray"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Wawrinka bids farewell to tennis with one last backhand",
+      "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/20/wawrinka-bids-farewell-to-tennis-with-one-last-backhand",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "IOWA",
+    "article_id": "A9",
+    "category": "sports",
+    "evidence": "a heartbreaking one-point defeat to the Iowa Hawkeyes",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "US state, capital Des Moines, whose Hawkeyes knocked out Tennessee",
+      "medium": "Midwest state whose college team survived Tennessee by a point",
+      "hard": "US state side bound for a Cotton Bowl quarterfinal against Notre Dame"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Braylon Staley fights back tears after late drop costs Tennessee in heartbreaking CFP loss to Iowa - Watch",
+      "url": "https://www.hindustantimes.com/sports/us-sports/braylon-staley-fights-back-tears-after-late-drop-costs-tennessee-in-heartbreaking-cfp-loss-to-iowa-watch-101797717052922.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "VOGUE",
+    "article_id": "A11",
+    "category": "sports",
+    "evidence": "revealing the news in a Vogue interview published Saturday",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Fashion magazine in which A'ja Wilson revealed her pregnancy",
+      "medium": "Glossy that got A'ja Wilson's baby news; also a Madonna hit",
+      "hard": "Magazine that traced a basketball romance back to an Uno game in Tokyo"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "A’ja Wilson reveals pregnancy and engagement with Bam Adebayo; discusses motherhood and career after historic WNBA season",
+      "url": "https://www.hindustantimes.com/sports/us-sports/aja-wilson-reveals-pregnancy-and-engagement-with-bam-adebayo-discusses-motherhood-and-career-after-historic-wnba-season-101797701713000.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "STARC",
+    "article_id": "A12",
+    "category": "sports",
+    "evidence": "Starc's status is less clear, having injured his hamstring while bowling",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Mitchell, Australia's left-arm quick, hurt in the Adelaide Test",
+      "medium": "Injured Aussie fast bowler who sounds rather bare",
+      "hard": "Bowler whose hamstring failed a fitness test before a hospital scan in Adelaide"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Injury-hit Australia 9-0 at stumps on Day 4 chasing 351 to beat New Zealand in 2nd Test",
+      "url": "https://www.hindustantimes.com/cricket/injuryhit-australia-9-0-at-stumps-on-day-4-chasing-351-to-beat-new-zealand-in-2nd-test-101797756578874.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "ROOT",
+    "article_id": "A13",
+    "category": "sports",
+    "evidence": "Root slammed a century in the second innings of the ongoing Test in Johannesburg against South Africa",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Joe, England's Test captain, chasing Tendulkar's record; also a plant's anchor",
+      "medium": "England batter tipped to overtake Sachin, sounding firmly planted",
+      "hard": "Centurion who'd promised to honour his late grandfather Don in Johannesburg"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Joe Root will ‘100 percent’ surpass Sachin Tendulkar's Test record: James Anderson says England captain can do it in ‘next 18 months’",
+      "url": "https://www.hindustantimes.com/cricket/joe-root-will-100-percent-surpass-sachin-tendulkars-test-record-james-anderson-says-england-captain-can-do-it-in-next-18-months-101797743541782.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "SPRINTER",
+    "article_id": "A14",
+    "category": "sports",
+    "evidence": "17-year-old Kerala sprinter Athul TM",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Short-distance runner, like Khelo India 100m champion Athul",
+      "medium": "Athul from Kerala, backed by Sanju Samson, is this kind of athlete",
+      "hard": "Athlete type: Mararikulam teen who clocked 10.74 despite a hamstring injury"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Sanju Samson’s support helps Kerala fisherman’s son win 100m gold at Khelo India Youth Games",
+      "url": "https://www.hindustantimes.com/trending/sanju-samson-s-support-helps-kerala-fisherman-s-son-win-100m-gold-at-khelo-india-youth-games-101797753090575.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "MARVEL",
+    "article_id": "A16",
+    "category": "entertainment",
+    "evidence": "Marvel film Avengers: Doomsday took a record-breaking opening in India",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Comics and film studio behind Avengers: Doomsday; also to be amazed",
+      "medium": "Studio whose Doomsday stormed India's box office; a wonder, really",
+      "hard": "Studio whose Thursday release took ₹126.50 crore in India on day one"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Avengers Doomsday box office collection day 4: Marvel film surpasses Spider-Man Brand New Day's opening weekend haul in India, crosses ₹358 crore",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-4-marvel-film-surpasses-spider-man-brand-new-days-first-weekend-haul-in-india-crosses-350-crore-101797771222170.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "DUNE",
+    "article_id": "A17",
+    "category": "entertainment",
+    "evidence": "Dune: Part Three was one of the most awaited films of the year.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Sandy hill, or the Timothée Chalamet saga now in part three",
+      "medium": "Villeneuve's desert saga, buried by Doomsday at the box office",
+      "hard": "Film series whose Dalai Lama-inspired costume cost it early screenings in China"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Dune Part Three box office collection day 3: Timothée Chalamet and Robert Pattinson's sci-fi saga shows no growth on first Sunday, crosses ₹24 crore",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-box-office-collection-day-3-timoth-e-chalamet-and-robert-pattinsons-sci-fi-saga-shows-no-growth-on-first-sunday-crosses-24-crore-101797775414981.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "TROPHY",
+    "article_id": "A18",
+    "category": "entertainment",
+    "evidence": "with one of the five finalists lifting the trophy and taking home the prize money",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Winner's prize, handed out with ₹50 lakh at the Bigg Boss finale",
+      "medium": "Five Bigg Boss finalists, but only one gets to lift this",
+      "hard": "Prize shaped this year like the whole house its contestants lived in"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Salman Khan declares Bigg Boss 20 the biggest season ever as it clocks 200 crore watch hours, reveals being unsure about returning next year as host",
+      "url": "https://www.hindustantimes.com/entertainment/tv/salman-khan-declares-bigg-boss-20-the-biggest-season-clocks-200-crore-watch-hours-says-unsure-about-returning-next-year-as-host-grand-finale-101797782523067.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "SITA",
+    "article_id": "A19",
+    "category": "entertainment",
+    "evidence": "Sai Pallavi as Sita",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Lord Rama's wife, played by Sai Pallavi in Ramayana",
+      "hard": "Sai Pallavi's character in Namit Malhotra's two-part production"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Jeetendra questions how Ranbir Kapoor and Yash's Ramayana can be a hit after earning ‘only ₹1,000 crore against a budget of ₹2000 crore’",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/jeetendra-questions-how-ranbir-kapoor-and-yashs-ramayana-can-be-a-hit-after-earning-only-1-000-crore-against-a-budget-of-2000-crore-101797766098643.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "A20",
+    "category": "entertainment",
+    "evidence": "The cast of King, including Shah Rukh, his daughter Suhana Khan",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Shah Rukh Khan's daughter, co-starring with him in King",
+      "hard": "Siddharth Anand directs her first theatrical film after a Netflix start"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "King trailer lights up Burj Khalifa as film's cast descends on Dubai, Shah Rukh Khan strikes his signature pose at world’s tallest building",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/king-trailer-lights-up-burj-khalifa-cast-descends-on-dubai-shah-rukh-khan-strikes-his-signature-pose-suhana-khan-abhishek-bachchan-jaideep-ahlawat-101797733644856.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "LAVANI",
+    "article_id": "A21",
+    "category": "entertainment",
+    "evidence": "Drawing inspiration from incidents in the life of Lavani icon Vithabai",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 3,
+    "quality": 4.75,
+    "clues": {
+      "medium": "Marathi dance form that Shraddha Kapoor's ₹100-crore hit celebrates",
+      "hard": "Art, paired with Tamasha, of which Vithabai was an icon"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Eetha is only 5th woman-led Indian film in 100-crore club, Shraddha Kapoor film beats Kangana Ranaut's Manikarnika, Vidya Balan's The Dirty Picture",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/eetha-becomes-5th-indian-woman-led-film-100-crore-club-shraddha-kapoor-film-beats-kangana-ranaut-manikarnika-vidya-balan-the-dirty-picture-101797748192557.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "BOND",
+    "article_id": "A22",
+    "category": "entertainment",
+    "evidence": "he also landed James Bond recently",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "James, the 007 role Robert Pattinson has landed",
+      "medium": "Pattinson's new spy role; it also means to stick together",
+      "hard": "Role recently landed by the star reviving Jack Sholder's 1987 alien-parasite film"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Robert Pattinson, Matt Reeves to back The Hidden remake",
+      "url": "https://www.newindianexpress.com/entertainment/2026/Dec/20/englishnews2026dec20robert-pattinson-matt-reeves-to-back-the-hidden-remake",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "JALSA",
+    "article_id": "A23",
+    "category": "entertainment",
+    "evidence": "Jalsa, originally known as Mansa, was once owned by film producer N C Sippy.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Amitabh Bachchan's Juhu bungalow, now in a gift-deed dispute",
+      "hard": "Juhu address once called Mansa and owned by producer N C Sippy"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Amitabh Bachchan’s former sister-in-law Ramola Bachchan says Jalsa bungalow's transfer to Jaya ‘fraudulent’, challenges it",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-former-sister-in-law-ramola-bachchan-challenges-jalsa-bungalow-transfer-to-jaya-bachchan-calls-it-fraudulent-101797756356133.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "DIWALI",
+    "article_id": "A24",
+    "category": "entertainment",
+    "evidence": "Part 2 is scheduled to release on Diwali 2028",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Festival of lights, when Ramayana: Part 2 is due in 2028",
+      "medium": "Bright festive date for the next Ramayana film",
+      "hard": "Festival chosen for the 2028 follow-up to a November 5 release"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Nitesh Tiwari credits Yash for making Ravana's 10-head sequence in Ramayana more impactful, reveals it took 6 days to shoot",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/nitesh-tiwari-credits-yash-for-making-ravana-10-head-sequence-in-ramayana-more-impactful-ranbir-kapoor-sai-pallavi-101797752406725.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "RACING",
+    "article_id": "A25",
+    "category": "entertainment",
+    "evidence": "The actor has been pursuing racing professionally through his own team",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Motorsport pursuit that kept Ajith Kumar away from films",
+      "medium": "Ajith's fast-track passion during his break from acting",
+      "hard": "Activity that earned a Tamil star's team third place in Dubai's 24-hour event"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Ajith Kumar adopts rugged avatar in DareDevil first look, Adhik Ravichandran announces release window",
+      "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/ajith-kumar-adopts-rugged-avatar-in-daredevil-first-look-adhik-ravichandran-announces-release-window-101797743818082.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "WOLVES",
+    "article_id": "A26",
+    "category": "entertainment",
+    "evidence": "The actor also spent time among wild wolves",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Howling pack animals Aaron Taylor-Johnson spent time among for a role",
+      "medium": "Wild pack members Aaron Taylor-Johnson met while preparing for Robert Eggers",
+      "hard": "Wild animals an actor joined, besides studying Butoh and selective mutism"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Aaron Taylor-Johnson stayed silent for six weeks, learned to run on all fours in brutal preparation for Robert Eggers' Werwulf",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/aaron-taylor-johnson-stayed-silent-for-six-weeks-learned-to-run-on-all-fours-in-brutal-preparation-for-robert-eggers-werwulf-101797739153192.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "KRRISH",
+    "article_id": "A27",
+    "category": "entertainment",
+    "evidence": "Rakesh has directed all three films in the Krrish franchise.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Masked Bollywood superhero played by Hrithik Roshan, returning in a fourth film",
+      "medium": "Superhero franchise Hrithik will now direct as well as star in",
+      "hard": "Franchise whose three-film director says he has nothing new to add"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "LINKEDIN",
+    "article_id": "A28",
+    "category": "entertainment",
+    "evidence": "The actor has now taken to her LinkedIn account",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Professional networking site Shraddha Kapoor used to share her work contact",
+      "medium": "Job-hunters' site where Shraddha Kapoor told of dad's telling-off",
+      "hard": "Platform where an actor revealed she has no manager, agency or PR"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Shraddha Kapoor says dad Shakti Kapoor scolded her for being unreachable professionally, reveals people complained to him about her",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/shraddha-kapoor-says-dad-shakti-kapoor-scolded-her-for-being-unreachable-reveals-people-complained-to-him-about-her-linkedin-101797750782920.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "AKHILESH",
+    "article_id": "A29",
+    "category": "politics",
+    "evidence": "party president Akhilesh Yadav saying prospective",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.875,
+    "clues": {
+      "easy": "Yadav who leads the Samajwadi Party, now settling seats with Congress",
+      "hard": "Leader, by first name, proposing two lists of 403 probable nominees each"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Congress, SP to finalise seat-sharing over next couple of days, says senior party leader",
+      "url": "https://www.hindustantimes.com/india-news/congress-sp-to-finalise-seat-sharing-over-next-couple-of-days-says-senior-party-leader-101797786475519.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "TRADE",
+    "article_id": "A30",
+    "category": "politics",
+    "evidence": "he lauded the three major trade deals with the US, Canada and the European Union",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Buying and selling; Modi hailed three such deals",
+      "medium": "Subject of Modi's new pacts with the US, Canada and EU",
+      "hard": "Negotiations on this stalled after 2007, said the PM, blaming UPA-era distrust"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet",
+      "url": "https://www.hindustantimes.com/india-news/pm-modi-hails-trade-deals-at-bjp-national-executive-meet-world-economy-women-quota-latest-news-101797776414118.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "AMNESTY",
+    "article_id": "A33",
+    "category": "politics",
+    "evidence": "US Vice President JD Vance has ruled out granting amnesty to undocumented immigrants",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Official pardon that JD Vance refuses undocumented immigrants",
+      "hard": "What Kevin Stitt's work-permit proposal could amount to, a critic argued"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "‘We are not giving you amnesty’: JD Vance warns undocumented immigrants",
+      "url": "https://www.hindustantimes.com/world-news/us-news/we-are-not-giving-you-amnesty-jd-vance-warns-undocumented-immigrants-101797741104820.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "NVIDIA",
+    "article_id": "A35",
+    "category": "business",
+    "evidence": "tightening controls on chip exports in the wake of the Nvidia scandal",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Jensen Huang's chipmaking giant, whose scandal prompted US Senate export curbs",
+      "hard": "Company whose boss's adultery scandal grew into a suspected espionage case"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "US Senate passes chip export curbs after Nvidia scandal, risking China retaliation",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/20/us-senate-passes-chip-export-curbs-after-nvidia-scandal-risking-china-retaliation",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "ADANI",
+    "article_id": "A36",
+    "category": "business",
+    "evidence": "approval of Adani Ports and Special Economic Zone",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.875,
+    "clues": {
+      "easy": "Gautam, whose ports group is buying a stalled Tuticorin terminal",
+      "hard": "Group that picked up Dighi, Karaikal and now a Tuticorin coal terminal"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Adani Ports docks into distressed assets to chart expansion course",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/20/adani-ports-docks-into-distressed-assets-to-chart-expansion-course",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "AIRLINE",
+    "article_id": "A37",
+    "category": "business",
+    "evidence": "have been advised to look for opportunities outside the airline as its operations remain grounded",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Company that flies passengers, like cash-strapped, grounded SpiceJet",
+      "medium": "SpiceJet is one, though nothing is taking off till December 31",
+      "hard": "Type of company shedding captains, with 14 months of PF contributions missing"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "SpiceJet staff told to seek jobs elsewhere as crisis drags on",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/20/spicejet-staff-told-to-seek-jobs-elsewhere-as-crisis-drags-on",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "IPO",
+    "article_id": "A39",
+    "category": "business",
+    "evidence": "banks that helped Anthropic with its initial public offering (IPO)",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Company's stock market debut, in short, as Anthropic recently had",
+      "medium": "In short, how Anthropic shares first went on sale to investors",
+      "hard": "It was priced at $83 a share, in short, before a 58% jump"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Anthropic stock may rise 41% in 2027 as analysts set price targets up to $185 amid valuation concerns",
+      "url": "https://www.hindustantimes.com/world-news/anthropic-stock-may-rise-41-in-2027-as-analysts-set-price-targets-up-to-185-amid-valuation-concerns-101797777132410.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "CHATGPT",
+    "article_id": "A40",
+    "category": "business",
+    "evidence": "The ChatGPT maker plans to spend around $600 billion on chips, computing power and infrastructure through 2030.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "OpenAI's famous AI assistant, whose maker now faces tougher loan terms",
+      "medium": "Talkative bot whose maker is finding lenders hard to please",
+      "hard": "AI product whose maker, lacking a credit rating, borrows against chips"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "OpenAI faces stricter loan terms as lenders raise concerns over its finances and $600 billion AI spending plans: Report",
+      "url": "https://www.hindustantimes.com/world-news/us-news/openai-faces-stricter-loan-terms-as-lenders-raise-concerns-over-its-finances-and-600-billion-ai-spending-plans-report-101797771846481.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "ROBINHOOD",
+    "article_id": "A41",
+    "category": "tech",
+    "evidence": "my high-risk trades on Robinhood delivered anything but high rewards",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Trading app named after Sherwood's outlaw, used in an AI portfolio test",
+      "medium": "Brokerage with an outlaw's name where AI agents lost a reporter's money",
+      "hard": "Platform where over 250,000 customers hold accounts for agentic trading"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "I let AI agents manage my portfolio. Here’s how they did.",
+      "url": "https://www.hindustantimes.com/technology/i-let-ai-agents-manage-my-portfolio-here-s-how-they-did-101797755407107.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "MOUSE",
+    "article_id": "A42",
+    "category": "tech",
+    "evidence": "Comparing this shift to the introduction of the computer mouse",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Clicking computer device, or a squeaky rodent, cited by Michael Dell",
+      "medium": "Michael Dell's benchmark for AI's impact: a desktop device with a tail",
+      "hard": "Humble gadget a PC veteran used as his yardstick for Skydive"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Dell CEO Michael Dell calls AI the ‘biggest change since the mouse’ in how we use computers",
+      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "HACKERS",
+    "article_id": "A43",
+    "category": "tech",
+    "evidence": "These experts can help if hackers steal a company's internal data and demand money to return it.",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Cyber intruders using AI to break into company systems",
+      "medium": "CEOs are losing sleep over these keyboard burglars",
+      "hard": "People retained negotiators may have to bargain with over stolen data"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "AI-powered cyberattacks surge worldwide, CEOs prepare for disruptions as hackers target firms",
+      "url": "https://www.hindustantimes.com/world-news/us-news/aipowered-cyberattacks-surge-worldwide-ceos-prepare-for-disruptions-as-hackers-target-firms-101797728948450.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "PAYPAL",
+    "article_id": "A44",
+    "category": "tech",
+    "evidence": "The latter refers to former PayPal employees who went on to build or lead prominent companies in Silicon Valley.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Online money-transfer firm whose ex-staff 'mafia' inspired Palantir's nickname",
+      "medium": "Digital wallet company with a 'mafia' that Palantir's alumni echo",
+      "hard": "Company whose alumni nickname was borrowed for a network including Anduril's founders"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere",
+      "url": "https://www.hindustantimes.com/trending/palantir-ceo-alex-karp-reveals-his-hiring-strategy-says-he-looks-for-unusually-jagged-talent-often-fired-elsewhere-101797765429087.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "COMET",
+    "article_id": "A45",
+    "category": "other",
+    "evidence": "examined whether a comet, planet or another object could have guided the Magi",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Icy body with a glowing tail, one theory for Bethlehem's star",
+      "medium": "Tailed traveller that may not have led the Magi after all",
+      "hard": "Object NASA's Mark Matney says Matthew could have been describing"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "New research questions astronomical origins of Star of Bethlehem, but not everyone is convinced",
+      "url": "https://www.hindustantimes.com/world-news/new-research-questions-astronomical-origins-of-star-of-bethlehem-but-not-everyone-is-convinced-101797751258603.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "PAPYRUS",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "The tiny Greek papyrus, discovered among ancient documents in Egypt",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 3,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Ancient Egyptian writing material, found bearing verses from Revelation",
+      "medium": "Reedy sheet from Egypt carrying an early piece of the Bible",
+      "hard": "Material of an Arsinoe property document later reused for Revelation"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Nearly 2000-year-old papyrus found in Egypt could be one of the oldest surviving copies of the Bible",
+      "url": "https://www.hindustantimes.com/world-news/nearly-2000-year-old-papyrus-found-in-egypt-could-be-one-of-the-oldest-surviving-copies-of-the-bible-101797720631737.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "DIAMOND",
+    "article_id": "A47",
+    "category": "other",
+    "evidence": "a small pebble in her hand, which turned out to be a 2.95-carat diamond",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Precious gem, April's birthstone, that a girl of seven found in Arkansas",
+      "medium": "Birthday girl's sparkling find in an Arkansas park, and her best friend",
+      "hard": "Aspen's pebble, picked up while resting from the heat, was really this"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "A 7-year-old girl visiting an Arkansas state park on her birthday picked up a stone; it turned out to be a 2.95-carat diamond",
+      "url": "https://www.hindustantimes.com/world-news/us-news/a-7-year-old-girl-visiting-an-arkansas-state-park-on-her-birthday-picked-up-a-stone-it-turned-out-to-be-a-2-95-carat-diamond-101797684839718.html",
+      "published_date": "2026-12-20"
+    }
+  },
+  {
+    "answer": "PIG",
+    "article_id": "A48",
+    "category": "other",
+    "evidence": "the pig was named Zelda",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Farm animal that oinks, like sanctuary pioneer Zelda",
+      "medium": "Zelda, whose rescue launched a California sanctuary, was this curly-tailed animal",
+      "hard": "Kennel resident, not a dog, treated to peanut butter sandwiches by staff"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "A pig named Zelda became the first resident of a California animal sanctuary in 1989, and 30 years later, it covered 600 acres",
+      "url": "https://www.hindustantimes.com/world-news/us-news/a-pig-named-zelda-became-the-first-resident-of-a-california-animal-sanctuary-in-1989-and-30-years-later-it-covered-600-acres-101797685777470.html",
+      "published_date": "2026-12-20"
+    }
+  }
+]

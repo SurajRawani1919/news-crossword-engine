@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "7D",
+          "guess": "RANI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+]

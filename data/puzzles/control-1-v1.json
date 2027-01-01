@@ -1,0 +1,286 @@
+{
+  "puzzle_id": "control-1-v1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#B#H####C",
+    "TATA##V#O",
+    "#G#SUHANA",
+    "#A#I##R#L",
+    "#N#N##A##",
+    "##KABINI#",
+    "######A##",
+    "####MESSI",
+    "######I##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BAGAN",
+      "clue": "Mohun's partner in the name of the club Kratky now coaches",
+      "level": "medium",
+      "candidate": {
+        "answer": "BAGAN",
+        "article_id": "A6",
+        "category": "sports",
+        "evidence": "Mohun Bagan resume training on January 2 at the club ground.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Mohun ___, Kolkata football giants with Petr Kratky as new coach",
+          "medium": "Mohun's partner in the name of the club Kratky now coaches"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.6
+        },
+        "source": {
+          "title": "Petr Kratky, Mohun Bagan Super Giant's fourth coach in 13 months",
+          "url": "https://www.hindustantimes.com/sports/football/petr-kratky-mohun-bagan-super-giants-fourth-coach-in-13-months-101798547212519.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "HASINA",
+      "clue": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+      "level": "easy",
+      "candidate": {
+        "answer": "HASINA",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "Hasina sought to return to Bangladesh via the Petrapole border post in West Bengal",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+          "medium": "Ex-prime minister whose bid to go home has Delhi and Dhaka sparring",
+          "hard": "She found the gates locked at Petrapole on December 28"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties",
+          "url": "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "COAL",
+      "clue": "Black fuel that reached India's power plants in record quantity",
+      "level": "easy",
+      "candidate": {
+        "answer": "COAL",
+        "article_id": "A37",
+        "category": "business",
+        "evidence": "Total coal stocks at thermal power plants stood at 27.214 MT as of December 27",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Black fuel that reached India's power plants in record quantity",
+          "medium": "Thermal plants got a record daily delivery of this fuel",
+          "hard": "About 482 rakes a day carried it to the power sector in December"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Coal supply to power plants hits record 2.778 MT in a day; stocks cross 27 MT",
+          "url": "https://www.hindustantimes.com/business/coal-supply-to-power-plants-hits-record-2-778-mt-in-a-day-stocks-cross-27-mt-101798538326340.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "TATA",
+      "clue": "Salt-to-software business house whose trusts must settle their rift by January 15",
+      "level": "easy",
+      "candidate": {
+        "answer": "TATA",
+        "article_id": "A40",
+        "category": "business",
+        "evidence": "a rift within the Tata Trusts over leadership and listing of the group’s holding company",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Salt-to-software business house whose trusts must settle their rift by January 15",
+          "medium": "Business family name on the trusts told to end their feud",
+          "hard": "Surname of Noel, who opposed a third term for Chandrasekaran"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Tata Trusts asked to resolve rift by January 15 'or face legal action’",
+          "url": "https://www.hindustantimes.com/business/tata-trusts-get-jan-15-deadline-to-resolve-rift-101798507645626.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "VARANASI",
+      "clue": "Time-travel adventure with Priyanka Chopra, due on April 7",
+      "level": "hard",
+      "candidate": {
+        "answer": "VARANASI",
+        "article_id": "A22",
+        "category": "entertainment",
+        "evidence": "He now has Varanasi lined up with SS Rajamouli.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "hard": "Time-travel adventure with Priyanka Chopra, due on April 7"
+        },
+        "access": {
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Minister KTR pulls Mahesh Babu's leg at wedding, says his son Gautam Ghattamaneni is a much better friend",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/minister-ktr-pulls-mahesh-babu-leg-at-wedding-says-his-son-gautam-ghattamaneni-is-a-much-better-friend-101798527507754.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+      "level": "easy",
+      "candidate": {
+        "answer": "SUHANA",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "marks the theatrical debut of his daughter Suhana Khan",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+          "medium": "Star kid sharing the screen with her father in King",
+          "hard": "Debutante praised with Abhishek and Anil, though the screenplay drew flak"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 5: Shah Rukh Khan film crosses ₹350 crore, still 30% behind the pace of Jawan, Pathaan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-5-shah-rukh-khan-film-crosses-rs-350-crore-still-30-behind-the-pace-of-jawan-pathaan-101798522365070.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "KABINI",
+      "clue": "Holiday spot where Virat and Anushka's car was surrounded by fans",
+      "level": "medium",
+      "candidate": {
+        "answer": "KABINI",
+        "article_id": "A27",
+        "category": "entertainment",
+        "evidence": "were recently mobbed by fans during their holiday in Kabini",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.875,
+        "clues": {
+          "medium": "Holiday spot where Virat and Anushka's car was surrounded by fans",
+          "hard": "Vamika and Akaay were reportedly left scared on a family trip here"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sharma-after-kabini-incident-calls-cricketer-inspirational-8-years-after-criticising-him-101798509602688.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "MESSI",
+      "clue": "Argentina football legend who ended his international career in 2026",
+      "level": "easy",
+      "candidate": {
+        "answer": "MESSI",
+        "article_id": "A14",
+        "category": "sports",
+        "evidence": "Messi took Argentina to the 2026 World Cup final and left with a memorable farewell.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Argentina football legend who ended his international career in 2026",
+          "medium": "Football great who bowed out in 2026 more happily than Ronaldo",
+          "hard": "He first quit international duty in 2016, then returned for another decade"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Year Ender 2026: Lionel Messi ends Argentina journey on his own terms; Cristiano Ronaldo leaves Portugal amid a storm",
+          "url": "https://www.hindustantimes.com/sports/football/year-ender-2026-lionel-messi-ends-argentina-journey-on-his-own-terms-cristiano-ronaldo-leaves-portugal-amid-a-storm-101798525443856.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

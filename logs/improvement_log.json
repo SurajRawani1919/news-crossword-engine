@@ -1,0 +1,1624 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-19",
+    "puzzle_id": "train-1",
+    "words_solved": {
+      "sports_fan": [
+        7,
+        6,
+        7
+      ],
+      "entertainment_fan": [
+        6,
+        6,
+        6
+      ],
+      "current_affairs_fan": [
+        8,
+        8,
+        8
+      ]
+    },
+    "feedback": {
+      "loss": 2.695,
+      "personas_on_target": 1,
+      "personas": {
+        "sports_fan": {
+          "words_solved": [
+            7,
+            6,
+            7
+          ],
+          "mean_solved": 6.67,
+          "predicted": 5.5,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 2,
+          "blank_guesses": 2,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "3/6",
+            "entertainment": "6/6",
+            "other": "6/6",
+            "sports": "5/6"
+          }
+        },
+        "entertainment_fan": {
+          "words_solved": [
+            6,
+            6,
+            6
+          ],
+          "mean_solved": 6.0,
+          "predicted": 5.5,
+          "verdict": "on target",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 6,
+          "blank_guesses": 0,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "2/6",
+            "entertainment": "5/6",
+            "other": "6/6",
+            "sports": "5/6"
+          }
+        },
+        "current_affairs_fan": {
+          "words_solved": [
+            8,
+            8,
+            8
+          ],
+          "mean_solved": 8.0,
+          "predicted": 5.5,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 0,
+          "blank_guesses": 0,
+          "not_attempted": [],
+          "longest_miss_streak": 0,
+          "by_topic": {
+            "current_affairs": "6/6",
+            "entertainment": "6/6",
+            "other": "6/6",
+            "sports": "6/6"
+          }
+        }
+      },
+      "difficult_clues": [
+        {
+          "word": "8A",
+          "answer": "ARTEX",
+          "clue": "Chinese AI tool linked to hacks in America, Korea and Japan",
+          "level": "medium",
+          "topic": "current_affairs",
+          "in_headline": false,
+          "solved": "3/9"
+        }
+      ],
+      "easy_clues": [
+        {
+          "word": "1D",
+          "answer": "NICOTINE",
+          "clue": "Tobacco's telltale compound, found in old pipes from Washington state",
+          "level": "medium",
+          "topic": "other",
+          "in_headline": true,
+          "solved": "9/9"
+        },
+        {
+          "word": "2D",
+          "answer": "SINKHOLE",
+          "clue": "Sudden cavity in the ground, like the giant one in Brooklyn",
+          "level": "easy",
+          "topic": "other",
+          "in_headline": true,
+          "solved": "9/9"
+        },
+        {
+          "word": "4A",
+          "answer": "KING",
+          "clue": "Regal title of Shah Rukh Khan's fast-selling Christmas release",
+          "level": "medium",
+          "topic": "entertainment",
+          "in_headline": true,
+          "solved": "9/9"
+        },
+        {
+          "word": "7D",
+          "answer": "BIHAR",
+          "clue": "State side led by Sooryavanshi, the teen Akram wants left alone",
+          "level": "medium",
+          "topic": "sports",
+          "in_headline": false,
+          "solved": "9/9"
+        }
+      ],
+      "failed_guesses": [
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "8A",
+          "answer": "ARTEX",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "answer": "GAVEL",
+          "guess": "SPEAKER"
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "answer": "ARTEX",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "3A",
+          "answer": "GILL",
+          "guess": "KOHLI"
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "8A",
+          "answer": "ARTEX",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "answer": "TABU",
+          "guess": "SONIA"
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "answer": "ARTEX",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "8A",
+          "answer": "ARTEX",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "3A",
+          "answer": "GILL",
+          "guess": "KOHLI"
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "answer": "ARTEX",
+          "guess": "DEEPSEEK"
+        }
+      ],
+      "solve_rates": {
+        "own_topic": "16/18",
+        "other_topic_by_headline": {
+          "False": "17/24",
+          "True": "29/30"
+        },
+        "other_topic_by_test_solve_rate": {
+          "0.0": "6/12",
+          "1.0": "40/42"
+        },
+        "by_clue_level": {
+          "easy": "9/9",
+          "hard": "23/27",
+          "medium": "30/36"
+        }
+      }
+    },
+    "analysis": "The puzzle ran too easy: most readers solved about 7 of 8, because clues pairing a general-knowledge definition or famous name with the news detail could be solved without reading the story. The one real failure was an obscure name clued only by category and nationality, which pulled non-readers to a better-known rival or left them blank. Smaller misses came from clues that fitted a more famous person equally well, or that did not make clear an object was wanted rather than a job title.",
+    "previous_strategy": {
+      "version": 0,
+      "headline_share": 0.5,
+      "guidelines": [],
+      "player_model": {
+        "base": 0.788,
+        "own_topic": 0.0,
+        "outsider_access": 0.0,
+        "clue_hardness": 0.0
+      }
+    },
+    "updated_strategy": {
+      "version": 1,
+      "headline_share": 0.4,
+      "guidelines": [
+        "For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+        "If a better-known rival fits the clue equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, leave out famous names, past titles or well-known associations that let solvers answer from general knowledge alone."
+      ],
+      "player_model": {
+        "base": 1.441,
+        "own_topic": 0.484,
+        "outsider_access": 1.366,
+        "clue_hardness": 0.05
+      }
+    },
+    "changes": [
+      "Refitted player model on 72 results (game x persona x word)",
+      "outsider_access: +0.00 -> +1.37",
+      "base: +0.79 -> +1.44",
+      "own_topic: +0.00 -> +0.48",
+      "clue_hardness: +0.00 -> +0.05",
+      "Share of headline words requested: 0.5 -> 0.4",
+      "New clue lesson: For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+      "New clue lesson: If a better-known rival fits the clue equally well, add a detail that rules it out.",
+      "New clue lesson: Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+      "New clue lesson: Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+      "New clue lesson: In harder clues, leave out famous names, past titles or well-known associations that let solvers answer from general knowledge alone."
+    ],
+    "player_fingerprint": "3aafd78a5308cb0b"
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-20",
+    "puzzle_id": "train-2",
+    "words_solved": {
+      "sports_fan": [
+        7,
+        6,
+        6
+      ],
+      "entertainment_fan": [
+        6,
+        6,
+        6
+      ],
+      "current_affairs_fan": [
+        4,
+        5,
+        5
+      ]
+    },
+    "feedback": {
+      "loss": 0.694,
+      "personas_on_target": 1,
+      "personas": {
+        "sports_fan": {
+          "words_solved": [
+            7,
+            6,
+            6
+          ],
+          "mean_solved": 6.33,
+          "predicted": 5.75,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 1,
+          "blank_guesses": 4,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "5/6",
+            "entertainment": "2/6",
+            "sports": "12/12"
+          }
+        },
+        "entertainment_fan": {
+          "words_solved": [
+            6,
+            6,
+            6
+          ],
+          "mean_solved": 6.0,
+          "predicted": 5.86,
+          "verdict": "on target",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 3,
+          "blank_guesses": 3,
+          "not_attempted": [],
+          "longest_miss_streak": 1,
+          "by_topic": {
+            "current_affairs": "5/6",
+            "entertainment": "6/6",
+            "sports": "7/12"
+          }
+        },
+        "current_affairs_fan": {
+          "words_solved": [
+            4,
+            5,
+            5
+          ],
+          "mean_solved": 4.67,
+          "predicted": 5.73,
+          "verdict": "too hard",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 6,
+          "blank_guesses": 4,
+          "not_attempted": [],
+          "longest_miss_streak": 3,
+          "by_topic": {
+            "current_affairs": "4/6",
+            "entertainment": "2/6",
+            "sports": "8/12"
+          }
+        }
+      },
+      "difficult_clues": [
+        {
+          "word": "3A",
+          "answer": "LAZIO",
+          "clue": "Club sitting seven points above Fikayo Tomori's side after winning on Friday",
+          "level": "hard",
+          "topic": "sports",
+          "in_headline": false,
+          "solved": "3/9"
+        },
+        {
+          "word": "4D",
+          "answer": "KRRISH",
+          "clue": "Franchise whose three-film director says he has nothing new to add",
+          "level": "hard",
+          "topic": "entertainment",
+          "in_headline": false,
+          "solved": "3/9"
+        }
+      ],
+      "easy_clues": [
+        {
+          "word": "5A",
+          "answer": "SPRINTER",
+          "clue": "Athul from Kerala, backed by Sanju Samson, is this kind of athlete",
+          "level": "medium",
+          "topic": "sports",
+          "in_headline": false,
+          "solved": "9/9"
+        },
+        {
+          "word": "7A",
+          "answer": "NIKHAT",
+          "clue": "Boxer Zareen, two-time world champion, who won national gold on her comeback",
+          "level": "easy",
+          "topic": "sports",
+          "in_headline": true,
+          "solved": "9/9"
+        }
+      ],
+      "failed_guesses": [
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "4D",
+          "answer": "KRRISH",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "3A",
+          "answer": "LAZIO",
+          "guess": "INTER"
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "TRADE",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "answer": "VOGUE",
+          "guess": "SLATE"
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "answer": "JALSA",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "answer": "LAZIO",
+          "guess": "INTER"
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "KRRISH",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "2D",
+          "answer": "JALSA",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "4D",
+          "answer": "KRRISH",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "answer": "VOGUE",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "3A",
+          "answer": "LAZIO",
+          "guess": "INTER"
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "answer": "LAZIO",
+          "guess": "ARSENAL"
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "KRRISH",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "answer": "AKHILESH",
+          "guess": "RAHULGANDHI"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "4D",
+          "answer": "KRRISH",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "8A",
+          "answer": "AKHILESH",
+          "guess": "NOMINEES"
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "answer": "VOGUE",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "3A",
+          "answer": "LAZIO",
+          "guess": "INTER"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "answer": "LAZIO",
+          "guess": "ARSENAL"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "KRRISH",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "answer": "AKHILESH",
+          "guess": "RAHULGANDHI"
+        }
+      ],
+      "solve_rates": {
+        "own_topic": "22/24",
+        "other_topic_by_headline": {
+          "False": "14/30",
+          "True": "15/18"
+        },
+        "other_topic_by_test_solve_rate": {
+          "0.0": "12/30",
+          "0.2": "5/6",
+          "0.8": "6/6",
+          "1.0": "6/6"
+        },
+        "by_clue_level": {
+          "easy": "9/9",
+          "hard": "33/54",
+          "medium": "9/9"
+        }
+      }
+    },
+    "analysis": "The sports fan averaged about 6.3 solves, the entertainment fan 6 and the current affairs fan about 4.7, so difficulty depended heavily on who had read the story. The franchise clue gave only a story detail with no public foothold, so both outsiders left it blank every time, while the club clue never ruled out better-known rivals and drew INTER and ARSENAL. The leader clue also fitted a more famous politician and drew a word from its own text, while the athlete and boxer clues were solved by everyone because their descriptions pointed straight to the answer.",
+    "previous_strategy": {
+      "version": 1,
+      "headline_share": 0.4,
+      "guidelines": [
+        "For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+        "If a better-known rival fits the clue equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, leave out famous names, past titles or well-known associations that let solvers answer from general knowledge alone."
+      ],
+      "player_model": {
+        "base": 1.441,
+        "own_topic": 0.484,
+        "outsider_access": 1.366,
+        "clue_hardness": 0.05
+      }
+    },
+    "updated_strategy": {
+      "version": 2,
+      "headline_share": 0.4,
+      "guidelines": [
+        "For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+        "If a better-known rival fits the clue equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.653,
+        "own_topic": 0.676,
+        "outsider_access": 1.563,
+        "clue_hardness": -0.273
+      }
+    },
+    "changes": [
+      "Refitted player model on 144 results (game x persona x word)",
+      "clue_hardness: +0.05 -> -0.27",
+      "base: +1.44 -> +1.65",
+      "outsider_access: +1.37 -> +1.56",
+      "own_topic: +0.48 -> +0.68",
+      "New clue lesson: In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank.",
+      "Dropped clue lesson: In harder clues, leave out famous names, past titles or well-known associations that let solvers answer from general knowledge alone."
+    ],
+    "player_fingerprint": "3aafd78a5308cb0b"
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-21",
+    "puzzle_id": "train-3",
+    "words_solved": {
+      "sports_fan": [
+        7,
+        8,
+        6
+      ],
+      "entertainment_fan": [
+        6,
+        6,
+        7
+      ],
+      "current_affairs_fan": [
+        7,
+        7,
+        4
+      ]
+    },
+    "feedback": {
+      "loss": 2.028,
+      "personas_on_target": 1,
+      "personas": {
+        "sports_fan": {
+          "words_solved": [
+            7,
+            8,
+            6
+          ],
+          "mean_solved": 7.0,
+          "predicted": 5.88,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 3,
+          "blank_guesses": 0,
+          "not_attempted": [],
+          "longest_miss_streak": 1,
+          "by_topic": {
+            "current_affairs": "7/9",
+            "entertainment": "5/6",
+            "other": "3/3",
+            "sports": "6/6"
+          }
+        },
+        "entertainment_fan": {
+          "words_solved": [
+            6,
+            6,
+            7
+          ],
+          "mean_solved": 6.33,
+          "predicted": 6.13,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 4,
+          "blank_guesses": 1,
+          "not_attempted": [],
+          "longest_miss_streak": 1,
+          "by_topic": {
+            "current_affairs": "6/9",
+            "entertainment": "4/6",
+            "other": "3/3",
+            "sports": "6/6"
+          }
+        },
+        "current_affairs_fan": {
+          "words_solved": [
+            7,
+            7,
+            4
+          ],
+          "mean_solved": 6.0,
+          "predicted": 5.78,
+          "verdict": "on target",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 5,
+          "blank_guesses": 1,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "9/9",
+            "entertainment": "4/6",
+            "other": "1/3",
+            "sports": "4/6"
+          }
+        }
+      },
+      "difficult_clues": [],
+      "easy_clues": [
+        {
+          "word": "1D",
+          "answer": "TARIFF",
+          "clue": "Import tax, refunds of which are helping Costco cut prices",
+          "level": "easy",
+          "topic": "current_affairs",
+          "in_headline": true,
+          "solved": "9/9"
+        },
+        {
+          "word": "4D",
+          "answer": "KHARGE",
+          "clue": "Mallikarjun, the Congress president who met Akhilesh Yadav over UP seats",
+          "level": "easy",
+          "topic": "current_affairs",
+          "in_headline": false,
+          "solved": "9/9"
+        }
+      ],
+      "failed_guesses": [
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "2D",
+          "answer": "MISTRY",
+          "guess": "KILLER"
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "answer": "MISTRY",
+          "guess": "TIFFIN"
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "DUNE",
+          "guess": "FORT"
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "answer": "ECLIPSE",
+          "guess": "CONSPIRACY"
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "answer": "MISTRY",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "DUNE",
+          "guess": "FORT"
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "answer": "KEELADI",
+          "guess": "KEEZHADI"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "2D",
+          "answer": "MISTRY",
+          "guess": "RIDDLE"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "7A",
+          "answer": "ECLIPSE",
+          "guess": "EMPTYGRAVE"
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "answer": "MISTRY",
+          "guess": "WILKIE"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "answer": "KEELADI",
+          "guess": "KEEZADI"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "4A",
+          "answer": "KABADDI",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "5D",
+          "answer": "BOCA",
+          "guess": "ARGE"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "6D",
+          "answer": "DUNE",
+          "guess": "FORT"
+        }
+      ],
+      "solve_rates": {
+        "own_topic": "19/21",
+        "other_topic_by_headline": {
+          "False": "28/39",
+          "True": "11/12"
+        },
+        "other_topic_by_test_solve_rate": {
+          "0.0": "10/18",
+          "0.2": "12/15",
+          "0.6": "5/6",
+          "1.0": "12/12"
+        },
+        "by_clue_level": {
+          "easy": "26/27",
+          "hard": "32/45"
+        }
+      }
+    },
+    "analysis": "The puzzle ran easy, averaging about 7 solves for the sports fan, 6.3 for the entertainment fan and 6 for the current affairs fan, because several clues paired a unique identifier with a second pointer. The misses came from a sound-alike clue that never signalled a surname, so outsiders guessed mystery-related words or left it blank. A landmark clue also fitted a same-length rival equally well, and a place name with variant spellings drew the wrong transliteration.",
+    "previous_strategy": {
+      "version": 2,
+      "headline_share": 0.4,
+      "guidelines": [
+        "For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+        "If a better-known rival fits the clue equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.653,
+        "own_topic": 0.676,
+        "outsider_access": 1.563,
+        "clue_hardness": -0.273
+      }
+    },
+    "updated_strategy": {
+      "version": 3,
+      "headline_share": 0.3,
+      "guidelines": [
+        "For an obscure name, add wordplay, another meaning or a sound-alike, and say it's a surname or place so solvers don't answer the wordplay itself.",
+        "If a better-known rival of the same length, or a variant spelling, fits equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.838,
+        "own_topic": 0.509,
+        "outsider_access": 1.532,
+        "clue_hardness": -0.287
+      }
+    },
+    "changes": [
+      "Refitted player model on 216 results (game x persona x word)",
+      "base: +1.65 -> +1.84",
+      "own_topic: +0.68 -> +0.51",
+      "Share of headline words requested: 0.4 -> 0.3",
+      "New clue lesson: For an obscure name, add wordplay, another meaning or a sound-alike, and say it's a surname or place so solvers don't answer the wordplay itself.",
+      "New clue lesson: If a better-known rival of the same length, or a variant spelling, fits equally well, add a detail that rules it out.",
+      "Dropped clue lesson: For an obscure name, add a way in through wordplay, another meaning or a sound-alike; category plus nationality alone leaves outsiders stuck.",
+      "Dropped clue lesson: If a better-known rival fits the clue equally well, add a detail that rules it out."
+    ],
+    "player_fingerprint": "3aafd78a5308cb0b"
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-22",
+    "puzzle_id": "train-4",
+    "words_solved": {
+      "sports_fan": [
+        3,
+        5,
+        4
+      ],
+      "entertainment_fan": [
+        5,
+        6,
+        6
+      ],
+      "current_affairs_fan": [
+        6,
+        6,
+        5
+      ]
+    },
+    "feedback": {
+      "loss": 1.139,
+      "personas_on_target": 2,
+      "personas": {
+        "sports_fan": {
+          "words_solved": [
+            3,
+            5,
+            4
+          ],
+          "mean_solved": 4.0,
+          "predicted": 5.87,
+          "verdict": "too hard",
+          "gave_up": [
+            true,
+            true,
+            true
+          ],
+          "wrong_guesses": 4,
+          "blank_guesses": 8,
+          "not_attempted": [],
+          "longest_miss_streak": 3,
+          "by_topic": {
+            "current_affairs": "4/6",
+            "entertainment": "2/9",
+            "sports": "6/9"
+          }
+        },
+        "entertainment_fan": {
+          "words_solved": [
+            5,
+            6,
+            6
+          ],
+          "mean_solved": 5.67,
+          "predicted": 5.92,
+          "verdict": "on target",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 4,
+          "blank_guesses": 3,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "4/6",
+            "entertainment": "9/9",
+            "sports": "4/9"
+          }
+        },
+        "current_affairs_fan": {
+          "words_solved": [
+            6,
+            6,
+            5
+          ],
+          "mean_solved": 5.67,
+          "predicted": 5.87,
+          "verdict": "on target",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 4,
+          "blank_guesses": 3,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "6/6",
+            "entertainment": "5/9",
+            "sports": "6/9"
+          }
+        }
+      },
+      "difficult_clues": [
+        {
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "clue": "Streaming title, huge plus poetry, whose host has an AI companion called Siru",
+          "level": "hard",
+          "topic": "entertainment",
+          "in_headline": false,
+          "solved": "3/9"
+        },
+        {
+          "word": "4D",
+          "answer": "PISTOL",
+          "clue": "Italian-made tool dropped for a Swiss one with weight nearer the grip",
+          "level": "hard",
+          "topic": "sports",
+          "in_headline": true,
+          "solved": "0/9"
+        }
+      ],
+      "easy_clues": [
+        {
+          "word": "6A",
+          "answer": "MATTHEWS",
+          "clue": "West Indies captain Hayley, back as No. 1 ODI all-rounder",
+          "level": "easy",
+          "topic": "sports",
+          "in_headline": false,
+          "solved": "9/9"
+        }
+      ],
+      "failed_guesses": [
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "1D",
+          "answer": "SUHANA",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "2A",
+          "answer": "OMAN",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "7A",
+          "answer": "COPS",
+          "guess": "SHO"
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": "ROUTER"
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "answer": "ODISHA",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "MEMO",
+          "guess": "NOTE"
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": "CUTTER"
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "7A",
+          "answer": "COPS",
+          "guess": "JOKE"
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": "MARTEL"
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "MEMO",
+          "guess": "SORY"
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": "VICTOR"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "2A",
+          "answer": "OMAN",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": "SWITCH"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "7A",
+          "answer": "COPS",
+          "guess": "JOSH"
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "answer": "ODISHA",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "answer": "MEGAVERSE",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "PISTOL",
+          "guess": "ROUTER"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "answer": "COPS",
+          "guess": "JOSH"
+        }
+      ],
+      "solve_rates": {
+        "own_topic": "21/24",
+        "other_topic_by_headline": {
+          "False": "23/36",
+          "True": "2/12"
+        },
+        "other_topic_by_test_solve_rate": {
+          "0.0": "14/36",
+          "1.0": "11/12"
+        },
+        "by_clue_level": {
+          "easy": "17/18",
+          "hard": "8/27",
+          "medium": "21/27"
+        }
+      }
+    },
+    "analysis": "The sports fan averaged about 4 solves, below target, while the other two averaged about 5.7. PISTOL beat everyone, even the sports fan, because 'tool' with no sporting context drew ROUTER and CUTTER. MEGAVERSE left both outsiders blank because its wordplay was buried beside a story-only detail, and COPS drew singular or related words (SHO, JOSH, JOKE) because the clue never signalled a plural covering both people.",
+    "previous_strategy": {
+      "version": 3,
+      "headline_share": 0.3,
+      "guidelines": [
+        "For an obscure name, add wordplay, another meaning or a sound-alike, and say it's a surname or place so solvers don't answer the wordplay itself.",
+        "If a better-known rival of the same length, or a variant spelling, fits equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.838,
+        "own_topic": 0.509,
+        "outsider_access": 1.532,
+        "clue_hardness": -0.287
+      }
+    },
+    "updated_strategy": {
+      "version": 4,
+      "headline_share": 0.3,
+      "guidelines": [
+        "For an obscure name or coined title, add clearly signposted wordplay or a sound-alike, and say whether it's a surname, place or title.",
+        "If a better-known rival of the same length, or a variant spelling, fits equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, naming its field and whether it's plural; vague category words invite answers from unrelated fields.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.781,
+        "own_topic": 0.643,
+        "outsider_access": 1.4,
+        "clue_hardness": -0.623
+      }
+    },
+    "changes": [
+      "Refitted player model on 288 results (game x persona x word)",
+      "clue_hardness: -0.29 -> -0.62",
+      "own_topic: +0.51 -> +0.64",
+      "outsider_access: +1.53 -> +1.40",
+      "base: +1.84 -> +1.78",
+      "New clue lesson: For an obscure name or coined title, add clearly signposted wordplay or a sound-alike, and say whether it's a surname, place or title.",
+      "New clue lesson: Make clear what kind of answer is wanted, naming its field and whether it's plural; vague category words invite answers from unrelated fields.",
+      "Dropped clue lesson: For an obscure name, add wordplay, another meaning or a sound-alike, and say it's a surname or place so solvers don't answer the wordplay itself.",
+      "Dropped clue lesson: Make clear what kind of answer is wanted, such as object, person, place or title, so solvers don't enter a related word."
+    ],
+    "player_fingerprint": "3aafd78a5308cb0b"
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-23",
+    "puzzle_id": "train-5",
+    "words_solved": {
+      "sports_fan": [
+        4,
+        7,
+        5
+      ],
+      "entertainment_fan": [
+        7,
+        7,
+        5
+      ],
+      "current_affairs_fan": [
+        7,
+        7,
+        5
+      ]
+    },
+    "feedback": {
+      "loss": 1.583,
+      "personas_on_target": 1,
+      "personas": {
+        "sports_fan": {
+          "words_solved": [
+            4,
+            7,
+            5
+          ],
+          "mean_solved": 5.33,
+          "predicted": 5.94,
+          "verdict": "on target",
+          "gave_up": [
+            true,
+            false,
+            true
+          ],
+          "wrong_guesses": 1,
+          "blank_guesses": 7,
+          "not_attempted": [],
+          "longest_miss_streak": 3,
+          "by_topic": {
+            "current_affairs": "4/6",
+            "entertainment": "6/12",
+            "sports": "6/6"
+          }
+        },
+        "entertainment_fan": {
+          "words_solved": [
+            7,
+            7,
+            5
+          ],
+          "mean_solved": 6.33,
+          "predicted": 7.13,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 2,
+          "blank_guesses": 3,
+          "not_attempted": [],
+          "longest_miss_streak": 1,
+          "by_topic": {
+            "current_affairs": "5/6",
+            "entertainment": "8/12",
+            "sports": "6/6"
+          }
+        },
+        "current_affairs_fan": {
+          "words_solved": [
+            7,
+            7,
+            5
+          ],
+          "mean_solved": 6.33,
+          "predicted": 5.86,
+          "verdict": "too easy",
+          "gave_up": [
+            false,
+            false,
+            false
+          ],
+          "wrong_guesses": 4,
+          "blank_guesses": 1,
+          "not_attempted": [],
+          "longest_miss_streak": 2,
+          "by_topic": {
+            "current_affairs": "6/6",
+            "entertainment": "8/12",
+            "sports": "5/6"
+          }
+        }
+      },
+      "difficult_clues": [
+        {
+          "word": "1A",
+          "answer": "RAPPER",
+          "clue": "Former musical profession of Belize politician Moses Barrow, also granted clemency",
+          "level": "hard",
+          "topic": "entertainment",
+          "in_headline": false,
+          "solved": "2/9"
+        }
+      ],
+      "easy_clues": [
+        {
+          "word": "2D",
+          "answer": "PANDYA",
+          "clue": "Surname of the all-rounder whose fitness has India seeking other ODI combinations",
+          "level": "medium",
+          "topic": "sports",
+          "in_headline": false,
+          "solved": "9/9"
+        },
+        {
+          "word": "5A",
+          "answer": "ANDROID",
+          "clue": "Phone platform whose fans asked 'How/when?'; its older versions had dessert names",
+          "level": "hard",
+          "topic": "current_affairs",
+          "in_headline": false,
+          "solved": "9/9"
+        }
+      ],
+      "failed_guesses": [
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "6D",
+          "answer": "DUNE",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "7A",
+          "answer": "YATRA",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "sports_fan",
+          "word": "8A",
+          "answer": "TROPHY",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "DUNE",
+          "guess": ""
+        },
+        {
+          "game": 1,
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": "HARPER"
+        },
+        {
+          "game": 2,
+          "persona": "sports_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": ""
+        },
+        {
+          "game": 2,
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "answer": "TROPHY",
+          "guess": "TRAITOR"
+        },
+        {
+          "game": 2,
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": "HARPER"
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "3D",
+          "answer": "TILLY",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "sports_fan",
+          "word": "7A",
+          "answer": "YATRA",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "6D",
+          "answer": "DUNE",
+          "guess": ""
+        },
+        {
+          "game": 3,
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "answer": "YATRA",
+          "guess": "YOGAS"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "answer": "RAPPER",
+          "guess": "HARPER"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "answer": "HOCKEY",
+          "guess": "BOXING"
+        },
+        {
+          "game": 3,
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "answer": "TROPHY",
+          "guess": "SILVER"
+        }
+      ],
+      "solve_rates": {
+        "own_topic": "20/24",
+        "other_topic_by_headline": {
+          "False": "29/42",
+          "True": "5/6"
+        },
+        "other_topic_by_test_solve_rate": {
+          "0.0": "0/6",
+          "0.2": "10/12",
+          "0.4": "4/6",
+          "0.8": "5/6",
+          "1.0": "15/18"
+        },
+        "by_clue_level": {
+          "hard": "45/63",
+          "medium": "9/9"
+        }
+      }
+    },
+    "analysis": "The puzzle ran slightly easy for the entertainment and current affairs fans (about 6.3 of 8) and on target for the sports fan (about 5.3). The phone platform and all-rounder clues were solved every time because public hints gave them away. The musical profession clue relied on story-only details, so outsiders left it blank or chose a rarer musical job of the same length that fitted equally well.",
+    "previous_strategy": {
+      "version": 4,
+      "headline_share": 0.3,
+      "guidelines": [
+        "For an obscure name or coined title, add clearly signposted wordplay or a sound-alike, and say whether it's a surname, place or title.",
+        "If a better-known rival of the same length, or a variant spelling, fits equally well, add a detail that rules it out.",
+        "Make clear what kind of answer is wanted, naming its field and whether it's plural; vague category words invite answers from unrelated fields.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.781,
+        "own_topic": 0.643,
+        "outsider_access": 1.4,
+        "clue_hardness": -0.623
+      }
+    },
+    "updated_strategy": {
+      "version": 5,
+      "headline_share": 0.3,
+      "guidelines": [
+        "For an obscure name or coined title, add clearly signposted wordplay or a sound-alike, and say whether it's a surname, place or title.",
+        "If any other word of the same length, even a less common one, or a variant spelling fits equally well, add a detail ruling it out.",
+        "Make clear what kind of answer is wanted, naming its field and whether it's plural; vague category words invite answers from unrelated fields.",
+        "Avoid stacking a plain definition with a giveaway news detail; when a harder clue is wanted, keep only one direct route.",
+        "In harder clues, drop instantly recognisable associations but keep one subtle, publicly known hint; details found only in the story leave outsiders blank."
+      ],
+      "player_model": {
+        "base": 1.719,
+        "own_topic": 0.728,
+        "outsider_access": 1.22,
+        "clue_hardness": -0.758
+      }
+    },
+    "changes": [
+      "Refitted player model on 360 results (game x persona x word)",
+      "outsider_access: +1.40 -> +1.22",
+      "clue_hardness: -0.62 -> -0.76",
+      "own_topic: +0.64 -> +0.73",
+      "base: +1.78 -> +1.72",
+      "New clue lesson: If any other word of the same length, even a less common one, or a variant spelling fits equally well, add a detail ruling it out.",
+      "Dropped clue lesson: If a better-known rival of the same length, or a variant spelling, fits equally well, add a detail that rules it out."
+    ],
+    "player_fingerprint": "3aafd78a5308cb0b"
+  }
+]

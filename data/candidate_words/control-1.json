@@ -1,0 +1,1020 @@
+[
+  {
+    "answer": "ISTANBUL",
+    "article_id": "A1",
+    "category": "sports",
+    "evidence": "the latest and most significant one coming in Istanbul on Monday",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Turkish city on the Bosphorus where Pranav V became world rapid champion",
+      "medium": "City where Pranav V took Carlsen's rapid chess crown",
+      "hard": "Where a Gelfand-trained 20-year-old went unbeaten to 10 points from 13"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Ambitious Pranav V sets sights on bigger prize",
+      "url": "https://www.hindustantimes.com/sports/others/ambitious-pranav-v-sets-sights-on-bigger-prize-101798563106893.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "BODHANA",
+    "article_id": "A2",
+    "category": "sports",
+    "evidence": "Bodhana capped her astonishing unbeaten run on Day 1 by beating Indian GM Koneru Humpy in 52 moves with Black pieces.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "First name of British chess prodigy Sivanandan, 11, starring at the World Blitz",
+      "medium": "British girl, 11, who ended day one second in women's world blitz",
+      "hard": "She outlasted Humpy in 52 moves with Black to stay unbeaten"
+    },
+    "access": {
+      "easy": 0.0,
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Arjun Erigaisi, Magnus Carlsen one point from leader Niemann, Bodhana dazzles",
+      "url": "https://www.hindustantimes.com/sports/others/arjun-erigaisi-magnus-carlsen-one-point-from-leader-niemann-bodhana-dazzles-101798563154968.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "HAZARE",
+    "article_id": "A3",
+    "category": "sports",
+    "evidence": "With tons of runs in the Vijay Hazare Trophy, he has made it impossible for them not to pick him in the ODI side",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.0,
+    "clues": {
+      "hard": "His tournament's group phase brought one Mumbai opener 664 runs"
+    },
+    "access": {
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Vijay Hazare Trophy: Yashasvi Jaiswal ton-spree hard to ignore for ODI selection",
+      "url": "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-yashasvi-jaiswal-ton-spree-hard-to-ignore-for-odi-selection-101798556024014.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "NAGPUR",
+    "article_id": "A4",
+    "category": "sports",
+    "evidence": "The 2027 edition of the marquee five-Test series begins in Nagpur on January 21",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "medium": "City where Gill and Cummins will begin their Border-Gavaskar battle",
+      "hard": "Where a five-match contest gets under way on January 21"
+    },
+    "access": {
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Steve Waugh backs Shubman Gill, Pat Cummins to play influential roles in Border-Gavaskar Trophy",
+      "url": "https://www.hindustantimes.com/cricket/steve-waugh-backs-shubman-gill-pat-cummins-to-play-influential-roles-in-border-gavaskar-trophy-101798555030417.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "RABADA",
+    "article_id": "A5",
+    "category": "sports",
+    "evidence": "Rabada started the collapse when he took three wickets in his opening spell",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "South African pace ace Kagiso, who helped rout England in the second Test",
+      "medium": "Proteas quick who shared the wrecking of England with Nortje",
+      "hard": "He removed Gay and Smith with successive deliveries"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "South Africa blow away England to win 2nd Test and square series",
+      "url": "https://www.hindustantimes.com/cricket/south-africa-blow-away-england-to-win-2nd-test-and-square-series-101798549699394.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "BAGAN",
+    "article_id": "A6",
+    "category": "sports",
+    "evidence": "Mohun Bagan resume training on January 2 at the club ground.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Mohun ___, Kolkata football giants with Petr Kratky as new coach",
+      "medium": "Mohun's partner in the name of the club Kratky now coaches"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6
+    },
+    "source": {
+      "title": "Petr Kratky, Mohun Bagan Super Giant's fourth coach in 13 months",
+      "url": "https://www.hindustantimes.com/sports/football/petr-kratky-mohun-bagan-super-giants-fourth-coach-in-13-months-101798547212519.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "AUCTION",
+    "article_id": "A7",
+    "category": "sports",
+    "evidence": "he was bought for R9.2 million by Sunrisers Eastern Cape at the 2022 auction before the inaugural SA20 in 2023",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Sale by bidding, like the one that made Tristan Stubbs a record buy",
+      "medium": "Bidding event that left Stubbs feeling the weight of expectation",
+      "hard": "Stubbs and his university digs mates jumped up and down watching this"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Tristan Stubbs admits to have been under pressure to perform in inaugural SA20 after record price tag",
+      "url": "https://www.hindustantimes.com/cricket/tristan-stubbs-admits-to-have-been-under-pressure-to-perform-in-inaugural-sa20-after-record-price-tag-101798544886540.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "WILDCARD",
+    "article_id": "A8",
+    "category": "sports",
+    "evidence": "MI Cape Town wanted to sign him as a wildcard for the third season of SA20 in 2025",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.625,
+    "clues": {
+      "medium": "Kind of signing that gave Bosch his Cape Town lifeline",
+      "hard": "Bosch's route to a new team, revealed en route to dinner"
+    },
+    "access": {
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Corbin Bosch recalls unexpected MI Cape Town call that changed his SA20 career",
+      "url": "https://www.hindustantimes.com/cricket/the-wildcard-who-struck-gold-corbin-boschs-mi-cape-town-journey-101798544841100.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SHAW",
+    "article_id": "A9",
+    "category": "sports",
+    "evidence": "Shaw had smashed four tons in the 2020-21 edition.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Prithvi ___, Mumbai batter whose record of four tons Jaiswal has matched",
+      "medium": "Mumbai batter whose Vijay Hazare hundreds mark now has company in Jaiswal",
+      "hard": "His four tons in 2020-21 are no longer a solo feat"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Yashasvi Jaiswal hits fourth century in Vijay Hazare Trophy, equals Prithvi Shaw's Mumbai record",
+      "url": "https://www.hindustantimes.com/cricket/yashasvi-jaiswal-hits-fourth-century-in-vijay-hazare-trophy-equals-prithvi-shaws-mumbai-record-101798538924325.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "WWE",
+    "article_id": "A10",
+    "category": "sports",
+    "evidence": "I have been selected for WWE tryouts.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.375,
+    "clues": {
+      "easy": "Pro wrestling giant, in short, giving runner Harmilan Bains a tryout",
+      "medium": "Ring entertainment company, in short, calling middle-distance star Bains"
+    },
+    "access": {
+      "easy": 0.2,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Asian Games double medallist Harmilan Bains trades running track for wrestling ring, earns WWE tryout call",
+      "url": "https://www.hindustantimes.com/sports/others/asian-games-double-medallist-harmilan-bains-trades-running-track-for-wrestling-ring-earns-wwe-tryout-call-101798536723666.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "CHESS",
+    "article_id": "A11",
+    "category": "sports",
+    "evidence": "took to chess at the age of five and a half",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Board game of kings and queens that made Pranav V a world champion",
+      "medium": "Pranav V's game, in which he's now a rapid world-beater",
+      "hard": "Animal-shaped pieces at a relative's home drew a five-year-old to this"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "From a childhood fascination with chess to world champion: Pranav V's story",
+      "url": "https://www.hindustantimes.com/sports/others/from-a-childhood-fascination-with-chess-to-world-champion-pranav-vs-story-101798534159251.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "MCG",
+    "article_id": "A12",
+    "category": "sports",
+    "evidence": "the third Test between Australia and New Zealand at the Melbourne Cricket Ground (MCG)",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "medium": "Stadium, in short, where Hazlewood and Clayton kept away from team celebrations",
+      "hard": "Venue of Blundell's third Test ton in Australia, in short"
+    },
+    "access": {
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Josh Hazlewood, Jack Clayton stay away from Australia celebrations vs New Zealand amid viral illness concerns",
+      "url": "https://www.hindustantimes.com/cricket/josh-hazlewood-jack-clayton-stay-away-from-australia-celebrations-vs-new-zealand-amid-viral-illness-concerns-101798528692989.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "MESSI",
+    "article_id": "A14",
+    "category": "sports",
+    "evidence": "Messi took Argentina to the 2026 World Cup final and left with a memorable farewell.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Argentina football legend who ended his international career in 2026",
+      "medium": "Football great who bowed out in 2026 more happily than Ronaldo",
+      "hard": "He first quit international duty in 2016, then returned for another decade"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Year Ender 2026: Lionel Messi ends Argentina journey on his own terms; Cristiano Ronaldo leaves Portugal amid a storm",
+      "url": "https://www.hindustantimes.com/sports/football/year-ender-2026-lionel-messi-ends-argentina-journey-on-his-own-terms-cristiano-ronaldo-leaves-portugal-amid-a-storm-101798525443856.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "A15",
+    "category": "entertainment",
+    "evidence": "marks the theatrical debut of his daughter Suhana Khan",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+      "medium": "Star kid sharing the screen with her father in King",
+      "hard": "Debutante praised with Abhishek and Anil, though the screenplay drew flak"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "King worldwide box office collection day 5: Shah Rukh Khan film crosses ₹350 crore, still 30% behind the pace of Jawan, Pathaan",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-5-shah-rukh-khan-film-crosses-rs-350-crore-still-30-behind-the-pace-of-jawan-pathaan-101798522365070.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "TRAILER",
+    "article_id": "A16",
+    "category": "entertainment",
+    "evidence": "Although the trailer is no longer available on the makers’ official platforms",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Film preview, like the one for King removed from YouTube",
+      "medium": "King's promotional clip that vanished from Shah Rukh's accounts",
+      "hard": "Gone from the star's pinned posts, still playing on Kolkata Knight Riders' channel"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Shah Rukh Khan’s King trailer quietly pulled from Red Chillies Entertainment amid growing Durga Puja scene controversy",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-king-trailer-quietly-pulled-from-red-chillies-entertainment-amid-growing-durga-puja-scene-controversy-siddharth-anand-vandalism-101798515057274.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SHOLAY",
+    "article_id": "A17",
+    "category": "entertainment",
+    "evidence": "watching the iconic Sholay inspired him to become an actor",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "medium": "Iconic Hindi film that put Ravi Teja on the road to stardom",
+      "hard": "Watching it turned a future Irumudi star towards acting"
+    },
+    "access": {
+      "medium": 0.8,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Chiranjeevi did not think Ravi Teja had the looks to become a hero when they first met",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-did-not-think-ravi-teja-had-the-looks-to-become-a-hero-when-they-first-met-101798553064745.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "GSTAAD",
+    "article_id": "A18",
+    "category": "entertainment",
+    "evidence": "taking a winter holiday in Gstaad, Switzerland",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Swiss ski resort, a winter favourite of Saif and Kareena",
+      "medium": "Alpine resort where Saif and Kareena traditionally holiday in winter",
+      "hard": "After Christmas in London, Taimur and Jeh's family tradition leads here"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Saif Ali Khan flexes his biceps with Taimur and Jeh as he gets ready to hit the ski slopes; Kareena Kapoor says they are almost ready for 2027",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-flexes-his-biceps-with-taimur-and-jeh-as-he-gets-ready-to-hit-the-ski-slopes-kareena-kapoor-says-they-are-almost-ready-for-2027-101798539626161.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "ARJUN",
+    "article_id": "A19",
+    "category": "entertainment",
+    "evidence": "Arjun posted a video of a priest helping Ayaan complete his vow by removing the sacred beads he wore.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Allu ___, Pushpa star proud of son Ayaan's spiritual vow",
+      "medium": "Telugu star whose son Ayaan has completed an Ayyappa deeksha",
+      "hard": "Atlee's Raaka star, who wants at least one release a year"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Allu Arjun is a proud dad as 12-year-old son Ayaan completes voluntary spiritual vow for Ayyappa",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/allu-arjun-is-a-proud-dad-as-12-year-old-son-ayaan-completes-voluntary-spiritual-vow-for-ayyappa-101798536115041.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "JACKPOT",
+    "article_id": "A21",
+    "category": "entertainment",
+    "evidence": "Aiming for the bullseye. Already hit the jackpot.",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Top prize in a lottery; Akshay Kumar says he hit it with Twinkle",
+      "medium": "Big win Akshay likens to having Twinkle as his wife"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Akshay Kumar says he ‘hit a jackpot’ with Twinkle Khanna as wife in romantic post for her 53rd birthday",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/akshay-kumar-says-he-hit-a-jackpot-with-twinkle-khanna-as-wife-in-romantic-post-for-her-53rd-birthday-101798528230407.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "VARANASI",
+    "article_id": "A22",
+    "category": "entertainment",
+    "evidence": "He now has Varanasi lined up with SS Rajamouli.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "hard": "Time-travel adventure with Priyanka Chopra, due on April 7"
+    },
+    "access": {
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Minister KTR pulls Mahesh Babu's leg at wedding, says his son Gautam Ghattamaneni is a much better friend",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/minister-ktr-pulls-mahesh-babu-leg-at-wedding-says-his-son-gautam-ghattamaneni-is-a-much-better-friend-101798527507754.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "HULK",
+    "article_id": "A23",
+    "category": "entertainment",
+    "evidence": "The scene shows a Red Hulk riding a Tyrannosaurus rex",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Marvel's raging giant, seen in red riding a dinosaur in Doomsday",
+      "medium": "Marvel bruiser whose red version turns up after Doomsday's credits",
+      "hard": "Red rider of a T. rex in Battleworld"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Joe Russo explains Avengers Doomsday’s dinosaur post-credit scene, says Secret Wars will take Marvel into high fantasy",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/joe-russo-explains-avengers-doomsday-post-credits-scene-says-things-are-going-to-get-crazy-101798526360638.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "PETUNIA",
+    "article_id": "A24",
+    "category": "entertainment",
+    "evidence": "giving fans a glimpse of her look as Petunia",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Harry Potter's aunt, or a garden flower, played by Bel Powley",
+      "medium": "Mrs Dursley, as played by Bel Powley in HBO's new series",
+      "hard": "She likes chartreuse, gossip and lists, but resents her sister Lily's world"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Bel Powley gives fans a peek into her aunt Petunia transformation for HBO's Harry Potter series",
+      "url": "https://www.hindustantimes.com/entertainment/web-series/bel-powley-gives-fans-a-peek-into-her-aunt-petunia-transformation-for-hbos-harry-potter-series-101798528572799.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "TEHRAN",
+    "article_id": "A25",
+    "category": "entertainment",
+    "evidence": "John was most recently seen in Tehran, a 2025 Hindi-language spy thriller",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Iran's capital, and the title of a John Abraham spy thriller",
+      "medium": "John Abraham's 2025 spy film, named after a Middle Eastern capital",
+      "hard": "Film in which ACP Rajeev Kumar investigates a Delhi bomb blast"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "John Abraham gets emotional as he reveals about his mother’s dementia, says it is heartbreaking that she no longer recognises him",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/john-abraham-gets-emotional-as-he-reveals-about-his-mother-s-dementia-says-it-is-heartbreaking-that-she-no-longer-recognises-him-101798513000699.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SAI",
+    "article_id": "A26",
+    "category": "entertainment",
+    "evidence": "Playing Sai Baba called for a different kind of preparation for Sanjay Mishra.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.625,
+    "clues": {
+      "medium": "Baba whom Sanjay Mishra prepared to play with a purification ritual",
+      "hard": "Palash Muchhal's film carries his message, 'Sabka Malik Ek'"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Sanjay Mishra undergoes purification ritual before playing Sai Baba in Tera Sai, Palash Muchhal shares the video",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/sanjay-mishra-undergoes-purification-ritual-before-playing-sai-baba-in-tera-sai-palash-muchhal-shares-the-video-101798513083133.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "KABINI",
+    "article_id": "A27",
+    "category": "entertainment",
+    "evidence": "were recently mobbed by fans during their holiday in Kabini",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.875,
+    "clues": {
+      "medium": "Holiday spot where Virat and Anushka's car was surrounded by fans",
+      "hard": "Vamika and Akaay were reportedly left scared on a family trip here"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sharma-after-kabini-incident-calls-cricketer-inspirational-8-years-after-criticising-him-101798509602688.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "HOGWARTS",
+    "article_id": "A28",
+    "category": "entertainment",
+    "evidence": "as they embark on their first year at Hogwarts School of Witches and Wizardry",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Harry Potter's school of magic, back on screen in HBO's record-breaking series",
+      "medium": "Fictional school drawing millions of viewers to HBO",
+      "hard": "Showrunner Francesca Gardiner wanted this place to feel real enough to enter"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Harry Potter and the Philosopher’s Stone series sets HBO record with 46.8 million viewers in three days, beats House of the Dragon",
+      "url": "https://www.hindustantimes.com/entertainment/tv/harry-potter-tv-series-brings-record-audience-to-hbo-101798493654657.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "HASINA",
+    "article_id": "A29",
+    "category": "politics",
+    "evidence": "Hasina sought to return to Bangladesh via the Petrapole border post in West Bengal",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+      "medium": "Ex-prime minister whose bid to go home has Delhi and Dhaka sparring",
+      "hard": "She found the gates locked at Petrapole on December 28"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties",
+      "url": "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "NADDA",
+    "article_id": "A30",
+    "category": "politics",
+    "evidence": "Nadda on Tuesday pushed back against the Congress charge that the BJP and RSS were trying to weaken tribal identity",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Union health minister J.P., who defended the word 'Vanvasi' in Parliament",
+      "medium": "BJP minister who sparred with Kharge over 'Adivasi' and 'Vanvasi'",
+      "hard": "He cited 'Bharatvasi' and 'Himachalvasi' to defend a disputed term"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "‘My community is ruined’: Kharge slams RSS, alleges tribals facing pressure in BJP-ruled states",
+      "url": "https://www.hindustantimes.com/india-news/my-community-is-ruined-kharge-slams-rss-alleges-tribals-facing-pressure-in-bjp-ruled-states-101798549652169.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "DHAMI",
+    "article_id": "A31",
+    "category": "politics",
+    "evidence": "Dhami expressed confidence that the BJP would return to power for a third consecutive term.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Uttarakhand chief minister Pushkar Singh ___, eyeing a third straight BJP term",
+      "medium": "Hill-state chief minister whose party has given Ritu Khanduri Bhushan campaign charge",
+      "hard": "He attended Saturday's poll management meeting in Dehradun, confident of a hat-trick"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "BJP appoints Ritu Khanduri Bhushan as Uttarakhand election campaign committee chairman ahead of 2027 Assembly polls",
+      "url": "https://www.hindustantimes.com/india-news/bjp-appoints-ritu-khanduri-bhushan-as-uttarakhand-election-campaign-committee-chairman-ahead-of-2027-assembly-polls-101798563626022.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "AMBEDKAR",
+    "article_id": "A32",
+    "category": "politics",
+    "evidence": "a conversation between Ambedkar and Mahatma Gandhi at Yerwada Jail during the Poona Pact",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "medium": "Dalit icon whose oft-repeated name set Kharge against Shah",
+      "hard": "He challenged Gandhi's term 'Harijan' at Yerwada Jail, Kharge recalled"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "‘Have you reached heaven?’ Mallikarjun Kharge hits back at Amit Shah over Ambedkar remarks",
+      "url": "https://www.hindustantimes.com/india-news/have-you-reached-heaven-mallikarjun-kharge-hits-back-at-amit-shah-over-ambedkar-remarks-bjp-congress-rajya-sabha-101798533795120.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SPEAKER",
+    "article_id": "A33",
+    "category": "politics",
+    "evidence": "Lok Sabha Speaker Om Birla on Tuesday urged members to refrain from making",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Lok Sabha's presiding officer, Om Birla, who cautioned MPs on baseless claims",
+      "medium": "Birla's post, from which he chided Rahul Gandhi over unproven claims",
+      "hard": "Office-holder who cited Rule 353 on defamatory allegations"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "'Making baseless charges inappropriate': Speaker Om Birla after Rahul Gandhi's remarks on industrialists",
+      "url": "https://www.hindustantimes.com/india-news/making-baseless-charges-not-appropriate-speaker-om-birla-after-rahul-gandhi-remarks-on-industrialists-lok-sabha-adani-tribal-rights-land-101798529212595.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "MAHANADI",
+    "article_id": "A34",
+    "category": "politics",
+    "evidence": "optimal utilisation of the available water resources of the Mahanadi basin",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "medium": "River whose waters brought two chief ministers to Amit Shah's table",
+      "hard": "A 60.74-39.26 split is proposed for its flow"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Mahanadi dispute: Amit Shah leads talks with Odisha, Chhattisgarh CMs",
+      "url": "https://www.hindustantimes.com/india-news/mahanadi-dispute-amit-shah-leads-talks-with-odisha-chhattisgarh-cms-101798509049880.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "FED",
+    "article_id": "A35",
+    "category": "business",
+    "evidence": "The Fed raised its benchmark rate to a target range of 4% to 4.25%.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "US central bank, in short, whose rate moves sway home loans",
+      "medium": "America's rate-setter, in short, whose decisions can ripple into mortgages",
+      "hard": "It voted unanimously for a quarter-point rise in December, in short"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "US 30-year mortgage rate falls to 7.46% as home loan rates are expected to stay above 7% in 2027",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-30-year-mortgage-rate-falls-to-7-46-as-home-loan-rates-are-expected-to-stay-above-7-in-2027-101798567306094.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "NVIDIA",
+    "article_id": "A36",
+    "category": "business",
+    "evidence": "Nvidia CEO Jensen Huang and US Commerce Secretary Howard Lutnick have faced questions from lawmakers.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "AI chip giant led by Jensen Huang, facing heat over China exports",
+      "medium": "AI chipmaker under scrutiny over how its products reached China",
+      "hard": "Its shares barely moved premarket as Intel, AMD and Broadcom slipped"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Dow futures fall 105 points, S&P 500 and Nasdaq 100 dip as AI worries and rising Treasury yields weigh on Wall Street",
+      "url": "https://www.hindustantimes.com/world-news/us-news/dow-futures-fall-105-points-s-p-500-and-nasdaq-100-dip-as-ai-worries-and-rising-treasury-yields-weigh-on-wall-street-101798550948274.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "COAL",
+    "article_id": "A37",
+    "category": "business",
+    "evidence": "Total coal stocks at thermal power plants stood at 27.214 MT as of December 27",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Black fuel that reached India's power plants in record quantity",
+      "medium": "Thermal plants got a record daily delivery of this fuel",
+      "hard": "About 482 rakes a day carried it to the power sector in December"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Coal supply to power plants hits record 2.778 MT in a day; stocks cross 27 MT",
+      "url": "https://www.hindustantimes.com/business/coal-supply-to-power-plants-hits-record-2-778-mt-in-a-day-stocks-cross-27-mt-101798538326340.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SPAIN",
+    "article_id": "A38",
+    "category": "business",
+    "evidence": "By having the B10 and some of its parts assembled in Spain, Leapmotor is sidestepping the European Union’s high tariffs on Chinese EVs.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Country of Madrid and Barcelona where Chinese firms are building electric cars",
+      "medium": "European country helping Chinese carmakers steer around EU tariffs",
+      "hard": "Where Leapmotor's B10 is made in an old Opel factory"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+      "url": "https://www.hindustantimes.com/business/how-chinese-carmakers-are-avoiding-europe-s-tariffs-building-evs-in-spain-101798520413318.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "GOLD",
+    "article_id": "A39",
+    "category": "business",
+    "evidence": "gold is on pace for its worst year in more than a decade",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Precious yellow metal that lost its safe-haven shine in 2026",
+      "medium": "Metal that moved like a share in 2026, not a shelter",
+      "hard": "It topped $5,500 an ounce in January, then tumbled over 30%"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
+      "url": "https://www.hindustantimes.com/business/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-101798517238016.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "TATA",
+    "article_id": "A40",
+    "category": "business",
+    "evidence": "a rift within the Tata Trusts over leadership and listing of the group’s holding company",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Salt-to-software business house whose trusts must settle their rift by January 15",
+      "medium": "Business family name on the trusts told to end their feud",
+      "hard": "Surname of Noel, who opposed a third term for Chandrasekaran"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Tata Trusts asked to resolve rift by January 15 'or face legal action’",
+      "url": "https://www.hindustantimes.com/business/tata-trusts-get-jan-15-deadline-to-resolve-rift-101798507645626.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "CLAUDE",
+    "article_id": "A41",
+    "category": "tech",
+    "evidence": "it will delete data collected during a fraud prevention test involving its Claude Desktop app",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Anthropic's AI chatbot, whose desktop app raised privacy worries",
+      "medium": "AI assistant whose maker is wiping data from a fraud test",
+      "hard": "Newsletter author Gergely Orosz uninstalled it for a week as an experiment"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Anthropic to delete user data collected in Claude Desktop fraud test after privacy backlash",
+      "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-to-delete-user-data-collected-in-claude-desktop-fraud-test-after-privacy-backlash-101798560335767.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "ALPHABET",
+    "article_id": "A43",
+    "category": "tech",
+    "evidence": "According to a regulatory disclosure from parent company Alphabet Inc.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "A to Z, or Google's parent company, which disclosed a code theft",
+      "medium": "Google's parent, a company of many letters, reporting a Gemini code theft",
+      "hard": "It told the SEC about a compromised employee credential"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Google confirms code of two Gemini AI models stolen in cyberattack; no customer data accessed",
+      "url": "https://www.newindianexpress.com/tech/2026/Dec/29/google-confirms-code-of-two-gemini-ai-models-stolen-in-cyberattack-no-customer-data-accessed",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "SNOW",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "some higher-elevation locations in the Sierra Nevada could receive up to 12 feet of snow through the weekend",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "White winter flakes, up to 12 feet of which threaten California's mountains",
+      "medium": "Winter fall that could bury parts of the Sierra Nevada",
+      "hard": "Over two feet of it hit parts of the central Appalachians"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "California weather alert: Heavy rain, flooding and 12 feet of snow threaten New Year's Eve travel",
+      "url": "https://www.hindustantimes.com/world-news/us-news/california-weather-alert-heavy-rain-floods-12-feet-of-snow-threaten-new-years-eve-travel-in-san-francisco-lake-tahoe-santa-monica-santa-barbara-101798559725699.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "answer": "TAHOE",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "The threat is different around Lake Tahoe, where heavy snowfall and strong winds could create blizzard conditions.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.875,
+    "clues": {
+      "medium": "Sierra Nevada lake bracing for California's year-end storms",
+      "hard": "While San Francisco fears floods, this lake area could see a blizzard"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "California weather alert: Heavy rain, flooding and 12 feet of snow threaten New Year's Eve travel",
+      "url": "https://www.hindustantimes.com/world-news/us-news/california-weather-alert-heavy-rain-floods-12-feet-of-snow-threaten-new-years-eve-travel-in-san-francisco-lake-tahoe-santa-monica-santa-barbara-101798559725699.html",
+      "published_date": "2026-12-29"
+    }
+  }
+]

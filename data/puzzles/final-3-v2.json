@@ -1,0 +1,290 @@
+{
+  "puzzle_id": "final-3-v2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "GLASGOW##",
+    "U###O####",
+    "J#IVANA##",
+    "A####I###",
+    "R####F#M#",
+    "A####T#U#",
+    "T###IYER#",
+    "#######M#",
+    "###CENSUS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GLASGOW",
+      "clue": "City on the Clyde where Gulveer Singh won two track medals",
+      "level": "hard",
+      "candidate": {
+        "answer": "GLASGOW",
+        "article_id": "A3",
+        "category": "sports",
+        "evidence": "India earned 39 medals from the significantly downsized CWG in Glasgow in July-August.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Scotland's largest city, host of the slimmed-down 2026 Commonwealth Games",
+          "medium": "Scottish city where India collected 39 medals in July-August",
+          "hard": "City on the Clyde where Gulveer Singh won two track medals"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rewind 2026: Hits, misses and big takeaways on India’s road to LA Olympics",
+          "url": "https://www.hindustantimes.com/sports/rewind-2026-hits-misses-and-big-takeaways-on-india-s-road-to-la-olympics-101798687746286.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "GUJARAT",
+      "clue": "Dry state where a screen bootlegger refused to trade in religion",
+      "level": "hard",
+      "candidate": {
+        "answer": "GUJARAT",
+        "article_id": "A24",
+        "category": "entertainment",
+        "evidence": "Raees starred Shah Rukh as a bootlegger who builds an empire in Gujarat",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Ahmedabad's state, where Shah Rukh Khan's Raees built his bootlegging empire",
+          "medium": "Western state that is the setting for Rahul Dholakia's Raees",
+          "hard": "Dry state where a screen bootlegger refused to trade in religion"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rahul Dholakia invokes Raees line to back Shah Rukh Khan amid King row: ‘I don’t trade in religion'",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/rahul-dholakia-invokes-raees-line-to-back-shah-rukh-khan-amid-king-row-deepika-padukone-suhana-khan-101798698183293.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GOA",
+      "clue": "Where an 1867 Portuguese code still shapes marriage registration",
+      "level": "hard",
+      "candidate": {
+        "answer": "GOA",
+        "article_id": "A33",
+        "category": "politics",
+        "evidence": "In Goa, the Goa Civil Code, derived from the Portuguese Civil Code of 1867",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Tiny coastal state with a civil code long before Delhi's UCC plan",
+          "hard": "Where an 1867 Portuguese code still shapes marriage registration"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Delhi to focus on introduction of Uniform Civil Code next year: CM Rekha Gupta",
+          "url": "https://www.hindustantimes.com/india-news/delhi-to-focus-on-introduction-of-uniform-civil-code-next-year-cm-rekha-gupta-101798706066202.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "IVANA",
+      "clue": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump",
+      "level": "hard",
+      "candidate": {
+        "answer": "IVANA",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Actor Ivana is engaged to her boyfriend, Rijin Sam.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Love Today actress, single-named, now engaged to Rijin Sam",
+          "medium": "Stage name of Rijin Sam's fiancée, an actress: 'a vain' rearranged",
+          "hard": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "NIFTY",
+      "clue": "Skilful-sounding gauge that began 2026's last session barely above 25,000",
+      "level": "hard",
+      "candidate": {
+        "answer": "NIFTY",
+        "article_id": "A36",
+        "category": "business",
+        "evidence": "The Nifty 50 edged up 0.01 per cent to 25,083.65",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "NSE's 50-share index, heading for its first annual loss in 11 years",
+          "medium": "Sensex's rival index, also down about 4 per cent in 2026",
+          "hard": "Skilful-sounding gauge that began 2026's last session barely above 25,000"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Indian markets flat on final trading day of 2026, set for first annual loss in 11 years",
+          "url": "https://www.hindustantimes.com/business/indian-markets-flat-on-final-trading-day-of-2026-set-for-first-annual-loss-in-11-years-101798695633961.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "MURMU",
+      "clue": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay",
+      "level": "hard",
+      "candidate": {
+        "answer": "MURMU",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "President Droupadi Murmu has ordered Ashim Kumar Ghosh to cease holding office as Haryana governor",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Droupadi, the President who ended Ashim Kumar Ghosh's term as Haryana governor",
+          "medium": "President's surname on the order removing Haryana's governor",
+          "hard": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+          "url": "https://www.hindustantimes.com/india-news/haryana-governor-ashim-kumar-ghosh-ceases-office-with-immediate-effect-gulab-chand-kataria-steps-in-101798708161912.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Surname of the batter who inherited India's T20I captaincy from Suryakumar",
+      "level": "medium",
+      "candidate": {
+        "answer": "IYER",
+        "article_id": "A8",
+        "category": "sports",
+        "evidence": "Shreyas Iyer took over as captain, with Tilak Varma as his deputy.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shreyas, who replaced Suryakumar Yadav as India's T20I captain",
+          "medium": "Surname of the batter who inherited India's T20I captaincy from Suryakumar"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0
+        },
+        "source": {
+          "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+          "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "CENSUS",
+      "clue": "The 2011 one looks set to decide where Lok Sabha lines fall",
+      "level": "hard",
+      "candidate": {
+        "answer": "CENSUS",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Constituency boundaries will be based on the latest census published when the law came into force",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Official population count, whose latest figures will guide delimitation",
+          "medium": "Headcount that will shape India's new constituency boundaries",
+          "hard": "The 2011 one looks set to decide where Lok Sabha lines fall"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Ex-SC judge to head Delimitation Commission, CEC Gyanesh Kumar to serve as ex officio member",
+          "url": "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 6.23,
+    "entertainment_fan": 6.34,
+    "current_affairs_fan": 6.23
+  }
+}

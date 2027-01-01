@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "word": "5D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ARTEX"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "word": "3A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "6A",
+          "guess": "SONIA"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ARTEX"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "word": "3A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "ARTEX"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+]

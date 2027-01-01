@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1A",
+          "guess": "RAPPER"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1A",
+          "guess": "HARPER"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITOR"
+        },
+        {
+          "word": "1A",
+          "guess": "RAPPER"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1A",
+          "guess": "HARPER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "7A",
+          "guess": "YOGAS"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "4D",
+          "guess": "BOXING"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "1A",
+          "guess": "HARPER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+]

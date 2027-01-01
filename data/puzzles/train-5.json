@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#RAPPER##",
+    "T###A####",
+    "I###N#H##",
+    "L#ANDROID",
+    "L###Y#C#U",
+    "YATRA#K#N",
+    "######E#E",
+    "#TROPHY##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "RAPPER",
+      "clue": "Former musical profession of Belize politician Moses Barrow, also granted clemency",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAPPER",
+        "article_id": "A22",
+        "category": "entertainment",
+        "evidence": "New York Gov. Kathy Hochul pardoned rapper and actor Curtis",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Hip-hop performer, like the newly pardoned 50 Cent",
+          "medium": "50 Cent, by musical profession, forgiven by New York's governor",
+          "hard": "Former musical profession of Belize politician Moses Barrow, also granted clemency"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
+          "url": "https://www.hindustantimes.com/entertainment/music/50-cent-is-pardoned-by-new-york-gov-hochul-for-old-drug-convictions-101797973145604.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PANDYA",
+      "clue": "Surname of the all-rounder whose fitness has India seeking other ODI combinations",
+      "level": "medium",
+      "candidate": {
+        "answer": "PANDYA",
+        "article_id": "A10",
+        "category": "sports",
+        "evidence": "One of India's biggest challenges in assembling a balanced ODI XI has been their dependence on Hardik Pandya",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.875,
+        "clues": {
+          "easy": "Hardik, the all-rounder India's ODI side wants to rely on less",
+          "medium": "Surname of the all-rounder whose fitness has India seeking other ODI combinations"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "India's World Cup core takes shape as squad for Zimbabwe ODIs provides a glimpse into preferred XI",
+          "url": "https://www.hindustantimes.com/cricket/indias-world-cup-core-takes-shape-as-squad-for-zimbabwe-odis-provides-a-glimpse-into-preferred-xi-101797999607206.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "TILLY",
+      "clue": "Eline van der Velden's digital creation; her first name rhymes with 'chilly'",
+      "level": "hard",
+      "candidate": {
+        "answer": "TILLY",
+        "article_id": "A24",
+        "category": "entertainment",
+        "evidence": "Tilly Norwood -- an AI-generated character -- has yet to replace a single star or appear in a film",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "First name of AI-generated 'actor' Norwood, still without a film role",
+          "medium": "First name of Ms Norwood, the computer-made performer; rhymes with 'silly'",
+          "hard": "Eline van der Velden's digital creation; her first name rhymes with 'chilly'"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Once called a ‘warning’ to Hollywood stars, AI actor Tilly Norwood yet to land a single film role after one year",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/once-called-a-warning-to-hollywood-stars-ai-actor-tilly-norwood-yet-to-land-a-single-film-role-after-one-year-101798001585575.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "HOCKEY",
+      "clue": "Sport in which India want to 'change the colour' of two Olympic bronzes",
+      "level": "hard",
+      "candidate": {
+        "answer": "HOCKEY",
+        "article_id": "A14",
+        "category": "sports",
+        "evidence": "Indian hockey can beat anyone on its day",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Stick-and-ball sport in which Craig Fulton coaches India's men",
+          "medium": "Sport of Harmanpreet Singh's men, Asian Games champions bound for LA 2028",
+          "hard": "Sport in which India want to 'change the colour' of two Olympic bronzes"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Challenge is building a team that can win big knockout matches: Craig Fulton",
+          "url": "https://www.hindustantimes.com/sports/hockey/challenge-is-building-a-team-that-can-win-big-knockout-matches-craig-fulton-101798039756819.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ANDROID",
+      "clue": "Phone platform whose fans asked 'How/when?'; its older versions had dessert names",
+      "level": "hard",
+      "candidate": {
+        "answer": "ANDROID",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "others asking when similar functionality would be available on Android",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.416666666666667,
+        "clues": {
+          "easy": "Google's mobile operating system, whose users want Grok Bot's iMessage feature too",
+          "medium": "iPhone's rival platform, whose users are asking for Grok Bot's chat trick",
+          "hard": "Phone platform whose fans asked 'How/when?'; its older versions had dessert names"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Grok Bot arrives on iMessage, lets users chat privately or in groups",
+          "url": "https://www.hindustantimes.com/trending/grok-bot-arrives-on-imessage-lets-users-chat-privately-or-in-groups-101798043427756.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DUNE",
+      "clue": "Film title: Part Three made only ₹22.82 crore here; beaches may have one",
+      "level": "hard",
+      "candidate": {
+        "answer": "DUNE",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "clashing with Denis Villeneuve's Dune: Part Three",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Sci-fi saga of desert planet Arrakis; Part Three clashed with Avengers: Doomsday",
+          "medium": "Denis Villeneuve's sandy film saga, outgunned by the Avengers at India's box office",
+          "hard": "Film title: Part Three made only ₹22.82 crore here; beaches may have one"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Avengers Doomsday box office collection day 7: Marvel film beats Prabhas' Salaar lifetime haul, crosses ₹400 crore mark in India",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-7-marvel-film-beats-salaar-lifetime-within-a-week-crosses-400-crore-mark-in-india-101798042718796.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "YATRA",
+      "clue": "Post-Kharmas outreach in six segments; pilgrims to Amarnath make one too",
+      "level": "hard",
+      "candidate": {
+        "answer": "YATRA",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "The yatra will be divided into roughly six segments and groups",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.416666666666667,
+        "clues": {
+          "easy": "Hindi word for journey; Bihar Congress plans one from January 15",
+          "medium": "Political march, in Hindi, that Bihar Congress plans after dumping the RJD",
+          "hard": "Post-Kharmas outreach in six segments; pilgrims to Amarnath make one too"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "‘There is no confusion’: Bihar Congress ends decade-old alliance with RJD",
+          "url": "https://www.hindustantimes.com/india-news/there-is-no-confusion-bihar-congress-ends-decade-old-alliance-with-rjd-101798038893289.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TROPHY",
+      "clue": "What Qazi Touqeer called himself after finishing second; cabinets display it",
+      "level": "hard",
+      "candidate": {
+        "answer": "TROPHY",
+        "article_id": "A26",
+        "category": "entertainment",
+        "evidence": "Yung DSA defeated Qazi Touqeer to lift the trophy",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Winner's cup, like the one Yung DSA lifted on Bigg Boss 20",
+          "medium": "Shiny prize Yung DSA took home from the Bigg Boss house",
+          "hard": "What Qazi Touqeer called himself after finishing second; cabinets display it"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.4
+        },
+        "source": {
+          "title": "Yung DSA denies he won Bigg Boss due to political pressure, urges fans to ‘celebrate responsibly’ after ruckus",
+          "url": "https://www.hindustantimes.com/entertainment/tv/yung-dsa-denies-he-won-bigg-boss-due-to-political-pressure-urges-fans-to-celebrate-responsibly-after-ruckus-101797998919835.html",
+          "published_date": "2026-12-23"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.94,
+    "entertainment_fan": 7.13,
+    "current_affairs_fan": 5.86
+  }
+}

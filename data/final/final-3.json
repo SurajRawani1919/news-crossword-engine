@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####F####",
+    "##R#U####",
+    "THAILAND#",
+    "##M#H####",
+    "IVANA#G#R",
+    "Y#Y#MURMU",
+    "E#A###O#P",
+    "R#N###K#E",
+    "##A#####E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "FULHAM",
+      "clue": "West London club at Craven Cottage, beaten 2-1 by Arsenal",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal restore six-point lead, Manchester United register back-to-back wins; Liverpool hammer Villa",
+        "url": "https://www.hindustantimes.com/sports/football/arsenal-restore-six-point-lead-manchester-united-register-back-to-back-wins-liverpool-hammer-villa-101798681429198.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "RAMAYANA",
+      "clue": "Costliest Indian film yet, which leaves half its exiled prince's story untold",
+      "topic": "entertainment",
+      "source": {
+        "title": "From a ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/the-10-best-indian-films-of-2026-satluj-balan-the-boy-assi-ikkis-main-vaapas-aaunga-dorothy-bethlehem-kudumba-unit-ramayana-makkal-kaavalan-angh-101798695142763.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "THAILAND",
+      "clue": "Kingdom where four debt-ridden friends shoot on a shoestring, years after Goa",
+      "topic": "entertainment",
+      "source": {
+        "title": "10 best underrated films of 2026: From Pyre to Babita Singh Reporting",
+        "url": "https://www.hindustantimes.com/entertainment/others/10-best-underrated-films-of-2026-from-pyre-to-babita-singh-reporting-101798636149601.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "IVANA",
+      "clue": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "IYER",
+      "clue": "Surname of the batter who inherited India's T20I captaincy from Suryakumar",
+      "topic": "sports",
+      "source": {
+        "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+        "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "GROK",
+      "clue": "Elon Musk's AI chatbot, in the news over Anthropic's technology",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+        "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "RUPEE",
+      "clue": "Currency that fared second-worst in Asia in 2026, ahead of the rupiah",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee among Asia’s worst performers",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/31/rupee-among-asias-worst-performers",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MURMU",
+      "clue": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+        "url": "https://www.hindustantimes.com/india-news/haryana-governor-ashim-kumar-ghosh-ceases-office-with-immediate-effect-gulab-chand-kataria-steps-in-101798708161912.html",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "3A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "THAILAND"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "MURMU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PATRA"
+        },
+        {
+          "word": "3A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

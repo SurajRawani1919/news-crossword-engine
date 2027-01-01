@@ -1,0 +1,674 @@
+[
+  {
+    "arm": "final",
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        7,
+        6,
+        5
+      ],
+      "entertainment_fan": [
+        6,
+        6,
+        5
+      ],
+      "current_affairs_fan": [
+        4,
+        5,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 6.03,
+      "entertainment_fan": 5.73,
+      "current_affairs_fan": 6.04
+    },
+    "loss": 0.694
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-1-v1",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        6,
+        4,
+        7
+      ],
+      "entertainment_fan": [
+        4,
+        5,
+        5
+      ],
+      "current_affairs_fan": [
+        5,
+        4,
+        4
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.62,
+      "entertainment_fan": 5.92,
+      "current_affairs_fan": 6.01
+    },
+    "loss": 1.361
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-1-v2",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        7,
+        5,
+        4
+      ],
+      "entertainment_fan": [
+        4,
+        5,
+        5
+      ],
+      "current_affairs_fan": [
+        4,
+        4,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.91,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.92
+    },
+    "loss": 1.361
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-1-v3",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        4,
+        3,
+        2
+      ],
+      "entertainment_fan": [
+        4,
+        5,
+        4
+      ],
+      "current_affairs_fan": [
+        3,
+        4,
+        5
+      ]
+    },
+    "predicted": {
+      "sports_fan": 6.28,
+      "entertainment_fan": 5.69,
+      "current_affairs_fan": 5.76
+    },
+    "loss": 3.806
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-1",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        8,
+        8,
+        8
+      ],
+      "entertainment_fan": [
+        8,
+        8,
+        7
+      ],
+      "current_affairs_fan": [
+        7,
+        7,
+        8
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 4.917
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-1-v1",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        7,
+        6,
+        6
+      ],
+      "entertainment_fan": [
+        8,
+        8,
+        6
+      ],
+      "current_affairs_fan": [
+        6,
+        6,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 1.806
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-1-v2",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        8,
+        8,
+        8
+      ],
+      "entertainment_fan": [
+        8,
+        6,
+        7
+      ],
+      "current_affairs_fan": [
+        7,
+        7,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 3.584
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-1-v3",
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": [
+        3,
+        5,
+        7
+      ],
+      "entertainment_fan": [
+        3,
+        6,
+        5
+      ],
+      "current_affairs_fan": [
+        7,
+        4,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 2.25
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        6,
+        4,
+        4
+      ],
+      "entertainment_fan": [
+        5,
+        4,
+        7
+      ],
+      "current_affairs_fan": [
+        5,
+        4,
+        5
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.92,
+      "entertainment_fan": 5.89,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 1.361
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-2-v1",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        7,
+        8,
+        7
+      ],
+      "entertainment_fan": [
+        7,
+        6,
+        7
+      ],
+      "current_affairs_fan": [
+        8,
+        8,
+        7
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.92,
+      "entertainment_fan": 5.89,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 3.361
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-2-v2",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        8,
+        6,
+        7
+      ],
+      "entertainment_fan": [
+        6,
+        5,
+        6
+      ],
+      "current_affairs_fan": [
+        6,
+        7,
+        7
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.91,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.89
+    },
+    "loss": 1.583
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-2-v3",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        0,
+        4,
+        6
+      ],
+      "entertainment_fan": [
+        4,
+        4,
+        6
+      ],
+      "current_affairs_fan": [
+        6,
+        6,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.91,
+      "current_affairs_fan": 5.91
+    },
+    "loss": 4.25
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-2",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        7,
+        8,
+        7
+      ],
+      "entertainment_fan": [
+        8,
+        8,
+        6
+      ],
+      "current_affairs_fan": [
+        4,
+        5,
+        4
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 3.139
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-2-v1",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        7,
+        8,
+        8
+      ],
+      "entertainment_fan": [
+        8,
+        6,
+        8
+      ],
+      "current_affairs_fan": [
+        8,
+        7,
+        8
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 4.695
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-2-v2",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        7,
+        6,
+        6
+      ],
+      "entertainment_fan": [
+        8,
+        8,
+        8
+      ],
+      "current_affairs_fan": [
+        8,
+        8,
+        8
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 4.472
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-2-v3",
+    "news_date": "2026-12-30",
+    "solved": {
+      "sports_fan": [
+        8,
+        4,
+        8
+      ],
+      "entertainment_fan": [
+        7,
+        8,
+        8
+      ],
+      "current_affairs_fan": [
+        7,
+        7,
+        8
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 4.472
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-3",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        7,
+        7,
+        6
+      ],
+      "entertainment_fan": [
+        8,
+        5,
+        5
+      ],
+      "current_affairs_fan": [
+        5,
+        4,
+        5
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.53,
+      "entertainment_fan": 6.36,
+      "current_affairs_fan": 5.75
+    },
+    "loss": 1.583
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-3-v1",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        5,
+        5,
+        5
+      ],
+      "entertainment_fan": [
+        8,
+        7,
+        8
+      ],
+      "current_affairs_fan": [
+        4,
+        4,
+        4
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.88,
+      "entertainment_fan": 6.13,
+      "current_affairs_fan": 5.83
+    },
+    "loss": 2.472
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-3-v2",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        6,
+        7,
+        6
+      ],
+      "entertainment_fan": [
+        7,
+        8,
+        6
+      ],
+      "current_affairs_fan": [
+        6,
+        6,
+        7
+      ]
+    },
+    "predicted": {
+      "sports_fan": 6.23,
+      "entertainment_fan": 6.34,
+      "current_affairs_fan": 6.23
+    },
+    "loss": 1.584
+  },
+  {
+    "arm": "final",
+    "puzzle_id": "final-3-v3",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        6,
+        6,
+        6
+      ],
+      "entertainment_fan": [
+        5,
+        5,
+        6
+      ],
+      "current_affairs_fan": [
+        4,
+        6,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.75,
+      "entertainment_fan": 6.14,
+      "current_affairs_fan": 5.52
+    },
+    "loss": 0.472
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-3",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        5,
+        3,
+        3
+      ],
+      "entertainment_fan": [
+        7,
+        6,
+        7
+      ],
+      "current_affairs_fan": [
+        5,
+        4,
+        7
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 2.472
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-3-v1",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        4,
+        6,
+        7
+      ],
+      "entertainment_fan": [
+        7,
+        5,
+        4
+      ],
+      "current_affairs_fan": [
+        4,
+        5,
+        5
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 1.361
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-3-v2",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        6,
+        4,
+        6
+      ],
+      "entertainment_fan": [
+        6,
+        5,
+        6
+      ],
+      "current_affairs_fan": [
+        6,
+        4,
+        6
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 0.694
+  },
+  {
+    "arm": "control",
+    "puzzle_id": "control-3-v3",
+    "news_date": "2026-12-31",
+    "solved": {
+      "sports_fan": [
+        6,
+        2,
+        7
+      ],
+      "entertainment_fan": [
+        7,
+        7,
+        8
+      ],
+      "current_affairs_fan": [
+        7,
+        7,
+        7
+      ]
+    },
+    "predicted": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "loss": 3.583
+  }
+]

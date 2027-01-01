@@ -1,0 +1,286 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##S##OMAN",
+    "##U###E##",
+    "##H#P#G#O",
+    "##A#I#A#D",
+    "##N#S#V#I",
+    "#MATTHEWS",
+    "#E##O#R#H",
+    "#M##L#S#A",
+    "COPS##E##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, joining him on screen in King",
+      "level": "easy",
+      "candidate": {
+        "answer": "SUHANA",
+        "article_id": "A28",
+        "category": "entertainment",
+        "evidence": "this time, he has daughter Suhana Khan for company",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.875,
+        "clues": {
+          "easy": "Shah Rukh Khan's daughter, joining him on screen in King",
+          "medium": "First name of the star kid sharing King with her father"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Shah Rukh Khan-starrer King races past ₹30 crore in advance bookings ahead of Christmas release, yet to break the records of Jawan and Pathaan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-starrer-crosses-30-crore-in-advance-bookings-ahead-of-christmas-release-yet-to-break-the-records-of-jawan-and-pathaan-101797916751281.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "OMAN",
+      "clue": "Gulf country where Shehbaz Sharif conceded India's economy had pulled ahead",
+      "level": "medium",
+      "candidate": {
+        "answer": "OMAN",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Pakistan and Oman inked 15 agreements aimed at promoting institutional partnerships",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.5,
+        "clues": {
+          "easy": "Gulf sultanate with capital Muscat, visited by Pakistan's PM Shehbaz Sharif",
+          "medium": "Gulf country where Shehbaz Sharif conceded India's economy had pulled ahead",
+          "hard": "Arabian Peninsula country that signed 15 pacts during a two-day prime ministerial visit"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Shehbaz Sharif admits India's economy raced ahead of Pakistan's, says ‘no one to blame’",
+          "url": "https://www.hindustantimes.com/world-news/shehbaz-sharif-admits-indias-economy-raced-ahead-of-pakistans-says-no-one-to-blame-101797958638069.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MEGAVERSE",
+      "clue": "Streaming title, huge plus poetry, whose host has an AI companion called Siru",
+      "level": "hard",
+      "candidate": {
+        "answer": "MEGAVERSE",
+        "article_id": "A17",
+        "category": "entertainment",
+        "evidence": "A new promo for Chiranjeevi's talk show Megaverse has teased Kamal Haasan as the next guest",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Chiranjeevi's Netflix chat show hosting Kamal Haasan: 'huge' plus 'poetry'",
+          "medium": "Talk show title where Kamal Haasan recalls mistaking his host for a bodybuilder",
+          "hard": "Streaming title, huge plus poetry, whose host has an AI companion called Siru"
+        },
+        "access": {
+          "easy": 0.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Kamal Haasan says he thought Chiranjeevi was a bodybuilder when he first met him, talks about working together in Marudhanayagam if its made",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/kamal-haasan-says-he-thought-chiranjeevi-was-a-bodybuilder-when-he-first-met-him-talks-about-working-in-a-film-together-101797952954534.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PISTOL",
+      "clue": "Italian-made tool dropped for a Swiss one with weight nearer the grip",
+      "level": "hard",
+      "candidate": {
+        "answer": "PISTOL",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "The confidence returned once I figured out the pistol.",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.5,
+        "clues": {
+          "easy": "Handgun that Sarabjot Singh swapped for a new one before his Nationals win",
+          "medium": "Sarabjot blamed this piece of equipment for his slump, and changed it",
+          "hard": "Italian-made tool dropped for a Swiss one with weight nearer the grip"
+        },
+        "access": {
+          "easy": 0.8,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "New pistol, fresh start: How Sarabjot shot his way back",
+          "url": "https://www.hindustantimes.com/sports/others/new-pistol-fresh-start-how-sarabjot-shot-his-way-back-101797958846878.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "ODISHA",
+      "clue": "State side on the receiving end of Dhruv Jurel's unbeaten 156",
+      "level": "medium",
+      "candidate": {
+        "answer": "ODISHA",
+        "article_id": "A5",
+        "category": "sports",
+        "evidence": "produced a sparkling unbeaten 156 for Uttar Pradesh in their win over Odisha in the Vijay Hazare Trophy",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "medium": "State side on the receiving end of Dhruv Jurel's unbeaten 156"
+        },
+        "access": {
+          "medium": 0.0
+        },
+        "source": {
+          "title": "Dhruv Jurel Vijay Hazare ton underlines his white-ball credentials too",
+          "url": "https://www.hindustantimes.com/cricket/dhruv-jurel-vijay-hazare-ton-underlines-his-white-ball-credentials-too-101797956682455.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MATTHEWS",
+      "clue": "West Indies captain Hayley, back as No. 1 ODI all-rounder",
+      "level": "easy",
+      "candidate": {
+        "answer": "MATTHEWS",
+        "article_id": "A9",
+        "category": "sports",
+        "evidence": "West Indies captain Hayley Matthews has reclaimed her spot as the No. 1 all-rounder in the ICC women's ODI rankings",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 5.0,
+        "clues": {
+          "easy": "West Indies captain Hayley, back as No. 1 ODI all-rounder",
+          "medium": "Caribbean skipper (surname) who dethroned Ashleigh Gardner in the ODI all-rounder rankings"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Smriti Mandhana reclaims No. 1 spot in ICC Women's ODI batting rankings amidst good form in South Africa series",
+          "url": "https://www.hindustantimes.com/cricket/smriti-mandhana-reclaims-no-1-spot-in-icc-womens-odi-batting-rankings-after-south-africa-series-101797936219940.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "MEMO",
+      "clue": "Huang said sorry to Nvidia staff in this written form",
+      "level": "medium",
+      "candidate": {
+        "answer": "MEMO",
+        "article_id": "A44",
+        "category": "tech",
+        "evidence": "Huang wrote a memo to Nvidia staff on Monday",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Short office note, like Jensen Huang's apology to Nvidia staff",
+          "medium": "Huang said sorry to Nvidia staff in this written form",
+          "hard": "Internal message that closed with a chief executive's 'I'm all in'"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Jensen Huang apologises to Nvidia staff amid chip smuggling row, vows to rebuild company: 'Learnt hard lessons'",
+          "url": "https://www.hindustantimes.com/world-news/us-news/im-all-in-jensen-huang-apologises-seeks-to-rebuild-nvidia-staff-morale-after-weeks-of-company-turmoil-101797881683585.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "COPS",
+      "clue": "Sub-inspector and spirited subordinate, informally, trading quips over Rajasthan deaths",
+      "level": "hard",
+      "candidate": {
+        "answer": "COPS",
+        "article_id": "A26",
+        "category": "entertainment",
+        "evidence": "with the dynamic between the two cops driving much of the story",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Police officers, informally; Taapsee and Sakshi play two in Baawri",
+          "medium": "Taapsee and Sakshi's on-screen jobs in Baawri, in slang",
+          "hard": "Sub-inspector and spirited subordinate, informally, trading quips over Rajasthan deaths"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Taapsee Pannu and Sakshi Tanwar team up to play cops in Anubhav Sinha crime drama Baawri, out January 8",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/taapsee-pannu-and-sakshi-tanwar-team-up-to-play-cops-in-anubhav-sinha-crime-drama-baawri-out-january-8-101797924739568.html",
+          "published_date": "2026-12-22"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.87,
+    "entertainment_fan": 5.92,
+    "current_affairs_fan": 5.87
+  }
+}

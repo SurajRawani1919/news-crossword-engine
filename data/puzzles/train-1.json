@@ -1,0 +1,290 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-19",
+  "grid": [
+    "N####S###",
+    "I###GILL#",
+    "C####N###",
+    "O####KING",
+    "TABU#H##A",
+    "I#I##O##V",
+    "N#H##L##E",
+    "E#ARTEX#L",
+    "##R######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "NICOTINE",
+      "clue": "Tobacco's telltale compound, found in old pipes from Washington state",
+      "level": "medium",
+      "candidate": {
+        "answer": "NICOTINE",
+        "article_id": "A48",
+        "category": "other",
+        "evidence": "Traces of nicotine were found in eight artefacts",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Addictive tobacco chemical found in eight ancient Native American pipes",
+          "medium": "Tobacco's telltale compound, found in old pipes from Washington state",
+          "hard": "Residue hunters in Nez Perce country found this, but no arbutin"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Scientists tested 12 Native American pipes from Washington state; 8 contained nicotine, revealing centuries of Indigenous tobacco smoking",
+          "url": "https://www.hindustantimes.com/world-news/us-news/scientists-tested-12-native-american-pipes-from-washington-state-8-contained-nicotine-revealing-centuries-of-indigenous-tobacco-smoking-101797577639282.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SINKHOLE",
+      "clue": "Sudden cavity in the ground, like the giant one in Brooklyn",
+      "level": "easy",
+      "candidate": {
+        "answer": "SINKHOLE",
+        "article_id": "A46",
+        "category": "other",
+        "evidence": "A giant sinkhole opened up in Brooklyn, New York, on Friday, after a 20-inch water main broke",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 4,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Sudden cavity in the ground, like the giant one in Brooklyn",
+          "medium": "Brooklyn street's gaping problem after a water main burst",
+          "hard": "A 36-year-old pipe's 3am failure caused this, displacing 30 in Sunset Park"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Giant sinkhole opens up in Brooklyn; NYC Mayor Mamdani issues warning - watch",
+          "url": "https://www.hindustantimes.com/world-news/us-news/giant-sinkhole-opens-up-in-brooklyn-new-york-city-mayor-zohran-mamdani-issues-warning-watch-photos-videos-101797656746810.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "He survived a caught-and-bowled chance to Shanaka on 56, then finished with 172",
+      "level": "hard",
+      "candidate": {
+        "answer": "GILL",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "captain Shubman Gill and chasemaster Virat Kohli ensured the year ended on a happy note for India",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "India captain Shubman, unbeaten on 172 in the decider against Sri Lanka",
+          "medium": "Skipper whose unbeaten ton sealed India's ODI series over Sri Lanka",
+          "hard": "He survived a caught-and-bowled chance to Shanaka on 56, then finished with 172"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Gill, Kohli show how it's done at Ahmedabad",
+          "url": "https://www.hindustantimes.com/cricket/gill-kohli-show-how-its-done-at-ahmedabad-101797698318325.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Regal title of Shah Rukh Khan's fast-selling Christmas release",
+      "level": "medium",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A24",
+        "category": "entertainment",
+        "evidence": "Advance bookings for King opened on the morning of December 18",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Monarch, or Shah Rukh Khan's December 24 release",
+          "medium": "Regal title of Shah Rukh Khan's fast-selling Christmas release",
+          "hard": "Siddharth Anand film that gives Suhana her theatrical debut"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King advance bookings cross ₹6 crore in just 24 hours, Shah Rukh Khan film outpaces Ramayana by a long stretch",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-advance-bookings-cross-6-crore-in-just-24-hours-shah-rukh-khan-suhana-khan-siddharth-anand-film-outpaces-ramayana-by-a-mile-jawan-pathaan-101797662579384.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "GAVEL",
+      "clue": "McCarthy lost it in 2023; a Louisiana Republican surrenders it on January 3",
+      "level": "hard",
+      "candidate": {
+        "answer": "GAVEL",
+        "article_id": "A34",
+        "category": "politics",
+        "evidence": "gavel on January 3",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 3,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Speaker's hammer, which Mike Johnson gives up on January 3",
+          "medium": "Small hammer Mike Johnson must hand over as House control changes",
+          "hard": "McCarthy lost it in 2023; a Louisiana Republican surrenders it on January 3"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Speaker Mike Johnson unsure about completing House term, leaves door open for 2028 presidential run",
+          "url": "https://www.hindustantimes.com/world-news/us-news/speaker-mike-johnson-unsure-about-completing-house-term-leaves-door-open-for-2028-presidential-run-101797655884436.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TABU",
+      "clue": "Aavida Maa Aavide star back opposite her hero after 28 years",
+      "level": "hard",
+      "candidate": {
+        "answer": "TABU",
+        "article_id": "A28",
+        "category": "entertainment",
+        "evidence": "also stars Tabu, marking their on-screen reunion 28 years after Aavida Maa Aavide",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "One-name actress joining Nagarjuna for his landmark 100th lead role",
+          "hard": "Aavida Maa Aavide star back opposite her hero after 28 years"
+        },
+        "access": {
+          "medium": 0.4,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Nagarjuna regrets missing Naga Chaitanya's childhood after divorce from Lakshmi, says he succeeded in career but failed in personal life",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-divorce-from-lakshmi-says-he-succeeded-in-career-but-failed-in-personal-life-101797654439215.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BIHAR",
+      "clue": "State side led by Sooryavanshi, the teen Akram wants left alone",
+      "level": "medium",
+      "candidate": {
+        "answer": "BIHAR",
+        "article_id": "A14",
+        "category": "sports",
+        "evidence": "this knock proved in vain as Bihar fell agonisingly short in their chase of 423",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Patna's state, captained by teenager Vaibhav Sooryavanshi in the Vijay Hazare Trophy",
+          "medium": "State side led by Sooryavanshi, the teen Akram wants left alone",
+          "hard": "Team beaten by four runs chasing 423, despite its captain's 42-ball 102"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Wasim Akram requests Indian coaches to ‘not change the way’ how Vaibhav Sooryanvashi bats: Talent like him only comes once in a generation",
+          "url": "https://www.hindustantimes.com/cricket/wasim-akram-requests-indian-coaches-to-not-change-the-way-how-vaibhav-sooryanvashi-bats-talent-like-him-only-comes-once-in-a-generation-101797646608645.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "ARTEX",
+      "clue": "Chinese AI tool linked to hacks in America, Korea and Japan",
+      "level": "medium",
+      "candidate": {
+        "answer": "ARTEX",
+        "article_id": "A44",
+        "category": "tech",
+        "evidence": "ARTEX, developed in China to test cyberdefenses, has now emerged as a powerful AI hacking tool",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.875,
+        "clues": {
+          "medium": "Chinese AI tool linked to hacks in America, Korea and Japan",
+          "hard": "GitHub user Autumn-27's creation, now paywalled but widely copied"
+        },
+        "access": {
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "81 US govt servers, Korean banks, Japanese firms hit: One Chinese AI tool tied to multiple cyberattacks",
+          "url": "https://www.hindustantimes.com/world-news/81-us-govt-servers-korean-banks-japanese-firms-hit-chinese-ai-tool-artex-tied-to-cyberattacks-worldwide-101797679036158.html",
+          "published_date": "2026-12-19"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

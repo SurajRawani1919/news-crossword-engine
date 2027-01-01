@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "1D",
+          "guess": "TRYON"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSY"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "1D",
+          "guess": "MLABA"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "1D",
+          "guess": "TRYON"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": "TRYON"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "1D",
+          "guess": "KROON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": "TRYON"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "TRYON"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "1D",
+          "guess": "MLABA"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6A",
+          "guess": "ORAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "5D",
+          "guess": "KBC"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": "TRYON"
+        },
+        {
+          "word": "4D",
+          "guess": "RAKSHITA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+]

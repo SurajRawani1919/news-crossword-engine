@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "1A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "2D",
+          "guess": "PROTEAS"
+        },
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "2D",
+          "guess": "WINNERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "1A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "1A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "2D",
+          "guess": "PROTEAS"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "THINK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "1A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "PROTEAS"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "FLOWERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ORAM"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "5A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "6D",
+          "guess": "KOFFEE"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "1A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "2D",
+          "guess": "PANSIES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+]

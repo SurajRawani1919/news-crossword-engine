@@ -1,0 +1,288 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#######V#",
+    "#J#LAZIO#",
+    "#A#####G#",
+    "#L#K###U#",
+    "#SPRINTER",
+    "#A#R##R##",
+    "##NIKHAT#",
+    "###S##D##",
+    "#AKHILESH"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "VOGUE",
+      "clue": "Magazine that traced a basketball romance back to an Uno game in Tokyo",
+      "level": "hard",
+      "candidate": {
+        "answer": "VOGUE",
+        "article_id": "A11",
+        "category": "sports",
+        "evidence": "revealing the news in a Vogue interview published Saturday",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Fashion magazine in which A'ja Wilson revealed her pregnancy",
+          "medium": "Glossy that got A'ja Wilson's baby news; also a Madonna hit",
+          "hard": "Magazine that traced a basketball romance back to an Uno game in Tokyo"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "A’ja Wilson reveals pregnancy and engagement with Bam Adebayo; discusses motherhood and career after historic WNBA season",
+          "url": "https://www.hindustantimes.com/sports/us-sports/aja-wilson-reveals-pregnancy-and-engagement-with-bam-adebayo-discusses-motherhood-and-career-after-historic-wnba-season-101797701713000.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "JALSA",
+      "clue": "Juhu address once called Mansa and owned by producer N C Sippy",
+      "level": "hard",
+      "candidate": {
+        "answer": "JALSA",
+        "article_id": "A23",
+        "category": "entertainment",
+        "evidence": "Jalsa, originally known as Mansa, was once owned by film producer N C Sippy.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Amitabh Bachchan's Juhu bungalow, now in a gift-deed dispute",
+          "hard": "Juhu address once called Mansa and owned by producer N C Sippy"
+        },
+        "access": {
+          "easy": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Amitabh Bachchan’s former sister-in-law Ramola Bachchan says Jalsa bungalow's transfer to Jaya ‘fraudulent’, challenges it",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-former-sister-in-law-ramola-bachchan-challenges-jalsa-bungalow-transfer-to-jaya-bachchan-calls-it-fraudulent-101797756356133.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "LAZIO",
+      "clue": "Club sitting seven points above Fikayo Tomori's side after winning on Friday",
+      "level": "hard",
+      "candidate": {
+        "answer": "LAZIO",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "surprise leader Lazio, which won convincingly on Friday",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Rome club, Roma's city rivals, surprisingly leading Serie A",
+          "medium": "Milan are chasing this sky-blue surprise package at Serie A's summit",
+          "hard": "Club sitting seven points above Fikayo Tomori's side after winning on Friday"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Raphinha double powers Barcelona to big lead in Spain, Pulisic scores as AC Milan draws with Como",
+          "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/20/raphinha-double-powers-barcelona-to-big-lead-in-spain-pulisic-scores-as-ac-milan-draws-with-como",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "KRRISH",
+      "clue": "Franchise whose three-film director says he has nothing new to add",
+      "level": "hard",
+      "candidate": {
+        "answer": "KRRISH",
+        "article_id": "A27",
+        "category": "entertainment",
+        "evidence": "Rakesh has directed all three films in the Krrish franchise.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Masked Bollywood superhero played by Hrithik Roshan, returning in a fourth film",
+          "medium": "Superhero franchise Hrithik will now direct as well as star in",
+          "hard": "Franchise whose three-film director says he has nothing new to add"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SPRINTER",
+      "clue": "Athul from Kerala, backed by Sanju Samson, is this kind of athlete",
+      "level": "medium",
+      "candidate": {
+        "answer": "SPRINTER",
+        "article_id": "A14",
+        "category": "sports",
+        "evidence": "17-year-old Kerala sprinter Athul TM",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.416666666666667,
+        "clues": {
+          "easy": "Short-distance runner, like Khelo India 100m champion Athul",
+          "medium": "Athul from Kerala, backed by Sanju Samson, is this kind of athlete",
+          "hard": "Athlete type: Mararikulam teen who clocked 10.74 despite a hamstring injury"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Sanju Samson’s support helps Kerala fisherman’s son win 100m gold at Khelo India Youth Games",
+          "url": "https://www.hindustantimes.com/trending/sanju-samson-s-support-helps-kerala-fisherman-s-son-win-100m-gold-at-khelo-india-youth-games-101797753090575.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "TRADE",
+      "clue": "Negotiations on this stalled after 2007, said the PM, blaming UPA-era distrust",
+      "level": "hard",
+      "candidate": {
+        "answer": "TRADE",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "he lauded the three major trade deals with the US, Canada and the European Union",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Buying and selling; Modi hailed three such deals",
+          "medium": "Subject of Modi's new pacts with the US, Canada and EU",
+          "hard": "Negotiations on this stalled after 2007, said the PM, blaming UPA-era distrust"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet",
+          "url": "https://www.hindustantimes.com/india-news/pm-modi-hails-trade-deals-at-bjp-national-executive-meet-world-economy-women-quota-latest-news-101797776414118.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "NIKHAT",
+      "clue": "Boxer Zareen, two-time world champion, who won national gold on her comeback",
+      "level": "easy",
+      "candidate": {
+        "answer": "NIKHAT",
+        "article_id": "A5",
+        "category": "sports",
+        "evidence": "Nikhat Zareen marked her return to the Indian team in style",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Boxer Zareen, two-time world champion, who won national gold on her comeback",
+          "hard": "First name of the boxer who edged Preeti Pawar 3-2 at 54kg"
+        },
+        "access": {
+          "easy": 0.8,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Nikhat Zareen seals India comeback with National Championships gold, secures World Champhionships berth",
+          "url": "https://www.hindustantimes.com/sports/others/nikhat-zareen-seals-india-comeback-with-national-championships-gold-secures-world-champhionships-berth-101797768008998.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "AKHILESH",
+      "clue": "Leader, by first name, proposing two lists of 403 probable nominees each",
+      "level": "hard",
+      "candidate": {
+        "answer": "AKHILESH",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "party president Akhilesh Yadav saying prospective",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.875,
+        "clues": {
+          "easy": "Yadav who leads the Samajwadi Party, now settling seats with Congress",
+          "hard": "Leader, by first name, proposing two lists of 403 probable nominees each"
+        },
+        "access": {
+          "easy": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Congress, SP to finalise seat-sharing over next couple of days, says senior party leader",
+          "url": "https://www.hindustantimes.com/india-news/congress-sp-to-finalise-seat-sharing-over-next-couple-of-days-says-senior-party-leader-101797786475519.html",
+          "published_date": "2026-12-20"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.75,
+    "entertainment_fan": 5.86,
+    "current_affairs_fan": 5.73
+  }
+}

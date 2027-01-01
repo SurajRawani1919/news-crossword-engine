@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RAJA"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "3D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "3D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RAJA"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "VERNA"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RAJA"
+        },
+        {
+          "word": "1D",
+          "guess": "IVANA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RAJA"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "IVANA"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "2A",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "IVANA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+]

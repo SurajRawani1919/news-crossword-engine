@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "control-1-v3",
+  "news_date": "2026-12-29",
+  "grid": [
+    "SUHANA##G",
+    "##A#####O",
+    "#ISTANBUL",
+    "##I##V##D",
+    "##N##I###",
+    "COAL#D###",
+    "#####I#S#",
+    "#BODHANA#",
+    "#######I#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Star kid sharing the screen with her father in King",
+      "level": "medium",
+      "candidate": {
+        "answer": "SUHANA",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "marks the theatrical debut of his daughter Suhana Khan",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+          "medium": "Star kid sharing the screen with her father in King",
+          "hard": "Debutante praised with Abhishek and Anil, though the screenplay drew flak"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 5: Shah Rukh Khan film crosses ₹350 crore, still 30% behind the pace of Jawan, Pathaan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-5-shah-rukh-khan-film-crosses-rs-350-crore-still-30-behind-the-pace-of-jawan-pathaan-101798522365070.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "HASINA",
+      "clue": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+      "level": "easy",
+      "candidate": {
+        "answer": "HASINA",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "Hasina sought to return to Bangladesh via the Petrapole border post in West Bengal",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+          "medium": "Ex-prime minister whose bid to go home has Delhi and Dhaka sparring",
+          "hard": "She found the gates locked at Petrapole on December 28"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties",
+          "url": "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GOLD",
+      "clue": "It topped $5,500 an ounce in January, then tumbled over 30%",
+      "level": "hard",
+      "candidate": {
+        "answer": "GOLD",
+        "article_id": "A39",
+        "category": "business",
+        "evidence": "gold is on pace for its worst year in more than a decade",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Precious yellow metal that lost its safe-haven shine in 2026",
+          "medium": "Metal that moved like a share in 2026, not a shelter",
+          "hard": "It topped $5,500 an ounce in January, then tumbled over 30%"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
+          "url": "https://www.hindustantimes.com/business/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-101798517238016.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ISTANBUL",
+      "clue": "Turkish city on the Bosphorus where Pranav V became world rapid champion",
+      "level": "easy",
+      "candidate": {
+        "answer": "ISTANBUL",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "the latest and most significant one coming in Istanbul on Monday",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Turkish city on the Bosphorus where Pranav V became world rapid champion",
+          "medium": "City where Pranav V took Carlsen's rapid chess crown",
+          "hard": "Where a Gelfand-trained 20-year-old went unbeaten to 10 points from 13"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Ambitious Pranav V sets sights on bigger prize",
+          "url": "https://www.hindustantimes.com/sports/others/ambitious-pranav-v-sets-sights-on-bigger-prize-101798563106893.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "NVIDIA",
+      "clue": "AI chip giant led by Jensen Huang, facing heat over China exports",
+      "level": "easy",
+      "candidate": {
+        "answer": "NVIDIA",
+        "article_id": "A36",
+        "category": "business",
+        "evidence": "Nvidia CEO Jensen Huang and US Commerce Secretary Howard Lutnick have faced questions from lawmakers.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "AI chip giant led by Jensen Huang, facing heat over China exports",
+          "medium": "AI chipmaker under scrutiny over how its products reached China",
+          "hard": "Its shares barely moved premarket as Intel, AMD and Broadcom slipped"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Dow futures fall 105 points, S&P 500 and Nasdaq 100 dip as AI worries and rising Treasury yields weigh on Wall Street",
+          "url": "https://www.hindustantimes.com/world-news/us-news/dow-futures-fall-105-points-s-p-500-and-nasdaq-100-dip-as-ai-worries-and-rising-treasury-yields-weigh-on-wall-street-101798550948274.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "COAL",
+      "clue": "Black fuel that reached India's power plants in record quantity",
+      "level": "easy",
+      "candidate": {
+        "answer": "COAL",
+        "article_id": "A37",
+        "category": "business",
+        "evidence": "Total coal stocks at thermal power plants stood at 27.214 MT as of December 27",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Black fuel that reached India's power plants in record quantity",
+          "medium": "Thermal plants got a record daily delivery of this fuel",
+          "hard": "About 482 rakes a day carried it to the power sector in December"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Coal supply to power plants hits record 2.778 MT in a day; stocks cross 27 MT",
+          "url": "https://www.hindustantimes.com/business/coal-supply-to-power-plants-hits-record-2-778-mt-in-a-day-stocks-cross-27-mt-101798538326340.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "answer": "SAI",
+      "clue": "Baba whom Sanjay Mishra prepared to play with a purification ritual",
+      "level": "medium",
+      "candidate": {
+        "answer": "SAI",
+        "article_id": "A26",
+        "category": "entertainment",
+        "evidence": "Playing Sai Baba called for a different kind of preparation for Sanjay Mishra.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.625,
+        "clues": {
+          "medium": "Baba whom Sanjay Mishra prepared to play with a purification ritual",
+          "hard": "Palash Muchhal's film carries his message, 'Sabka Malik Ek'"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Sanjay Mishra undergoes purification ritual before playing Sai Baba in Tera Sai, Palash Muchhal shares the video",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/sanjay-mishra-undergoes-purification-ritual-before-playing-sai-baba-in-tera-sai-palash-muchhal-shares-the-video-101798513083133.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BODHANA",
+      "clue": "British girl, 11, who ended day one second in women's world blitz",
+      "level": "medium",
+      "candidate": {
+        "answer": "BODHANA",
+        "article_id": "A2",
+        "category": "sports",
+        "evidence": "Bodhana capped her astonishing unbeaten run on Day 1 by beating Indian GM Koneru Humpy in 52 moves with Black pieces.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "First name of British chess prodigy Sivanandan, 11, starring at the World Blitz",
+          "medium": "British girl, 11, who ended day one second in women's world blitz",
+          "hard": "She outlasted Humpy in 52 moves with Black to stay unbeaten"
+        },
+        "access": {
+          "easy": 0.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Arjun Erigaisi, Magnus Carlsen one point from leader Niemann, Bodhana dazzles",
+          "url": "https://www.hindustantimes.com/sports/others/arjun-erigaisi-magnus-carlsen-one-point-from-leader-niemann-bodhana-dazzles-101798563154968.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

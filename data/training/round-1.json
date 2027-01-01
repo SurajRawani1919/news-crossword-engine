@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-19",
+  "grid": [
+    "N####S###",
+    "I###GILL#",
+    "C####N###",
+    "O####KING",
+    "TABU#H##A",
+    "I#I##O##V",
+    "N#H##L##E",
+    "E#ARTEX#L",
+    "##R######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "NICOTINE",
+      "clue": "Tobacco's telltale compound, found in old pipes from Washington state",
+      "topic": "other",
+      "source": {
+        "title": "Scientists tested 12 Native American pipes from Washington state; 8 contained nicotine, revealing centuries of Indigenous tobacco smoking",
+        "url": "https://www.hindustantimes.com/world-news/us-news/scientists-tested-12-native-american-pipes-from-washington-state-8-contained-nicotine-revealing-centuries-of-indigenous-tobacco-smoking-101797577639282.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SINKHOLE",
+      "clue": "Sudden cavity in the ground, like the giant one in Brooklyn",
+      "topic": "other",
+      "source": {
+        "title": "Giant sinkhole opens up in Brooklyn; NYC Mayor Mamdani issues warning - watch",
+        "url": "https://www.hindustantimes.com/world-news/us-news/giant-sinkhole-opens-up-in-brooklyn-new-york-city-mayor-zohran-mamdani-issues-warning-watch-photos-videos-101797656746810.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "He survived a caught-and-bowled chance to Shanaka on 56, then finished with 172",
+      "topic": "sports",
+      "source": {
+        "title": "Gill, Kohli show how it's done at Ahmedabad",
+        "url": "https://www.hindustantimes.com/cricket/gill-kohli-show-how-its-done-at-ahmedabad-101797698318325.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Regal title of Shah Rukh Khan's fast-selling Christmas release",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance bookings cross ₹6 crore in just 24 hours, Shah Rukh Khan film outpaces Ramayana by a long stretch",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-advance-bookings-cross-6-crore-in-just-24-hours-shah-rukh-khan-suhana-khan-siddharth-anand-film-outpaces-ramayana-by-a-mile-jawan-pathaan-101797662579384.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "GAVEL",
+      "clue": "McCarthy lost it in 2023; a Louisiana Republican surrenders it on January 3",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Speaker Mike Johnson unsure about completing House term, leaves door open for 2028 presidential run",
+        "url": "https://www.hindustantimes.com/world-news/us-news/speaker-mike-johnson-unsure-about-completing-house-term-leaves-door-open-for-2028-presidential-run-101797655884436.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TABU",
+      "clue": "Aavida Maa Aavide star back opposite her hero after 28 years",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nagarjuna regrets missing Naga Chaitanya's childhood after divorce from Lakshmi, says he succeeded in career but failed in personal life",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-divorce-from-lakshmi-says-he-succeeded-in-career-but-failed-in-personal-life-101797654439215.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BIHAR",
+      "clue": "State side led by Sooryavanshi, the teen Akram wants left alone",
+      "topic": "sports",
+      "source": {
+        "title": "Wasim Akram requests Indian coaches to ‘not change the way’ how Vaibhav Sooryanvashi bats: Talent like him only comes once in a generation",
+        "url": "https://www.hindustantimes.com/cricket/wasim-akram-requests-indian-coaches-to-not-change-the-way-how-vaibhav-sooryanvashi-bats-talent-like-him-only-comes-once-in-a-generation-101797646608645.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "ARTEX",
+      "clue": "Chinese AI tool linked to hacks in America, Korea and Japan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "81 US govt servers, Korean banks, Japanese firms hit: One Chinese AI tool tied to multiple cyberattacks",
+        "url": "https://www.hindustantimes.com/world-news/81-us-govt-servers-korean-banks-japanese-firms-hit-chinese-ai-tool-artex-tied-to-cyberattacks-worldwide-101797679036158.html",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DEEPSEEK"
+        },
+        {
+          "word": "5D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ARTEX"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "GAVEL"
+        },
+        {
+          "word": "2D",
+          "guess": "SINKHOLE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "NICOTINE"
+        },
+        {
+          "word": "7D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

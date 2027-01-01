@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DELIMS"
+        },
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "5D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "7D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "2D",
+          "guess": "INTEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "INTEL"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "8A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "2D",
+          "guess": "INTEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "7D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "2D",
+          "guess": "INTEL"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPOTISM"
+        },
+        {
+          "word": "7D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "8A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DELIMI"
+        },
+        {
+          "word": "4A",
+          "guess": "RAHU"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "2D",
+          "guess": "INTEL"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+]

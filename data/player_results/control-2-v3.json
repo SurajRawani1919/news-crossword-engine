@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "CAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6A",
+          "guess": "CAR"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6A",
+          "guess": "CAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6A",
+          "guess": "CUT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "CAR"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "CAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CAR"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "META"
+        },
+        {
+          "word": "1D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "8A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "6A",
+          "guess": "CAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+]

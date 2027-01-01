@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "final-2-v3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####MISRI",
+    "##P#U####",
+    "#BASSI###",
+    "##N#E#R##",
+    "##I##BAT#",
+    "##P###D#R",
+    "#RASHMIKA",
+    "##T###O#I",
+    "########N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "MISRI",
+      "clue": "Vikram, the foreign secretary who has handed over to Pavan Kapoor",
+      "level": "easy",
+      "candidate": {
+        "answer": "MISRI",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Veteran diplomat Pavan Kapoor took over as foreign secretary on Wednesday, replacing Vikram Misri",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Vikram, the foreign secretary who has handed over to Pavan Kapoor",
+          "medium": "Surname of the diplomat Pavan Kapoor has replaced as foreign secretary",
+          "hard": "Diplomat's surname, like sugar candy; he was private secretary to three prime ministers"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Senior diplomat Pavan Kapoor assumes charge as new foreign secretary",
+          "url": "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MUSE",
+      "clue": "Ponder this: the product plugged at the end of a tech chief's apology",
+      "level": "hard",
+      "candidate": {
+        "answer": "MUSE",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He concluded the post by talking about Meta’s new AI product Muse.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Artist's inspiration, and the Meta AI product praised in Alexandr Wang's apology",
+          "medium": "Meta AI product, named like a Greek goddess of arts, that Wang touts",
+          "hard": "Ponder this: the product plugged at the end of a tech chief's apology"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+          "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "PANIPAT",
+      "clue": "Old battlefield where used cooking oil helped a plane reach London",
+      "level": "hard",
+      "candidate": {
+        "answer": "PANIPAT",
+        "article_id": "A37",
+        "category": "business",
+        "evidence": "powered by blended fuel made at Indian Oil Corporation’s Panipat refinery",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Haryana city of three famous battles, whose refinery made green jet fuel",
+          "medium": "Haryana refinery city that fuelled Air India's greener flight to London",
+          "hard": "Old battlefield where used cooking oil helped a plane reach London"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "India drafts 5% SAF blending mandate for international flights by 2030, starting at 1% in 2027",
+          "url": "https://www.hindustantimes.com/business/india-drafts-5-saf-blending-mandate-for-international-flights-by-2030-starting-at-1-in-2027-101798606019089.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BASSI",
+      "clue": "Comic's surname, sounds like 'bus' plus 'see'; his show toured 77 cities",
+      "level": "hard",
+      "candidate": {
+        "answer": "BASSI",
+        "article_id": "A22",
+        "category": "entertainment",
+        "evidence": "Bassi's live show has travelled across 77 cities",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Surname of comedian Anubhav Singh, whose stand-up special is heading to cinemas",
+          "medium": "Stand-up comic's surname: his Kisi Ko Batana Mat reaches PVR INOX screens",
+          "hard": "Comic's surname, sounds like 'bus' plus 'see'; his show toured 77 cities"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Anubhav Singh Bassi's stand-up special 'Kisi Ko Batana Mat' to release in theatres on January 8",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/anubhav-singh-bassi-s-stand-up-special-kisi-ko-batana-mat-to-release-in-theatres-on-january-8-101798626969592.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "RADIO",
+      "clue": "Broadcasting medium with jockeys, like Mamitha Baiju's character in Irandu Vaanam",
+      "level": "easy",
+      "candidate": {
+        "answer": "RADIO",
+        "article_id": "A16",
+        "category": "entertainment",
+        "evidence": "It stars Vishnu and Mamitha as a teacher and a radio jockey who form an unlikely bond",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Broadcasting medium with jockeys, like Mamitha Baiju's character in Irandu Vaanam",
+          "medium": "Sound medium that brings Vishnu Vishal and Mamitha together in Irandu Vaanam",
+          "hard": "On-air medium through which Ram's teacher finds love across time"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.2,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rajinikanth meets Irandu Vaanam star Vishnu Vishal, praises his script selection and performance amid record-breaking box office success of the film",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/rajiniknath-meets-irandu-vaanam-star-vishnu-vishal-praises-his-script-selection-and-performance-amid-record-breaking-box-office-success-of-the-film-101798632368055.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "BAT",
+      "clue": "Willow wielded by cricketers; one signed by Imran Khan fetched $651,000",
+      "level": "easy",
+      "candidate": {
+        "answer": "BAT",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "A cricket bat signed by former Pakistan captain Imran Khan has reportedly attracted a staggering winning bid",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Willow wielded by cricketers; one signed by Imran Khan fetched $651,000",
+          "medium": "Imran's autograph turned this piece of cricket gear into a $651,000 prize",
+          "hard": "Willow item listed at $15,000; it drew 18 bids for a Karachi hospital"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Imran Khan's signed bat attracts staggering $651,000 bid at charity auction, winning bidder gets emptional",
+          "url": "https://www.hindustantimes.com/cricket/imran-khans-signed-bat-attracts-staggering-651-000-bid-at-charity-auction-winning-bidder-gets-emptional-101798648364877.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "RAIN",
+      "clue": "What fell after tea, leaving Latham's men 174 short of their target?",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAIN",
+        "article_id": "A2",
+        "category": "sports",
+        "evidence": "before rain halted the match, still 174 runs short of its target",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Wet weather that forced a draw in the Melbourne Test",
+          "medium": "Uninvited MCG visitor from above that denied Australia and New Zealand a result",
+          "hard": "What fell after tea, leaving Latham's men 174 short of their target?"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Rain plays a spoiler as 3rd test between Australia and New Zealand ends in a draw at the MCG",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/rain-plays-a-spoiler-as-3rd-test-between-australia-and-new-zealand-ends-in-a-draw-at-the-mcg-2",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "RASHMIKA",
+      "clue": "Udaipur bride's first name; a 2016 campus film was her debut",
+      "level": "hard",
+      "candidate": {
+        "answer": "RASHMIKA",
+        "article_id": "A18",
+        "category": "entertainment",
+        "evidence": "the film marked Rashmika's first time in front of the camera",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Actress Mandanna, left untagged in Rishab Shetty's Kirik Party anniversary post",
+          "medium": "First name of Kirik Party's heroine, pictured but not tagged by Rishab",
+          "hard": "Udaipur bride's first name; a 2016 campus film was her debut"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.8,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Internet reacts after Rishab Shetty skips tagging Rakshit's ex-fiancé Rashmika Mandanna in post on Kirik Party completing 10 years of release",
+          "url": "https://www.hindustantimes.com/entertainment/others/internet-reacts-after-rishab-shetty-skips-tagging-rakshit-shetty-ex-fiance-rashmika-mandanna-in-post-on-kirik-party-101798641098835.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.91,
+    "current_affairs_fan": 5.91
+  }
+}

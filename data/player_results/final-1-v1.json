@@ -1,0 +1,355 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "4D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "8A",
+          "guess": "NADDA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "SUKHU"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "NADDA"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "SHOLAY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "SHOLAY"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "8A",
+          "guess": "SUKHU"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "NADDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "SHOLAY"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "4D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "NADDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "SHOLAY"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "8A",
+          "guess": "SUKHU"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "7A",
+          "guess": "IPO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "NADDA"
+        },
+        {
+          "word": "6A",
+          "guess": "TEHRAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+]

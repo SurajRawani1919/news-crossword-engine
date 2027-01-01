@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#RAPPER##",
+    "T###A####",
+    "I###N#H##",
+    "L#ANDROID",
+    "L###Y#C#U",
+    "YATRA#K#N",
+    "######E#E",
+    "#TROPHY##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "RAPPER",
+      "clue": "Former musical profession of Belize politician Moses Barrow, also granted clemency",
+      "topic": "entertainment",
+      "source": {
+        "title": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
+        "url": "https://www.hindustantimes.com/entertainment/music/50-cent-is-pardoned-by-new-york-gov-hochul-for-old-drug-convictions-101797973145604.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PANDYA",
+      "clue": "Surname of the all-rounder whose fitness has India seeking other ODI combinations",
+      "topic": "sports",
+      "source": {
+        "title": "India's World Cup core takes shape as squad for Zimbabwe ODIs provides a glimpse into preferred XI",
+        "url": "https://www.hindustantimes.com/cricket/indias-world-cup-core-takes-shape-as-squad-for-zimbabwe-odis-provides-a-glimpse-into-preferred-xi-101797999607206.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "TILLY",
+      "clue": "Eline van der Velden's digital creation; her first name rhymes with 'chilly'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Once called a ‘warning’ to Hollywood stars, AI actor Tilly Norwood yet to land a single film role after one year",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/once-called-a-warning-to-hollywood-stars-ai-actor-tilly-norwood-yet-to-land-a-single-film-role-after-one-year-101798001585575.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "HOCKEY",
+      "clue": "Sport in which India want to 'change the colour' of two Olympic bronzes",
+      "topic": "sports",
+      "source": {
+        "title": "Challenge is building a team that can win big knockout matches: Craig Fulton",
+        "url": "https://www.hindustantimes.com/sports/hockey/challenge-is-building-a-team-that-can-win-big-knockout-matches-craig-fulton-101798039756819.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ANDROID",
+      "clue": "Phone platform whose fans asked 'How/when?'; its older versions had dessert names",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Grok Bot arrives on iMessage, lets users chat privately or in groups",
+        "url": "https://www.hindustantimes.com/trending/grok-bot-arrives-on-imessage-lets-users-chat-privately-or-in-groups-101798043427756.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DUNE",
+      "clue": "Film title: Part Three made only ₹22.82 crore here; beaches may have one",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 7: Marvel film beats Prabhas' Salaar lifetime haul, crosses ₹400 crore mark in India",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-7-marvel-film-beats-salaar-lifetime-within-a-week-crosses-400-crore-mark-in-india-101798042718796.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "YATRA",
+      "clue": "Post-Kharmas outreach in six segments; pilgrims to Amarnath make one too",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘There is no confusion’: Bihar Congress ends decade-old alliance with RJD",
+        "url": "https://www.hindustantimes.com/india-news/there-is-no-confusion-bihar-congress-ends-decade-old-alliance-with-rjd-101798038893289.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TROPHY",
+      "clue": "What Qazi Touqeer called himself after finishing second; cabinets display it",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA denies he won Bigg Boss due to political pressure, urges fans to ‘celebrate responsibly’ after ruckus",
+        "url": "https://www.hindustantimes.com/entertainment/tv/yung-dsa-denies-he-won-bigg-boss-due-to-political-pressure-urges-fans-to-celebrate-responsibly-after-ruckus-101797998919835.html",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1A",
+          "guess": "RAPPER"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TILLY"
+        },
+        {
+          "word": "5A",
+          "guess": "ANDROID"
+        },
+        {
+          "word": "2D",
+          "guess": "PANDYA"
+        },
+        {
+          "word": "7A",
+          "guess": "YATRA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1A",
+          "guess": "HARPER"
+        },
+        {
+          "word": "8A",
+          "guess": "TROPHY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "control-3-v1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "KING###O#",
+    "#N###GILL",
+    "#T#M###Y#",
+    "NEPOTISM#",
+    "#L#N###P#",
+    "###S#R#I#",
+    "###T#O#C#",
+    "##CENSUS#",
+    "###R#E###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh's regal release tops ₹400 crore but trails Jawan",
+      "level": "medium",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "King is directed by Siddharth Anand and marks the theatrical debut of",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Monarch, and title of Shah Rukh Khan's latest film, past ₹400 crore",
+          "medium": "Shah Rukh's regal release tops ₹400 crore but trails Jawan",
+          "hard": "Suhana Khan's theatrical debut, with brother Aryan in a post-credits surprise"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 7: Shah Rukh Khan film finally crosses ₹400 crore, beats Happy New Year lifetime but lags 40% behind Jawan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-7-shah-rukh-khan-suhana-khan-film-crosses-400-crore-siddharth-anand-beats-happy-new-year-jawan-pathaan-101798687377937.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "INTEL",
+      "clue": "Its Panther Lake series gave AMD a fight in handheld gaming",
+      "level": "hard",
+      "candidate": {
+        "answer": "INTEL",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "PCs, after many years, feel exciting again, with Intel having also solved a rather longstanding handheld gaming console conundrum.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Chipmaker of Core processors that helped make PCs exciting again in 2026",
+          "medium": "Chip giant whose comeback helped PCs shine in 2026",
+          "hard": "Its Panther Lake series gave AMD a fight in handheld gaming"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rewind 2026: PCs and foldables shine as AI boom drives up tech prices",
+          "url": "https://www.hindustantimes.com/india-news/rewind-2026-pcs-and-foldables-shine-as-ai-boom-drives-up-tech-prices-101798684680620.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "OLYMPICS",
+      "clue": "Global Games where India's cricketers will play in Los Angeles in 2028",
+      "level": "easy",
+      "candidate": {
+        "answer": "OLYMPICS",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "The men's and the women's Indian cricket teams have both qualified for the 2028 Los Angeles Olympics.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Global Games where India's cricketers will play in Los Angeles in 2028",
+          "medium": "India's cricketers have booked their tickets to this Los Angeles sporting extravaganza",
+          "hard": "Pomona's Fairgrounds will stage bat-and-ball battles during these"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "India's men's and women's cricket teams qualify for 2028 Los Angeles Olympics",
+          "url": "https://www.hindustantimes.com/cricket/indias-mens-and-womens-cricket-teams-qualify-for-2028-los-angeles-olympics-101798724757525.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+      "level": "easy",
+      "candidate": {
+        "answer": "GILL",
+        "article_id": "A13",
+        "category": "sports",
+        "evidence": "Agarkar and his committee eventually settled on Shubman Gill.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+          "medium": "India captain whose batting hasn't suffered from leadership, says Agarkar",
+          "hard": "Punjab batter handed the Test reins weeks before the 2025 England tour"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Captaincy hasn't weighed Shubman Gill down, his numbers speak for themselves: Ajit Agarkar",
+          "url": "https://www.hindustantimes.com/cricket/captaincy-hasnt-weighed-shubman-gill-down-his-numbers-speak-for-themselves-ajit-agarkar-101798725661669.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "MONSTER",
+      "clue": "Whether or not the messiah comes in Kalyug, this will, a promo vows",
+      "level": "hard",
+      "candidate": {
+        "answer": "MONSTER",
+        "article_id": "A17",
+        "category": "entertainment",
+        "evidence": "The makers of his upcoming action thriller Monster celebrated this special occasion by unveiling the first glimpse of the film.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Frightening creature, and title of Salman Khan's 2027 action thriller",
+          "medium": "Salman's beastly next film, whose makers deny its glimpse was AI-made",
+          "hard": "Whether or not the messiah comes in Kalyug, this will, a promo vows"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Makers of Salman Khan's Monster drop BTS clip of first glimpse to set the record straight on AI claims: ‘We never take our audience for granted’",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/makers-of-salman-khan-monster-drop-bts-clip-of-first-glimpse-to-set-the-record-straight-on-ai-claims-we-never-take-our-audience-for-granted-101798730465023.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NEPOTISM",
+      "clue": "Rangoon star's 2017 'flag bearer' jibe made this a Bollywood talking point",
+      "level": "hard",
+      "candidate": {
+        "answer": "NEPOTISM",
+        "article_id": "A27",
+        "category": "entertainment",
+        "evidence": "he turned down a suggestion to remove her controversial remarks on nepotism from a 2017 episode of Koffee With Karan",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 4,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Favouring one's relatives, Kangana's famous charge against Karan Johar",
+          "medium": "Family-favouring charge at the heart of Kangana's latest spat with Karan Johar",
+          "hard": "Rangoon star's 2017 'flag bearer' jibe made this a Bollywood talking point"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "Kangana Ranaut calls Karan Johar a 'clown, sore loser’ over his claim that he refused to cut her nepotism remark from Koffee With Karan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-calls-karan-johar-sore-loser-refused-to-cut-nepotism-remark-koffee-with-karan-season-9-101798689356794.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "ROSE",
+      "clue": "Bloom in the name of Pasadena's rain-checked parade",
+      "level": "medium",
+      "candidate": {
+        "answer": "ROSE",
+        "article_id": "A47",
+        "category": "other",
+        "evidence": "Rose Parade has been postponed",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Thorny flower that names Pasadena's storm-delayed New Year parade",
+          "medium": "Bloom in the name of Pasadena's rain-checked parade",
+          "hard": "One of 17,000 in water tubes on Sierra Madre's 'Barn Dance' entry"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Pasadena Rose Parade postponed for first time in history due to weather as California braces for powerful storm",
+          "url": "https://www.hindustantimes.com/world-news/us-news/pasadena-rose-parade-postponed-for-first-time-in-history-due-to-weather-as-california-braces-for-powerful-storm-101798679783649.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "CENSUS",
+      "clue": "The 2011 one looks set to shape the new constituency boundaries",
+      "level": "hard",
+      "candidate": {
+        "answer": "CENSUS",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Constituency boundaries will be based on the latest census published when the law came into force",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Official population count that will guide India's redrawn constituencies",
+          "medium": "Delimitation panel will lean on this national headcount to redraw seats",
+          "hard": "The 2011 one looks set to shape the new constituency boundaries"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Ex-SC judge to head Delimitation Commission, CEC Gyanesh Kumar to serve as ex officio member",
+          "url": "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

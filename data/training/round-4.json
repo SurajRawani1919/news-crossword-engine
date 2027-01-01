@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##S##OMAN",
+    "##U###E##",
+    "##H#P#G#O",
+    "##A#I#A#D",
+    "##N#S#V#I",
+    "#MATTHEWS",
+    "#E##O#R#H",
+    "#M##L#S#A",
+    "COPS##E##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, joining him on screen in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan-starrer King races past ₹30 crore in advance bookings ahead of Christmas release, yet to break the records of Jawan and Pathaan",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-starrer-crosses-30-crore-in-advance-bookings-ahead-of-christmas-release-yet-to-break-the-records-of-jawan-and-pathaan-101797916751281.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "OMAN",
+      "clue": "Gulf country where Shehbaz Sharif conceded India's economy had pulled ahead",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Shehbaz Sharif admits India's economy raced ahead of Pakistan's, says ‘no one to blame’",
+        "url": "https://www.hindustantimes.com/world-news/shehbaz-sharif-admits-indias-economy-raced-ahead-of-pakistans-says-no-one-to-blame-101797958638069.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MEGAVERSE",
+      "clue": "Streaming title, huge plus poetry, whose host has an AI companion called Siru",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kamal Haasan says he thought Chiranjeevi was a bodybuilder when he first met him, talks about working together in Marudhanayagam if its made",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/kamal-haasan-says-he-thought-chiranjeevi-was-a-bodybuilder-when-he-first-met-him-talks-about-working-in-a-film-together-101797952954534.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PISTOL",
+      "clue": "Italian-made tool dropped for a Swiss one with weight nearer the grip",
+      "topic": "sports",
+      "source": {
+        "title": "New pistol, fresh start: How Sarabjot shot his way back",
+        "url": "https://www.hindustantimes.com/sports/others/new-pistol-fresh-start-how-sarabjot-shot-his-way-back-101797958846878.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "ODISHA",
+      "clue": "State side on the receiving end of Dhruv Jurel's unbeaten 156",
+      "topic": "sports",
+      "source": {
+        "title": "Dhruv Jurel Vijay Hazare ton underlines his white-ball credentials too",
+        "url": "https://www.hindustantimes.com/cricket/dhruv-jurel-vijay-hazare-ton-underlines-his-white-ball-credentials-too-101797956682455.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MATTHEWS",
+      "clue": "West Indies captain Hayley, back as No. 1 ODI all-rounder",
+      "topic": "sports",
+      "source": {
+        "title": "Smriti Mandhana reclaims No. 1 spot in ICC Women's ODI batting rankings amidst good form in South Africa series",
+        "url": "https://www.hindustantimes.com/cricket/smriti-mandhana-reclaims-no-1-spot-in-icc-womens-odi-batting-rankings-after-south-africa-series-101797936219940.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "MEMO",
+      "clue": "Huang said sorry to Nvidia staff in this written form",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Jensen Huang apologises to Nvidia staff amid chip smuggling row, vows to rebuild company: 'Learnt hard lessons'",
+        "url": "https://www.hindustantimes.com/world-news/us-news/im-all-in-jensen-huang-apologises-seeks-to-rebuild-nvidia-staff-morale-after-weeks-of-company-turmoil-101797881683585.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "COPS",
+      "clue": "Sub-inspector and spirited subordinate, informally, trading quips over Rajasthan deaths",
+      "topic": "entertainment",
+      "source": {
+        "title": "Taapsee Pannu and Sakshi Tanwar team up to play cops in Anubhav Sinha crime drama Baawri, out January 8",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/taapsee-pannu-and-sakshi-tanwar-team-up-to-play-cops-in-anubhav-sinha-crime-drama-baawri-out-january-8-101797924739568.html",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MATTHEWS"
+        },
+        {
+          "word": "7A",
+          "guess": "SHO"
+        },
+        {
+          "word": "6D",
+          "guess": "MEMO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": "MEGAVERSE"
+        },
+        {
+          "word": "2A",
+          "guess": "OMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "NOTE"
+        },
+        {
+          "word": "7A",
+          "guess": "COPS"
+        },
+        {
+          "word": "6A",
+          "guess": "MATTHEWS"
+        },
+        {
+          "word": "4D",
+          "guess": "ROUTER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "OMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MATTHEWS"
+        },
+        {
+          "word": "6D",
+          "guess": "MEMO"
+        },
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "4D",
+          "guess": "CUTTER"
+        },
+        {
+          "word": "7A",
+          "guess": "COPS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

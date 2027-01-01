@@ -1,6 +1,8 @@
 """Write docs/results.md from the saved run. Every number comes from disk."""
 from __future__ import annotations
 
+from statistics import mean
+
 from app.config import DATA_DIR, ROOT
 from app.learning.learning_metrics import difficulty_loss
 from app.orchestration.pipeline import load_log
@@ -31,12 +33,13 @@ def build_report() -> str:
     if summary_path.exists():
         summary = load_json(summary_path)
         lines += ["", "## Control: trained and untrained creator on the same unseen days", "",
-                  "| Creator | Puzzles | Mean loss (± standard error) | Scores of 5 or 6 | Mean words solved |",
+                  "| Creator | Puzzles | Mean loss | Scores of 5 or 6 | Mean words solved |",
                   "|---|---|---|---|---|"]
         for arm, label in (("control", "Untrained (v0)"), ("final", "Trained")):
             s = summary[arm]
-            lines.append(f"| {label} | {s['puzzles']} | {s['mean_loss']} ± {s['standard_error']} | {s['on_target']} | "
+            lines.append(f"| {label} | {s['puzzles']} | {s['mean_loss']} | {s['on_target']} | "
                          f"{s['mean_solved']} |")
+        lines += _by_day(load_json(DATA_DIR / "control" / "results.json"))
     if entries:
         final = entries[-1]["updated_strategy"]
         lines += ["", "## What the creator learned", "", "| Weight | Value |", "|---|---|"]
@@ -45,6 +48,18 @@ def build_report() -> str:
     text = "\n".join(lines) + "\n"
     (ROOT / "docs" / "results.md").write_text(text, encoding="utf-8")
     return text
+
+
+def _by_day(results: list[dict]) -> list[str]:
+    """Puzzles of one day share their candidate words, so the day is the independent unit."""
+    lines = ["", "Mean loss by day. A creator's puzzles for one day share the same candidate words and clues, so this is "
+             "evidence from a few days, not from independent puzzles:", "",
+             "| News date | Untrained | Trained |", "|---|---|---|"]
+    for day in sorted({r["news_date"] for r in results}):
+        losses = {arm: [r["loss"] for r in results if r["arm"] == arm and r["news_date"] == day]
+                  for arm in ("control", "final")}
+        lines.append(f"| {day} | {mean(losses['control']):.2f} | {mean(losses['final']):.2f} |")
+    return lines
 
 
 def _row(name: str, news_date: str, solved: dict[str, int | list[int]], loss: float) -> str:

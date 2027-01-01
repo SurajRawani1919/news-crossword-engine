@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "4A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "4A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4A",
+          "guess": "HUMOUR"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "4A",
+          "guess": "COMEDY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5D",
+          "guess": "MISRA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": "META"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "MISRI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+]

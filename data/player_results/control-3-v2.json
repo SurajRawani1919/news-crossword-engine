@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "5A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "5A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "5A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+]

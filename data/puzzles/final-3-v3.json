@@ -1,0 +1,286 @@
+{
+  "puzzle_id": "final-3-v3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####S#I##",
+    "#TROPHY##",
+    "##A#A#E##",
+    "##M#MURMU",
+    "##A######",
+    "##Y######",
+    "##A#GROK#",
+    "##N#O####",
+    "IVANA####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SPAM",
+      "clue": "Unwanted sort of message Kane Williamson thought his knighthood offer was",
+      "level": "medium",
+      "candidate": {
+        "answer": "SPAM",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "I actually thought it was a spam sort of email",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.416666666666667,
+        "clues": {
+          "easy": "Junk email, which Kane Williamson mistook his knighthood offer for",
+          "medium": "Unwanted sort of message Kane Williamson thought his knighthood offer was",
+          "hard": "What a Kiwi great suspected in an old inbox; also tinned meat"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Kane Williamson earns knighthood in New Zealand New Year Honours for outstanding cricket career",
+          "url": "https://www.hindustantimes.com/cricket/kane-williamson-earns-knighthood-in-new-zealand-new-year-honours-for-outstanding-cricket-career-101798693268872.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IYER",
+      "clue": "Surname of the batter who inherited India's T20I captaincy from Suryakumar",
+      "level": "medium",
+      "candidate": {
+        "answer": "IYER",
+        "article_id": "A8",
+        "category": "sports",
+        "evidence": "Shreyas Iyer took over as captain, with Tilak Varma as his deputy.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shreyas, who replaced Suryakumar Yadav as India's T20I captain",
+          "medium": "Surname of the batter who inherited India's T20I captaincy from Suryakumar"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0
+        },
+        "source": {
+          "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+          "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "TROPHY",
+      "clue": "What a Mysore man once dreamed of receiving from Kichcha Sudeep; cabinet filler",
+      "level": "hard",
+      "candidate": {
+        "answer": "TROPHY",
+        "article_id": "A19",
+        "category": "entertainment",
+        "evidence": "receive the Bigg Boss trophy from Kichcha Sudeep",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.25,
+        "clues": {
+          "easy": "Winner's cup, such as Mukesh Gowda's from Bigg Boss Telugu",
+          "medium": "Silverware Mukesh Gowda took home after 105 days in Bigg Boss house",
+          "hard": "What a Mysore man once dreamed of receiving from Kichcha Sudeep; cabinet filler"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Bigg Boss Telugu 10 winner Mukesh Gowda faces flak for claiming he was targeted for being Kannadiga by co-contestants",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-telugu-10-winner-mukesh-gowda-faces-flak-for-claiming-he-was-targeted-for-being-kannadiga-by-co-contestants-101798714595045.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "RAMAYANA",
+      "clue": "Costliest Indian film yet, which leaves half its exiled prince's story untold",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAMAYANA",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "Pathbreaking would be the apt word to describe Nitesh Tiwari’s Ramayana.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Ancient epic behind Nitesh Tiwari's record-budget Hindi film",
+          "hard": "Costliest Indian film yet, which leaves half its exiled prince's story untold"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "From a ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/the-10-best-indian-films-of-2026-satluj-balan-the-boy-assi-ikkis-main-vaapas-aaunga-dorothy-bethlehem-kudumba-unit-ramayana-makkal-kaavalan-angh-101798695142763.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "MURMU",
+      "clue": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay",
+      "level": "hard",
+      "candidate": {
+        "answer": "MURMU",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "President Droupadi Murmu has ordered Ashim Kumar Ghosh to cease holding office as Haryana governor",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Droupadi, the President who ended Ashim Kumar Ghosh's term as Haryana governor",
+          "medium": "President's surname on the order removing Haryana's governor",
+          "hard": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+          "url": "https://www.hindustantimes.com/india-news/haryana-governor-ashim-kumar-ghosh-ceases-office-with-immediate-effect-gulab-chand-kataria-steps-in-101798708161912.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "GROK",
+      "clue": "Elon Musk's AI chatbot, in the news over Anthropic's technology",
+      "level": "easy",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He said Grok, the AI chatbot developed by his company xAI, was trained using about 130 trillion tokens.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, in the news over Anthropic's technology",
+          "medium": "xAI's chatbot, whose engineers reportedly leaned on rival Claude"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+          "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "answer": "GOA",
+      "clue": "Tiny coastal state with a civil code long before Delhi's UCC plan",
+      "level": "medium",
+      "candidate": {
+        "answer": "GOA",
+        "article_id": "A33",
+        "category": "politics",
+        "evidence": "In Goa, the Goa Civil Code, derived from the Portuguese Civil Code of 1867",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Tiny coastal state with a civil code long before Delhi's UCC plan",
+          "hard": "Where an 1867 Portuguese code still shapes marriage registration"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Delhi to focus on introduction of Uniform Civil Code next year: CM Rekha Gupta",
+          "url": "https://www.hindustantimes.com/india-news/delhi-to-focus-on-introduction-of-uniform-civil-code-next-year-cm-rekha-gupta-101798706066202.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "IVANA",
+      "clue": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump",
+      "level": "hard",
+      "candidate": {
+        "answer": "IVANA",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Actor Ivana is engaged to her boyfriend, Rijin Sam.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Love Today actress, single-named, now engaged to Rijin Sam",
+          "medium": "Stage name of Rijin Sam's fiancée, an actress: 'a vain' rearranged",
+          "hard": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.75,
+    "entertainment_fan": 6.14,
+    "current_affairs_fan": 5.52
+  }
+}

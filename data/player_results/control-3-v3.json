@@ -1,0 +1,351 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "INTEL"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+]

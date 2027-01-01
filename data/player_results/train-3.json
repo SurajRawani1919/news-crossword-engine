@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "KILLER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "6D",
+          "guess": "FORT"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "2D",
+          "guess": "TIFFIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "CONSPIRACY"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "2D",
+          "guess": "MISTRY"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "MISTRY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "6D",
+          "guess": "FORT"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KEEZHADI"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "2D",
+          "guess": "MISTRY"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "7A",
+          "guess": "EMPTYGRAVE"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "2D",
+          "guess": "RIDDLE"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "WILKIE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "2D",
+          "guess": "MISTRY"
+        },
+        {
+          "word": "5D",
+          "guess": "ARGE"
+        },
+        {
+          "word": "3A",
+          "guess": "KEEZADI"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "6D",
+          "guess": "FORT"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+]

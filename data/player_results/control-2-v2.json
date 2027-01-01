@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "3A",
+          "guess": "ENVOY"
+        },
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ENVOY"
+        },
+        {
+          "word": "7A",
+          "guess": "SHAUKATKHANUM"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BLOODLOSS"
+        },
+        {
+          "word": "3A",
+          "guess": "ENVOY"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "2D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+]

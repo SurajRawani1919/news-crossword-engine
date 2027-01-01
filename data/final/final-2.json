@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####GROK#",
+    "#####A##S",
+    "###B#S##W",
+    "###A#H##E",
+    "B##V#MUSE",
+    "A##U#I##P",
+    "S##M#KBC#",
+    "SUHANA###",
+    "I########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "GROK",
+      "clue": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+        "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "RASHMIKA",
+      "clue": "Udaipur bride's first name; a 2016 campus film was her debut",
+      "topic": "entertainment",
+      "source": {
+        "title": "Internet reacts after Rishab Shetty skips tagging Rakshit's ex-fiancé Rashmika Mandanna in post on Kirik Party completing 10 years of release",
+        "url": "https://www.hindustantimes.com/entertainment/others/internet-reacts-after-rishab-shetty-skips-tagging-rakshit-shetty-ex-fiance-rashmika-mandanna-in-post-on-kirik-party-101798641098835.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SWEEP",
+      "clue": "Broom's work that would lift India to 62.96 percentage points",
+      "topic": "sports",
+      "source": {
+        "title": "Agarkar's wish list for Indian cricket in 2027: A 5-0 win BGT and a World Cup",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/agarkars-wish-list-for-indian-cricket-in-2027-a-5-0-win-bgt-and-a-world-cup",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "BAVUMA",
+      "clue": "Surname of the batter whose 84 and 56 pushed Harry Brook down",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi breaks into ICC T20I top 15 after 27-place jump; Temba Bavuma rises to career-best No. 2 in Test",
+        "url": "https://www.hindustantimes.com/cricket/vaibhav-sooryavanshi-breaks-into-icc-t20i-top-15-after-27-place-jump-temba-bavuma-rises-to-career-best-no-2-in-test-101798627534684.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "BASSI",
+      "clue": "Comic's surname, sounds like 'bus' plus 'see'; his show toured 77 cities",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anubhav Singh Bassi's stand-up special 'Kisi Ko Batana Mat' to release in theatres on January 8",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/anubhav-singh-bassi-s-stand-up-special-kisi-ko-batana-mat-to-release-in-theatres-on-january-8-101798626969592.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "MUSE",
+      "clue": "Ponder this: the product plugged at the end of a tech chief's apology",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+        "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "KBC",
+      "clue": "Amitabh Bachchan's quiz show, in short, where he recalled meeting Virat Kohli",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amitabh Bachchan says Virat Kohli has a spiritual personality, recalls meeting cricketer in Rishikesh",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-says-virat-kohli-has-a-spiritual-personality-recalls-meeting-cricketer-in-rishikesh-101798620859047.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her theatrical debut in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross ₹400 crore amid slowdown",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-slowdown-400-crore-siddharth-anand-dilwale-happy-new-year-jawan-pathaan-101798602543243.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "7A",
+          "guess": "KBC"
+        },
+        {
+          "word": "3D",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "6A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "5D",
+          "guess": "BUSSE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KBC"
+        },
+        {
+          "word": "8A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "BASSI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "6A",
+          "guess": "META"
+        },
+        {
+          "word": "3D",
+          "guess": "SWEEP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GROK"
+        },
+        {
+          "word": "8A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "KBC"
+        },
+        {
+          "word": "6A",
+          "guess": "MUSE"
+        },
+        {
+          "word": "5D",
+          "guess": "BASSI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "SHARMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

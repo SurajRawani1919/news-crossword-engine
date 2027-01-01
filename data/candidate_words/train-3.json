@@ -1,0 +1,1036 @@
+[
+  {
+    "answer": "FULHAM",
+    "article_id": "A1",
+    "category": "sports",
+    "evidence": "they are only two points behind 17th-placed Fulham",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Craven Cottage club sitting 17th, just two points above bottom side Manchester United",
+      "medium": "London club only two points clear of Manchester United's Christmas strugglers",
+      "hard": "West Londoners perched on the last safe rung, two points above the basement"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Manchester United bottom at Christmas for first time in 90 years: What Premier League history says about survival",
+      "url": "https://www.hindustantimes.com/sports/football/manchester-united-bottom-at-christmas-for-first-time-in-90-years-what-premier-league-history-says-about-survival-101797832644758.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "KASHI",
+    "article_id": "A2",
+    "category": "sports",
+    "evidence": "they beat visitors Inter Kashi 1-0 at the Mumbai Football Arena",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Varanasi's ancient name; Inter ___, ISL side beaten by Mumbai City",
+      "medium": "Inter ___, winless ISL visitors undone by Noufal's strike in Mumbai"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "ISL: Noufal’s strike helps Mumbai City beat visitors Inter Kashi",
+      "url": "https://www.hindustantimes.com/sports/football/isl-noufal-s-strike-helps-mumbai-city-beat-visitors-inter-kashi-101797873565515.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "ZAGREB",
+    "article_id": "A3",
+    "category": "sports",
+    "evidence": "if we want our two top wrestlers to compete in Zagreb",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.375,
+    "clues": {
+      "easy": "Croatia's capital, where India's wrestlers head for February's Ranking Series",
+      "medium": "European capital Antim and Aman can reach only through wrestling trials"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.0
+    },
+    "source": {
+      "title": "WFI plans to stop wrestlers switching between Olympic, non-Olympic weight classes",
+      "url": "https://www.hindustantimes.com/sports/others/wfi-plans-to-stop-wrestlers-switching-between-olympic-non-olympic-weight-classes-101797871389359.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "HURDLES",
+    "article_id": "A4",
+    "category": "sports",
+    "evidence": "The 100m hurdles is my favourite event",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Barriers that athletes leap; Anamika Ajesh won gold over them at Khelo India",
+      "medium": "Kerala's Anamika cleared these in record time at the Youth Games",
+      "hard": "Obstacles a heptathlon champion calls her favourite, finishing in 13.84 seconds"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "KIYG: Lodenga Ramu and Anamika Ajesh set new meet records",
+      "url": "https://www.hindustantimes.com/sports/others/kiyg-lodenga-ramu-and-anamika-ajesh-set-new-meet-records-101797870480019.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "STOKES",
+    "article_id": "A5",
+    "category": "sports",
+    "evidence": "Ben Stokes returns for the first time in the IPL since 2023",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "England all-rounder Ben, Kolkata Knight Riders' new captain",
+      "medium": "Retired England skipper handed Kolkata's IPL reins; his surname feeds fires",
+      "hard": "Feeds the flames, like the overseas signing vowing 'Korbo, Lorbo, Jeetbo!'"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Ben Stokes named KKR captain for IPL 2027 after being signed for ₹14 crore",
+      "url": "https://www.hindustantimes.com/cricket/ben-stokes-named-kkr-captain-for-ipl-2027-after-being-acquired-for-inr-14-crore-in-mini-auction-101797862450285.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "POORAN",
+    "article_id": "A6",
+    "category": "sports",
+    "evidence": "Pooran is also the leading six-hitter for LSG in IPL history",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Nicholas, the West Indian wicketkeeper-batter now captaining Lucknow Super Giants",
+      "medium": "Pant's Caribbean successor as Lucknow's IPL captain",
+      "hard": "He cleared the ropes 121 times for Goenka's team; sounds 'complete' in Hindi"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Nicholas Pooran named new Lucknow Super Giants captain; replaces Rishabh Pant",
+      "url": "https://www.hindustantimes.com/cricket/nicholas-pooran-named-new-lucknow-super-giants-captain-replaces-rishabh-pant-101797857174681.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "JUREL",
+    "article_id": "A7",
+    "category": "sports",
+    "evidence": "Dhruv Jurel produced a stunning unbeaten 156",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.333333333333333,
+    "clues": {
+      "easy": "Dhruv, India wicketkeeper-batter whose unbeaten 156 sank Odisha",
+      "medium": "UP keeper, almost a 'jewel' by sound, who floored Odisha's bowlers",
+      "hard": "Near-gem of a gloveman who arrived at 73/3 and struck ten sixes"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Vijay Hazare Trophy: Dhruv Jurel smashes unbeaten 156 as UP beat Odisha",
+      "url": "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-dhruv-jurel-smashes-unbeaten-156-as-up-beat-odisha-101797858957372.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "GULLY",
+    "article_id": "A8",
+    "category": "sports",
+    "evidence": "The New Zealander charged in from gully, collected the ball and produced a remarkable throw on the move",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Fielding position near slips and point, where Glenn Phillips began his Green run-out",
+      "medium": "Phillips charged in from this close-catching spot to run out Green"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6
+    },
+    "source": {
+      "title": "Glenn Phillips' sensational Cameron Green run-out triggers Australia's collapse as New Zealand end 15-year wait",
+      "url": "https://www.hindustantimes.com/cricket/glenn-phillips-sensational-cameron-green-run-out-triggers-australias-collapse-as-new-zealand-end-15-year-wait-101797841340796.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "PONTING",
+    "article_id": "A9",
+    "category": "sports",
+    "evidence": "leaving Ricky Ponting as the only Australian ahead of him on the list",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Ricky, the only Australian with more Test runs than Steve Smith",
+      "medium": "Former Aussie captain still ahead of Smith on the Test runs chart",
+      "hard": "Tasmanian whose 13,378 remains the Australian peak left to climb"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Steve Smith overtakes Allan Border in 27 fewer Tests to move to second on Australia's all-time run-scoring list",
+      "url": "https://www.hindustantimes.com/cricket/steve-smith-overtakes-allan-border-in-27-fewer-tests-to-move-to-second-on-australias-all-time-run-scoring-list-101797835032859.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "TENDULKAR",
+    "article_id": "A10",
+    "category": "sports",
+    "evidence": "there aren't enough games for him to surpass legendary batter Tendulkar",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Sachin, whose 100 international centuries Ashwin thinks Kohli won't match",
+      "medium": "Batting great whose hundred hundreds look safe from Kohli, says Ashwin",
+      "hard": "Mumbaikar whose record should survive by one to three, per an ex-spinner's arithmetic"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Virat Kohli will ‘finish between 97 and 99’ tons: Ravichandran Ashwin says 100-century milestone looks tough",
+      "url": "https://www.hindustantimes.com/cricket/virat-kohli-will-get-really-close-to-100-international-centuries-ravichandran-ashwin-says-former-india-captain-will-finish-between-97-and-99-tons-101797823173019.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "KABADDI",
+    "article_id": "A11",
+    "category": "sports",
+    "evidence": "Kabaddi is set to go global once again",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Raiders-and-defenders contact sport returning to Melbourne in February",
+      "medium": "Indian sport that former Aussie Rules stars will try again in Melbourne",
+      "hard": "Breath-holding pursuit that Josh Kennedy trained for in New Delhi"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "PKL Melbourne Raid returns for second edition on February 19 as Kabaddi goes global again",
+      "url": "https://www.hindustantimes.com/sports/others/pkl-melbourne-raid-returns-for-second-edition-on-february-19-as-kabaddi-goes-global-again-101797849922908.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "HARYANA",
+    "article_id": "A12",
+    "category": "sports",
+    "evidence": "Haryana will take on Delhi in the season opener at 7pm on January 4",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.625,
+    "clues": {
+      "easy": "State next to Delhi whose Thunders defend the Pro Wrestling League title",
+      "medium": "Northern state whose Thunders open the wrestling league as champions"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "PWL Season 6 to begin on January 4, holders Haryana face Delhi in opener",
+      "url": "https://www.hindustantimes.com/sports/others/pwl-season-6-to-begin-on-january-4-holders-haryana-face-delhi-in-opener-101797848991471.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "BOCA",
+    "article_id": "A13",
+    "category": "sports",
+    "evidence": "Tevez featured for the Boca Juniors legends in the first half before switching sides",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.75,
+    "clues": {
+      "easy": "___ Juniors, Buenos Aires club whose stadium hosted Carlos Tevez's farewell",
+      "medium": "___ Juniors, whose legends lost 7-5 at Tevez's testimonial",
+      "hard": "Spanish for 'mouth', and the side the man of the hour deserted at half-time"
+    },
+    "access": {
+      "easy": 0.6,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Messi hat-trick, Maradona tribute headline Carlos Tevez’s farewell as football legends reunite in Argentina",
+      "url": "https://www.hindustantimes.com/sports/football/messi-hat-trick-maradona-tribute-headline-carlos-tevez-s-farewell-as-football-legends-reunite-in-argentina-101797825114270.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "MBAPPE",
+    "article_id": "A14",
+    "category": "sports",
+    "evidence": "Kylian Mbappe struck twice for Real Madrid",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Kylian, the French forward who scored twice for Real Madrid at Deportivo",
+      "medium": "French striker whose birthday brace beat Deportivo for Real Madrid",
+      "hard": "Bondy-born forward who turned 28 with his 24th and 25th goals this season"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Kylian Mbappe scores twice as Real Madrid down Depor to hold Barcelona gap",
+      "url": "https://www.hindustantimes.com/sports/football/kylian-mbappe-scores-twice-as-real-madrid-down-depor-to-hold-barcelona-gap-101797816857383.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "DUNE",
+    "article_id": "A15",
+    "category": "entertainment",
+    "evidence": "continues to stay well ahead of its box-office rival, Dune: Part Three",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Sandy hill, or the sci-fi saga whose Part Three trails Avengers: Doomsday",
+      "medium": "Desert saga whose third film is losing to the Avengers in India",
+      "hard": "Jaisalmer sight that managed ₹2.10 crore from 2,695 shows on Monday"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Avengers Doomsday box office collection day 5: MCU film sees 74% drop on first Monday, crosses ₹378 crore",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-5-mcu-film-collects-11-crore-despite-monday-dip-crosses-368-crore-101797868593190.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "RETIRE",
+    "article_id": "A16",
+    "category": "entertainment",
+    "evidence": "he knows people often wonder when he would retire",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.333333333333333,
+    "clues": {
+      "easy": "Stop working for good, as Chiranjeevi, 71, says nobody will let him do",
+      "medium": "What fans won't let Megastar Chiranjeevi do at 71",
+      "hard": "Turn in, or do what a Telugu megastar quizzed a doctor about"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "71-year-old Chiranjeevi says he would like to retire from acting, but everybody asks him to still dance and fight",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/71-year-old-chiranjeevi-says-he-would-like-to-retire-from-acting-but-everybody-asks-him-to-still-dance-and-fight-101797860469346.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "TABU",
+    "article_id": "A17",
+    "category": "entertainment",
+    "evidence": "Tabu even sang a song from their 1996 film",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Andhadhun actress who joined Nagarjuna on the Bigg Boss Telugu finale stage",
+      "medium": "Single-named actress who helped Nagarjuna hand over the Bigg Boss Telugu trophy",
+      "hard": "Haider star told 'you are my world' by her King 100 colleague"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Bigg Boss Telugu season 10 winner Mukesh Gowda thanks fans, calls victory a 'once-in-a-lifetime moment' in first post after lifting the trophy",
+      "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-telugu-season-10-winner-mukesh-gowda-thanks-fans-calls-victory-a-once-in-a-lifetime-moment-in-first-post-after-lifting-the-trophy-101797841807678.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "ECLIPSE",
+    "article_id": "A18",
+    "category": "entertainment",
+    "evidence": "with pictures of an eclipse",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Sun or moon blackout, used to tease Naga Chaitanya's Vrushakarma on Zee5",
+      "medium": "Celestial cover-up that teased Vrushakarma's arrival on Zee5",
+      "hard": "Shadowy event pictured beside the words 'All signs lead to December 25'"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Naga Chaitanya's Vrushakarma to stream on Zee5 from Christmas, just 21 days after theatrical release",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/vrushakarma-ott-release-naga-chaitanya-film-streaming-on-zee5-from-christmas-21-days-after-theatrical-release-101797851041149.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "UBER",
+    "article_id": "A20",
+    "category": "entertainment",
+    "evidence": "P6 has been leased to Uber, Ola, Rapido",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Ride-hailing rival of Ola, with pickups at Mumbai airport's P6",
+      "medium": "German-sounding cab app in Rupali Ganguly's Mumbai airport pickup rant",
+      "hard": "German for 'over', its pickup point shifted to P6 in November"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rupali Ganguly calls Mumbai airport’s T2 a nightmare, says it looks like a local train platform",
+      "url": "https://www.hindustantimes.com/entertainment/tv/rupali-ganguly-calls-mumbai-airport-s-t2-a-nightmare-says-it-looks-like-a-local-train-platform-101797851401960.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "YACHT",
+    "article_id": "A21",
+    "category": "entertainment",
+    "evidence": "A Porsche and a yacht seem within his reach now",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Luxury boat seen with Adivi Sesh's spy in the G2 promo",
+      "medium": "Posh vessel signalling Agent Gopi's bigger budget in G2",
+      "hard": "Billionaire's floating toy now within reach of Trinetra's Agent 116"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Adivi Sesh's Agent Gopi goes into James Bond mode in G2 promo with Porsche and yacht after only ₹4 crore budget for Goodachari",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/g2-thunder-promo-adivi-sesh-agent-gopi-into-james-bond-mode-with-porsche-and-yacht-after-only-4-crore-budget-for-goodachari-101797845828575.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "TROPHY",
+    "article_id": "A22",
+    "category": "entertainment",
+    "evidence": "the singer lost the Bigg Boss 20 trophy to Yung DSA",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Winner's cup that Qazi Touqeer lost to Yung DSA on Bigg Boss",
+      "medium": "Qazi missed this Bigg Boss prize, but calls Salman's gesture the real one",
+      "hard": "Silverware a 22-year-old rapper lifted after fifteen weeks indoors"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Qazi Touqeer defends Salman Khan amid backlash over Bigg Boss finale remark, calls host's gesture the ‘real trophy’",
+      "url": "https://www.hindustantimes.com/entertainment/tv/qazi-touqeer-defends-salman-khan-amid-backlash-over-bigg-boss-finale-remark-calls-hosts-gesture-the-real-trophy-101797848694868.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "UNICEF",
+    "article_id": "A23",
+    "category": "entertainment",
+    "evidence": "UNICEF has inspired me to do my next film",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "UN children's agency, in short, that inspired Ayushmann Khurrana's film Mupapa",
+      "medium": "Global body, in short, behind the idea for Ayushmann's Mupapa",
+      "hard": "New York-based body, in short, with Vicky Donor's hero as National Ambassador"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Actor Ayushmann Khurrana says UNICEF association inspired his upcoming film 'Mupapa'",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/actor-ayushmann-khurrana-says-unicef-association-inspired-his-upcoming-film-mupapa-101797849251150.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "NETFLIX",
+    "article_id": "A24",
+    "category": "entertainment",
+    "evidence": "Pushpak Vimaan will premiere on Netflix on January 6, 2027",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Streaming giant behind Squid Game, premiering Pushpak Vimaan on January 6",
+      "medium": "Streaming platform where Sudip Sharma's comedy Pushpak Vimaan will land",
+      "hard": "Kohrra's home, where a ₹2-crore kidnapping farce arrives on January 6"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Pushpak Vimaan trailer: Sudip Sharma swaps grit for laughs with Barun Sobti, Jaideep Ahlawat and Abhishek Banerjee",
+      "url": "https://www.hindustantimes.com/entertainment/web-series/pushpak-vimaan-trailer-sudip-sharma-swaps-grit-for-laughs-with-barun-sobti-jaideep-ahlawat-and-abhishek-banerjee-101797841578039.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SAIYAARA",
+    "article_id": "A25",
+    "category": "entertainment",
+    "evidence": "It marks the reunion of Ahaan, Aneet and Mohit after the success of Saiyaara",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.875,
+    "clues": {
+      "easy": "2025 Mohit Suri romance that made Ahaan Panday and Aneet Padda stars",
+      "medium": "Hit film whose lead pair and director reunite for Christmas 2027"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6
+    },
+    "source": {
+      "title": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "ITANAGAR",
+    "article_id": "A26",
+    "category": "entertainment",
+    "evidence": "The Itanagar concert marked his first visit to Arunachal Pradesh",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.625,
+    "clues": {
+      "easy": "Arunachal Pradesh's capital, where Badshah spoke out against racism",
+      "medium": "Northeastern capital where Badshah paused his concert to say sorry"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Badshah speaks against racism faced by Northeast Indians during first Arunachal Pradesh performance, apologises for the discrimination",
+      "url": "https://www.hindustantimes.com/entertainment/music/badshah-speaks-against-racism-faced-by-northeast-indians-during-first-arunachal-pradesh-performance-apologises-for-the-discrimination-101797829550302.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "A27",
+    "category": "entertainment",
+    "evidence": "It also introduces Suhana in her theatrical debut",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Shah Rukh Khan's daughter, his co-star in King",
+      "medium": "Star daughter who joined Shah Rukh in Dubai to promote King",
+      "hard": "'Pleasant' in Hindi; The Archies actress now making her theatrical debut"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Shah Rukh Khan plants kisses on young fans' foreheads during promotions as King trailer takes over Burj Khalifa",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-plants-kisses-on-young-fans-foreheads-during-promotions-as-king-trailer-takes-over-burj-khalifa-101797822597432.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "DRONE",
+    "article_id": "A28",
+    "category": "entertainment",
+    "evidence": "The drone hit Drew Taggart while he was performing Sick Boy",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Remote-controlled flier that hit Chainsmokers singer Drew Taggart in Gurugram",
+      "medium": "Unwelcome flying object at the Chainsmokers' Gurugram show",
+      "hard": "Male bee, or what interrupted Sick Boy from behind"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "The Chainsmokers' Drew Taggart hit on head by unauthorised drone during Gurugram concert, organisers apologise and launch investigation",
+      "url": "https://www.hindustantimes.com/entertainment/music/the-chainsmokers-drew-taggart-hit-on-head-by-unauthorised-drone-during-gurugram-concert-organisers-apologise-and-launch-investigation-101797819782096.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SENATE",
+    "article_id": "A29",
+    "category": "politics",
+    "evidence": "The Senate failed to advance an estimated $1 trillion defense policy bill early Sunday",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Upper house of US Congress that stalled a $1 trillion defence bill",
+      "medium": "US chamber where the defence package fell short of sixty votes",
+      "hard": "Hundred-member club where a 56-42 tally wasn't enough"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "US Senate blocks $1 trillion defense bill despite a 6-decade streak of passage in Congress",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-blocks-1-trillion-defense-bill-despite-a-6-decade-streak-of-passage-in-congress-101797806659674.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "BOEING",
+    "article_id": "A30",
+    "category": "politics",
+    "evidence": "who chose Boeing",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "American maker of the 737, named in Rahul Gandhi's trade deal questions",
+      "medium": "US planemaker in one of Rahul Gandhi's five trade questions",
+      "hard": "Dreamliner maker; 'who chose it?' asked the Leader of Opposition"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rahul Gandhi accuses PM of being ‘compromised’ before US, reiterates 5 questions on trade deal",
+      "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-accuses-pm-of-being-compromised-before-us-reiterates-5-questions-on-trade-deal-101797863826423.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "COLLEGIUM",
+    "article_id": "A32",
+    "category": "politics",
+    "evidence": "several rounds of deliberations by the five-member collegium, headed by CJI Surya Kant",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 3,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Judges' panel that recommended Mishra and Nataraj for the Supreme Court",
+      "medium": "Judicial body whose picks, Mishra and Nataraj, got the Centre's nod",
+      "hard": "Surya Kant's group of five, which needed four meetings over one name"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Centre clears appointment of Justice Ashwani Mishra, ASG KM Nataraj as Supreme Court judges",
+      "url": "https://www.hindustantimes.com/india-news/centre-clears-appointment-of-justice-ashwani-mishra-asg-km-nataraj-as-supreme-court-judges-101797856850144.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "PHUPHA",
+    "article_id": "A33",
+    "category": "politics",
+    "evidence": "the voice echoing from here will bring smile on the face of 'Naraz Phupha'",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Father's sister's husband, the 'naraaz' relative in PM Modi's Opposition jibe",
+      "medium": "Sulky uncle, in Hindi, whom Modi hopes Parliament can make smile",
+      "hard": "Bua's better half, tipped to smile as economic shutters open"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "PM Modi takes ‘naraaz phupha’ jibe at Opposition ahead of Parliament winter session",
+      "url": "https://www.hindustantimes.com/india-news/pm-modi-takes-naraaz-phupha-jibe-at-opposition-ahead-of-parliament-winter-session-101797829788813.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "KHARGE",
+    "article_id": "A34",
+    "category": "politics",
+    "evidence": "met Congress leaders Mallikarjun Kharge, KC Venugopal and Priyanka Gandhi Vadra on Monday",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Mallikarjun, the Congress president who met Akhilesh Yadav over UP seats",
+      "medium": "Congress president across the table from Akhilesh in seat-sharing talks"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Akhilesh terms Uttar Pradesh seat-sharing talks 'positive’, says SP ‘bigger than' Congress in state",
+      "url": "https://www.hindustantimes.com/india-news/positive-conversation-akhilesh-yadav-amid-seat-sharing-talks-with-congress-says-sp-is-bigger-in-up-101797839270808.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "BITCOIN",
+    "article_id": "A35",
+    "category": "business",
+    "evidence": "The rebound in risk assets did little to revive demand for cryptocurrencies, with Bitcoin dropping",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Best-known cryptocurrency, which fell even as US tech stocks climbed",
+      "medium": "Digital money that missed out on Wall Street's four-day rally",
+      "hard": "Satoshi's creation, down 3.6% while risk appetite returned elsewhere"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "S&P 500 rises for fourth straight day as tech stocks climb, Bitcoin falls",
+      "url": "https://www.hindustantimes.com/business/sp-500-rises-for-fourth-straight-day-as-tech-stocks-climb-bitcoin-falls-101797872681415.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SALARY",
+    "article_id": "A37",
+    "category": "business",
+    "evidence": "salary payment delayed by more than 14 days",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Monthly pay, which SpiceJet staff are owed, say pilots",
+      "medium": "Overdue pay packet pilots want settled before SpiceJet flies again",
+      "hard": "Month-end arrival; if 14 days late, pilots want freedom to switch jobs"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Let SpiceJet resume operations only after employees paid: Pilots’ body to DGCA",
+      "url": "https://www.hindustantimes.com/business/let-spicejet-resume-operations-only-after-employees-paid-pilots-body-to-dgca-101797853159757.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "TARIFF",
+    "article_id": "A38",
+    "category": "business",
+    "evidence": "Costco has been using millions of dollars in tariff refunds to slash prices on popular products",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Import tax, refunds of which are helping Costco cut prices",
+      "medium": "Trump-era duty whose refunds are trimming Costco bills",
+      "hard": "Hotel rate card, or a levy struck down by American judges in February"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Costco using millions of dollars in tariff refunds to slash prices on popular products, passing nearly $490m in savings back to shoppers",
+      "url": "https://www.hindustantimes.com/world-news/us-news/costco-using-millions-of-dollars-in-tariff-refunds-to-slash-prices-on-popular-products-passing-nearly-490m-in-savings-back-to-shoppers-101797843240930.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "MISTRY",
+    "article_id": "A39",
+    "category": "business",
+    "evidence": "SP Group chairman Shapoor Mistry during a 90-minute high tea",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Shapoor, the SP Group chairman seeking a Tata Sons share buyback",
+      "medium": "Surname of the SP Group boss seeking cash for Tata Sons shares",
+      "hard": "Sounds like a whodunit, but he had high tea at Cuffe Parade"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Tata Trusts plan trustee, charity commissioner nod for SP buyback",
+      "url": "https://www.hindustantimes.com/business/tata-trusts-plan-trustee-charity-commissioner-nod-for-sp-buyback-101797817056829.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SEBI",
+    "article_id": "A40",
+    "category": "business",
+    "evidence": "the government has to bring its ownership to 75% to meet Sebi",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "India's stock market regulator, in short, whose shareholding rule binds state-run banks",
+      "medium": "Market watchdog, in short, wanting more public shareholding in government banks",
+      "hard": "BKC-based watchdog, in short, whose 75% ceiling four state-run banks still exceed"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "$1.8B bonanza awaits SBI if bill lifts cap on foreign funds",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/21/18b-bonanza-awaits-sbi-if-bill-lifts-cap-on-foreign-funds",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "PHISHING",
+    "article_id": "A41",
+    "category": "tech",
+    "evidence": "IKEA has warned customers to remain vigilant against phishing attempts",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Online scam using fake messages, which IKEA warned customers about",
+      "medium": "Cyber con IKEA shoppers must watch for after the Yotpo breach",
+      "hard": "Angling by email, perhaps baited with your furniture order number"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "IKEA data breach exposes customer information after third-party vendor hack",
+      "url": "https://www.hindustantimes.com/world-news/us-news/ikea-data-breach-exposes-customer-information-after-third-party-vendor-hack-101797868793588.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "AMODEI",
+    "article_id": "A42",
+    "category": "tech",
+    "evidence": "The comments come days after Time named Amodei its 2026 Person of the Year",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Dario, the Anthropic CEO warning that AI may outgrow human control",
+      "medium": "AI chief and Time's Person of the Year, worried about runaway machines"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8
+    },
+    "source": {
+      "title": "Anthropic CEO warns AI could become difficult to control as early as 2027",
+      "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-ceo-warns-ai-could-become-difficult-to-control-as-early-as-2027-101797786499762.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SNOW",
+    "article_id": "A44",
+    "category": "other",
+    "evidence": "all three runways were temporarily unavailable because of snow and ice accumulation",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "White winter flakes that shut all three runways at Seattle's airport",
+      "medium": "Cold white stuff that grounded over 500 Seattle flights",
+      "hard": "Jon of Game of Thrones, or the reason three runways closed"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled",
+      "url": "https://www.hindustantimes.com/world-news/us-news/watch-fire-erupts-on-seattle-airport-tarmac-as-travel-chaos-deepens-amid-winter-storm-over-500-flights-cancelled-101797861908009.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "KEELADI",
+    "article_id": "A45",
+    "category": "other",
+    "evidence": "Keeladi village, located around 12 km from Madurai on the banks of the Vaigai river",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Sangam-era excavation site near Madurai, inspected by ASI experts",
+      "medium": "Not Tenkasi's skeleton site, but Tamil Nadu's Sangam-era dig in Sivaganga",
+      "hard": "Vaigai-side village with an open-air museum and an eleventh round of digging"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "2 skeletons believed to be 3,000 years old unearthed in Tamil Nadu's Tenkasi in ‘milestone’ discovery: CMO",
+      "url": "https://www.hindustantimes.com/india-news/2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tamil-nadus-tenkasi-in-milestone-discovery-101797844817125.html",
+      "published_date": "2026-12-21"
+    }
+  },
+  {
+    "answer": "SOLSTICE",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "Angel Mounds State Historic Site is among the places where people are gathering to mark the winter solstice",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Year's shortest or longest day, marked at Indiana's Angel Mounds",
+      "medium": "December turning point that drew crowds to Indiana's ancient mounds",
+      "hard": "Twice-yearly standstill whose eve drew 200 onlookers beside the Ohio River"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+      "url": "https://www.hindustantimes.com/lifestyle/art-culture/its-displayed-precision-for-centuries-winter-solstice-aligns-with-historic-angel-mounds-in-indiana-101797827176573.html",
+      "published_date": "2026-12-21"
+    }
+  }
+]

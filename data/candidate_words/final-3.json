@@ -1,0 +1,964 @@
+[
+  {
+    "answer": "POMONA",
+    "article_id": "A1",
+    "category": "sports",
+    "evidence": "All matches at the LA 2028 Olympics will be played at the Fairgrounds in Pomona, Southern California.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 5.0,
+    "clues": {
+      "medium": "California city whose Fairgrounds will stage India's Olympic cricket matches in 2028"
+    },
+    "access": {
+      "medium": 1.0
+    },
+    "source": {
+      "title": "India's men's and women's cricket teams qualify for 2028 Los Angeles Olympics",
+      "url": "https://www.hindustantimes.com/cricket/indias-mens-and-womens-cricket-teams-qualify-for-2028-los-angeles-olympics-101798724757525.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "CHESS",
+    "article_id": "A2",
+    "category": "sports",
+    "evidence": "Bodhana's tryst with chess began at the age of five during the COVID-19 lockdown.",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Board game of kings and pawns that 11-year-old Bodhana Sivanandan has mastered",
+      "medium": "Bodhana Sivanandan's game, in which she won World Blitz silver at 11",
+      "hard": "Lockdown pastime a Harrow five-year-old found in a family friend's left-behind set"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Who is Bodhana Sivanandan? The 11-year-old Indian-origin chess prodigy who stunned the world",
+      "url": "https://www.hindustantimes.com/sports/others/who-is-bodhana-sivanandan-the-11-year-old-indian-origin-chess-prodigy-who-stunned-the-world-101798705386411.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "GLASGOW",
+    "article_id": "A3",
+    "category": "sports",
+    "evidence": "India earned 39 medals from the significantly downsized CWG in Glasgow in July-August.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Scotland's largest city, host of the slimmed-down 2026 Commonwealth Games",
+      "medium": "Scottish city where India collected 39 medals in July-August",
+      "hard": "City on the Clyde where Gulveer Singh won two track medals"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rewind 2026: Hits, misses and big takeaways on India’s road to LA Olympics",
+      "url": "https://www.hindustantimes.com/sports/rewind-2026-hits-misses-and-big-takeaways-on-india-s-road-to-la-olympics-101798687746286.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "FULHAM",
+    "article_id": "A5",
+    "category": "sports",
+    "evidence": "Arsenal recovered from an early setback to win 2-1 at lowly Fulham",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "West London club at Craven Cottage, beaten 2-1 by Arsenal",
+      "medium": "London football club that led Arsenal early but lost 2-1",
+      "hard": "Calvin Bassey's club, whose Thames-side lead lasted only until Hincapie's equaliser"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Arsenal restore six-point lead, Manchester United register back-to-back wins; Liverpool hammer Villa",
+      "url": "https://www.hindustantimes.com/sports/football/arsenal-restore-six-point-lead-manchester-united-register-back-to-back-wins-liverpool-hammer-villa-101798681429198.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "ROONEY",
+    "article_id": "A6",
+    "category": "sports",
+    "evidence": "held by Wayne Rooney and Cristiano Ronaldo",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.25,
+    "clues": {
+      "easy": "Wayne, ex-Manchester United striker whose link-up record with Ronaldo is under threat",
+      "medium": "Ex-United striker whose shared record Rashford and Fernandes need one goal to match"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.4
+    },
+    "source": {
+      "title": "Bruno Fernandes defends Marcus Rashford as Manchester United forward rediscovers scoring touch",
+      "url": "https://www.hindustantimes.com/sports/football/bruno-fernandes-defends-marcus-rashford-as-manchester-united-forward-rediscovers-scoring-touch-101798690023714.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "SPAM",
+    "article_id": "A7",
+    "category": "sports",
+    "evidence": "I actually thought it was a spam sort of email",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Junk email, which Kane Williamson mistook his knighthood offer for",
+      "medium": "Unwanted sort of message Kane Williamson thought his knighthood offer was",
+      "hard": "What a Kiwi great suspected in an old inbox; also tinned meat"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Kane Williamson earns knighthood in New Zealand New Year Honours for outstanding cricket career",
+      "url": "https://www.hindustantimes.com/cricket/kane-williamson-earns-knighthood-in-new-zealand-new-year-honours-for-outstanding-cricket-career-101798693268872.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "IYER",
+    "article_id": "A8",
+    "category": "sports",
+    "evidence": "Shreyas Iyer took over as captain, with Tilak Varma as his deputy.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Shreyas, who replaced Suryakumar Yadav as India's T20I captain",
+      "medium": "Surname of the batter who inherited India's T20I captaincy from Suryakumar"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.0
+    },
+    "source": {
+      "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+      "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "MANDHANA",
+    "article_id": "A9",
+    "category": "sports",
+    "evidence": "Mandhana was comfortably India's best batter",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Smriti, the left-handed opener who led India in South Africa",
+      "medium": "Surname of India's women's skipper, beaten 2-1 in South Africa"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8
+    },
+    "source": {
+      "title": "Tumi Sekhukhune's four-wicket haul, Wolvaardt-Luus fifties hand South Africa series win over India",
+      "url": "https://www.hindustantimes.com/cricket/tumi-sekhukhunes-four-wicket-haul-wolvaardt-luus-fifties-hand-south-africa-series-win-over-india-101798682669098.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "SPINNER",
+    "article_id": "A10",
+    "category": "sports",
+    "evidence": "Australian spinner Todd Murphy was pleased to have proved his point",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Slow bowler who turns the ball, like Australia's Todd Murphy",
+      "medium": "Todd Murphy's type of bowler, happy to prove himself at the MCG",
+      "hard": "What the Victorian who removed Ravindra and Nicholls is; Warne was another"
+    },
+    "access": {
+      "easy": 0.2,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Don't want to be pigeonholed as subcontinent bowler: Murphy after proving a point at MCG",
+      "url": "https://www.hindustantimes.com/cricket/dont-want-to-be-pigeonholed-as-subcontinent-bowler-murphy-after-proving-a-point-at-mcg-101798703656781.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "FIELDING",
+    "article_id": "A11",
+    "category": "sports",
+    "evidence": "Fielding has been a perennial concern for the team",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.875,
+    "clues": {
+      "easy": "Catching and stopping the ball, a weak area for India's women cricketers",
+      "medium": "Cricket skill Mandhana wants sharpened after all those dropped catches"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Poor fielding, timid batting: Areas India needs to fine tune ahead of Champions Trophy",
+      "url": "https://www.hindustantimes.com/cricket/poor-fielding-timid-batting-areas-india-needs-to-fine-tune-ahead-of-champions-trophy-101798736079531.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "BUMRAH",
+    "article_id": "A12",
+    "category": "sports",
+    "evidence": "The focus of these questions is Jasprit Bumrah.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Jasprit, India's pace spearhead whose workload worries the selectors",
+      "medium": "Surname of the fast bowler set for only three assured Tests against Australia",
+      "hard": "Ahmedabad quick's surname: his 32-wicket series ended with a Sydney breakdown"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "The Bumrah questions staring at India before every Test series",
+      "url": "https://www.hindustantimes.com/cricket/the-bumrah-questions-staring-at-india-before-every-test-series-101798730176208.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "GILL",
+    "article_id": "A13",
+    "category": "sports",
+    "evidence": "Agarkar and his committee eventually settled on Shubman Gill.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+      "medium": "Surname of the captain Agarkar says is unburdened by leading India",
+      "hard": "Punjab batter atop the ODI rankings, with a fishy breather for a surname"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Captaincy hasn't weighed Shubman Gill down, his numbers speak for themselves: Ajit Agarkar",
+      "url": "https://www.hindustantimes.com/cricket/captaincy-hasnt-weighed-shubman-gill-down-his-numbers-speak-for-themselves-ajit-agarkar-101798725661669.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "A15",
+    "category": "entertainment",
+    "evidence": "King is directed by Siddharth Anand and marks the theatrical debut of Shah Rukh’s daughter Suhana Khan.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.875,
+    "clues": {
+      "easy": "Shah Rukh Khan's daughter, who makes her big-screen debut in King",
+      "medium": "First name of the star kid making her theatrical debut in King"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "King worldwide box office collection day 7: Shah Rukh Khan film finally crosses ₹400 crore, beats Happy New Year lifetime but lags 40% behind Jawan",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-7-shah-rukh-khan-suhana-khan-film-crosses-400-crore-siddharth-anand-beats-happy-new-year-jawan-pathaan-101798687377937.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "NOLAN",
+    "article_id": "A16",
+    "category": "entertainment",
+    "evidence": "If Christopher Nolan made a love story, this is what it would be like.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Christopher, the Inception director to whom Irandu Vaanam is being compared",
+      "medium": "Hollywood director's surname, invoked in praise of Tamil hit Irandu Vaanam"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Irandu Vaanam box office collection day 7: Vishnu Vishal and Mamitha Baiju-starrer beats lifetime haul of Youth, crosses ₹65 crore",
+      "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/irandu-vaanam-box-office-collection-day-7-vishnu-vishal-and-mamitha-baiju-starrer-beats-lifetime-haul-of-youth-crosses-65-crore-101798733829973.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "MONSTER",
+    "article_id": "A17",
+    "category": "entertainment",
+    "evidence": "Directed by Vamshi Paidipally and produced by Dil Raju, Monster also stars Nayanthara in the lead.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Frightening creature, and the title of Salman Khan's next action thriller",
+      "medium": "Beastly title of the Salman Khan film denying AI trickery",
+      "hard": "It will surely come in Kalyug, messiah or not; Frankenstein made one"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Makers of Salman Khan's Monster drop BTS clip of first glimpse to set the record straight on AI claims: ‘We never take our audience for granted’",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/makers-of-salman-khan-monster-drop-bts-clip-of-first-glimpse-to-set-the-record-straight-on-ai-claims-we-never-take-our-audience-for-granted-101798730465023.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "RAEES",
+    "article_id": "A18",
+    "category": "entertainment",
+    "evidence": "Pakistani actor Mahira Khan, who made her Bollywood debut with Raees in 2017",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "medium": "Mahira Khan's only Bollywood film, its title meaning 'wealthy'"
+    },
+    "access": {
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Mahira Khan says she rejected multiple Bollywood offers after debut with Raees; is unsure of returning if ban is lifted",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/mahira-khan-says-she-rejected-multiple-bollywood-offers-after-raees-debut-is-unsure-of-returning-if-ban-is-lifted-101798718183680.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "TROPHY",
+    "article_id": "A19",
+    "category": "entertainment",
+    "evidence": "receive the Bigg Boss trophy from Kichcha Sudeep",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.25,
+    "clues": {
+      "easy": "Winner's cup, such as Mukesh Gowda's from Bigg Boss Telugu",
+      "medium": "Silverware Mukesh Gowda took home after 105 days in Bigg Boss house",
+      "hard": "What a Mysore man once dreamed of receiving from Kichcha Sudeep; cabinet filler"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Bigg Boss Telugu 10 winner Mukesh Gowda faces flak for claiming he was targeted for being Kannadiga by co-contestants",
+      "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-telugu-10-winner-mukesh-gowda-faces-flak-for-claiming-he-was-targeted-for-being-kannadiga-by-co-contestants-101798714595045.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "IVANA",
+    "article_id": "A20",
+    "category": "entertainment",
+    "evidence": "Actor Ivana is engaged to her boyfriend, Rijin Sam.",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Love Today actress, single-named, now engaged to Rijin Sam",
+      "medium": "Stage name of Rijin Sam's fiancée, an actress: 'a vain' rearranged",
+      "hard": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+      "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "KOFFEE",
+    "article_id": "A21",
+    "category": "entertainment",
+    "evidence": "Karan announced that the ninth season of Koffee With Karan would be the last",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Karan Johar's talk-show brew, spelt with a K, now ending",
+      "medium": "Oddly spelt drink in the title of Karan Johar's farewell chat show",
+      "hard": "Misspelt beverage describing the couch a host will miss after nine seasons"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Karan Johar announces return to director’s chair in 2027, says he’ll miss Koffee With Karan and all its troubles",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-announces-return-to-director-s-chair-in-2027-says-he-ll-miss-koffee-with-karan-and-all-its-troubles-101798708709628.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "BERET",
+    "article_id": "A22",
+    "category": "entertainment",
+    "evidence": "Emily's figure wears a black-and-white checked blazer paired with a white top and a red beret.",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Flat round French cap, worn in red by Emily's wax figure",
+      "medium": "Very French headgear on Emily's new wax double in Paris",
+      "hard": "Red finishing touch to a checked blazer at Musée Grévin; Che wore one"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Lily Collins, Philippine Leroy-Beaulieu pose with their Emily in Paris wax figures in Paris",
+      "url": "https://www.hindustantimes.com/entertainment/web-series/lily-collins-philippine-leroy-beaulieu-pose-with-their-emily-in-paris-wax-figures-in-paris-101798706412338.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "THAILAND",
+    "article_id": "A23",
+    "category": "entertainment",
+    "evidence": "they land in Thailand to shoot a film on a shoestring budget",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Bangkok's country, where the ENE Repeat friends go to shoot a film",
+      "medium": "Southeast Asian country where ENE Repeat's broke buddies try filmmaking",
+      "hard": "Kingdom where four debt-ridden friends shoot on a shoestring, years after Goa"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "10 best underrated films of 2026: From Pyre to Babita Singh Reporting",
+      "url": "https://www.hindustantimes.com/entertainment/others/10-best-underrated-films-of-2026-from-pyre-to-babita-singh-reporting-101798636149601.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "GUJARAT",
+    "article_id": "A24",
+    "category": "entertainment",
+    "evidence": "Raees starred Shah Rukh as a bootlegger who builds an empire in Gujarat",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Ahmedabad's state, where Shah Rukh Khan's Raees built his bootlegging empire",
+      "medium": "Western state that is the setting for Rahul Dholakia's Raees",
+      "hard": "Dry state where a screen bootlegger refused to trade in religion"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rahul Dholakia invokes Raees line to back Shah Rukh Khan amid King row: ‘I don’t trade in religion'",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/rahul-dholakia-invokes-raees-line-to-back-shah-rukh-khan-amid-king-row-deepika-padukone-suhana-khan-101798698183293.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "RAMAYANA",
+    "article_id": "A25",
+    "category": "entertainment",
+    "evidence": "Pathbreaking would be the apt word to describe Nitesh Tiwari’s Ramayana.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "medium": "Ancient epic behind Nitesh Tiwari's record-budget Hindi film",
+      "hard": "Costliest Indian film yet, which leaves half its exiled prince's story untold"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "From a ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/the-10-best-indian-films-of-2026-satluj-balan-the-boy-assi-ikkis-main-vaapas-aaunga-dorothy-bethlehem-kudumba-unit-ramayana-makkal-kaavalan-angh-101798695142763.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "NEPOTISM",
+    "article_id": "A27",
+    "category": "entertainment",
+    "evidence": "The exchange brought the word ‘nepotism’ into popular discourse in Bollywood",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Favouring relatives, the charge Kangana Ranaut levelled at Karan Johar",
+      "medium": "Family favouritism; Kangana's famous Koffee With Karan accusation"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Kangana Ranaut calls Karan Johar a 'clown, sore loser’ over his claim that he refused to cut her nepotism remark from Koffee With Karan",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-calls-karan-johar-sore-loser-refused-to-cut-nepotism-remark-koffee-with-karan-season-9-101798689356794.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "TEHRAN",
+    "article_id": "A28",
+    "category": "entertainment",
+    "evidence": "His next release, Tehran, was a spy thriller that was released directly on ZEE5.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Iran's capital, and title of John Abraham's 2025 spy thriller",
+      "medium": "John Abraham spy thriller named after a West Asian capital",
+      "hard": "Capital title that skipped cinemas for ZEE5, with Manushi Chhillar co-starring"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "John Abraham calls AI a positive for film industry, says it can make a ₹100 crore film in ₹30 crore",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/john-abraham-calls-ai-a-positive-for-film-industry-says-it-can-make-a-100-crore-film-in-30-crore-bollywood-artificial-intelligence-101798688556030.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "MURMU",
+    "article_id": "A29",
+    "category": "politics",
+    "evidence": "President Droupadi Murmu has ordered Ashim Kumar Ghosh to cease holding office as Haryana governor",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Droupadi, the President who ended Ashim Kumar Ghosh's term as Haryana governor",
+      "medium": "President's surname on the order removing Haryana's governor",
+      "hard": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+      "url": "https://www.hindustantimes.com/india-news/haryana-governor-ashim-kumar-ghosh-ceases-office-with-immediate-effect-gulab-chand-kataria-steps-in-101798708161912.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "CENSUS",
+    "article_id": "A30",
+    "category": "politics",
+    "evidence": "Constituency boundaries will be based on the latest census published when the law came into force",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Official population count, whose latest figures will guide delimitation",
+      "medium": "Headcount that will shape India's new constituency boundaries",
+      "hard": "The 2011 one looks set to decide where Lok Sabha lines fall"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Ex-SC judge to head Delimitation Commission, CEC Gyanesh Kumar to serve as ex officio member",
+      "url": "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "THAROOR",
+    "article_id": "A32",
+    "category": "politics",
+    "evidence": "Congress MP Shashi Tharoor questioned how the commission could complete the delimitation exercise in less than two years",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Shashi, the wordy Congress MP questioning the Delimitation Commission's two-year deadline",
+      "hard": "Author-MP, surname, who suspects a six-year job done in two is predetermined"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Opposition targets govt over Delimitation Commission, Rahul Gandhi says CEC will ‘implement roadmap to ensure a BJP win’",
+      "url": "https://www.hindustantimes.com/india-news/weapon-to-steal-seats-opposition-targets-govt-over-delimitation-commission-questions-cec-gyanesh-kumars-role-101798693856934.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "GOA",
+    "article_id": "A33",
+    "category": "politics",
+    "evidence": "In Goa, the Goa Civil Code, derived from the Portuguese Civil Code of 1867",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "medium": "Tiny coastal state with a civil code long before Delhi's UCC plan",
+      "hard": "Where an 1867 Portuguese code still shapes marriage registration"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Delhi to focus on introduction of Uniform Civil Code next year: CM Rekha Gupta",
+      "url": "https://www.hindustantimes.com/india-news/delhi-to-focus-on-introduction-of-uniform-civil-code-next-year-cm-rekha-gupta-101798706066202.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "GDP",
+    "article_id": "A35",
+    "category": "business",
+    "evidence": "the country's gross domestic product (GDP) in real terms grew at a much lower pace",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Nation's total output, in short; India's grew 11.9 per cent in FY22",
+      "medium": "Broadest measure of the economy, in short, now recalculated back to 1951",
+      "hard": "Yardstick, in short, whose Covid-year fall is now 4.1 per cent, not 5.8"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "India’s GDP grew at fastest pace in 7 decades post-Covid, says govt data",
+      "url": "https://www.hindustantimes.com/business/indias-gdp-grew-at-fastest-pace-in-7-decades-post-covid-says-govt-data-101798730035254.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "NIFTY",
+    "article_id": "A36",
+    "category": "business",
+    "evidence": "The Nifty 50 edged up 0.01 per cent to 25,083.65",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "NSE's 50-share index, heading for its first annual loss in 11 years",
+      "medium": "Sensex's rival index, also down about 4 per cent in 2026",
+      "hard": "Skilful-sounding gauge that began 2026's last session barely above 25,000"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Indian markets flat on final trading day of 2026, set for first annual loss in 11 years",
+      "url": "https://www.hindustantimes.com/business/indian-markets-flat-on-final-trading-day-of-2026-set-for-first-annual-loss-in-11-years-101798695633961.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "RENAULT",
+    "article_id": "A38",
+    "category": "business",
+    "evidence": "A former CEO at French automaker Renault, de Meo was poached in September 2025",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "medium": "French carmaker that Kering's apologetic boss Luca de Meo used to run",
+      "hard": "Luca de Meo's diamond-badged employer before he moved to handbags"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "'Went too far': Gucci-owner Kering CEO apologises over client 'cows' jibe",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/31/went-too-far-gucci-owner-kering-ceo-apologises-over-client-cows-jibe",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "RUPEE",
+    "article_id": "A39",
+    "category": "business",
+    "evidence": "The rupee is set to end 2026 as one of the worst performing currencies among Asian peers.",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "India's currency, down 4 per cent against the dollar in 2026",
+      "medium": "Currency that fared second-worst in Asia in 2026, ahead of the rupiah",
+      "hard": "Hundred-paise unit that Axis Bank sees at 100 by December 2027"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.4,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rupee among Asia’s worst performers",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/31/rupee-among-asias-worst-performers",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "INTEL",
+    "article_id": "A41",
+    "category": "tech",
+    "evidence": "PCs, after many years, feel exciting again, with Intel having also solved a rather longstanding handheld gaming console conundrum.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Chipmaker of 'Inside' sticker fame, behind 2026's Panther Lake processors",
+      "medium": "US chipmaker that challenged AMD in handheld gaming consoles",
+      "hard": "Arc G3 maker whose name also means spies' information"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rewind 2026: PCs and foldables shine as AI boom drives up tech prices",
+      "url": "https://www.hindustantimes.com/india-news/rewind-2026-pcs-and-foldables-shine-as-ai-boom-drives-up-tech-prices-101798684680620.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "GROK",
+    "article_id": "A42",
+    "category": "tech",
+    "evidence": "He said Grok, the AI chatbot developed by his company xAI, was trained using about 130 trillion tokens.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Elon Musk's AI chatbot, in the news over Anthropic's technology",
+      "medium": "xAI's chatbot, whose engineers reportedly leaned on rival Claude"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+      "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "ALTMAN",
+    "article_id": "A43",
+    "category": "tech",
+    "evidence": "On December 23, OpenAI chief executive Sam Altman called this",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Sam, the OpenAI chief calling this an urgent moment for AI",
+      "medium": "Surname of ChatGPT's boss, who joined Suleyman in sounding the AI alarm",
+      "hard": "Surname of a chatbot boss who wants Washington to cap machine cleverness"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.8
+    },
+    "source": {
+      "title": "Microsoft AI head warns of ‘loss of control’ in 2027",
+      "url": "https://www.hindustantimes.com/world-news/microsoft-ai-head-warns-of-loss-of-control-in-2027-artificial-intelligence-mustafa-suleyman-101798679875020.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "SWEENEY",
+    "article_id": "A44",
+    "category": "tech",
+    "evidence": "Epic Games CEO Tim Sweeney believes artificial intelligence will not lead to a gaming industry dominated",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Tim, the Epic Games boss who says AI won't kill gaming"
+    },
+    "access": {
+      "easy": 1.0
+    },
+    "source": {
+      "title": "AI won't kill gaming with ‘quantity over quality’, says CEO behind Fortnite",
+      "url": "https://www.hindustantimes.com/trending/ai-wont-kill-gaming-with-quantity-over-quality-says-ceo-behind-fortnite-101798681026955.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "JAVA",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "A strong earthquake struck off Indonesia's East Java coast on Thursday",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.5,
+    "clues": {
+      "easy": "Indonesian island, home to Jakarta, shaken by a magnitude 6.0 earthquake",
+      "medium": "Indonesian island rattled by Thursday's quake, or a programming language",
+      "hard": "Island of Tulungagung, where coffee was interrupted; fittingly, it's slang for coffee"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Magnitude 6.0 earthquake strikes off Indonesia's Java island",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/31/magnitude-60-earthquake-strikes-off-indonesias-java-island",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "PARADE",
+    "article_id": "A47",
+    "category": "other",
+    "evidence": "Since its inception in 1890, the Rose Parade has usually showcased Southern California’s famously sunny weather",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Festive street procession, like Pasadena's flower-filled one delayed by a storm",
+      "medium": "Pasadena's rosy New Year procession, put off by weather"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Pasadena Rose Parade postponed for first time in history due to weather as California braces for powerful storm",
+      "url": "https://www.hindustantimes.com/world-news/us-news/pasadena-rose-parade-postponed-for-first-time-in-history-due-to-weather-as-california-braces-for-powerful-storm-101798679783649.html",
+      "published_date": "2026-12-31"
+    }
+  },
+  {
+    "answer": "TEXAS",
+    "article_id": "A47",
+    "category": "other",
+    "evidence": "The game is a College Football Playoff quarterfinal between Texas and Wake Forest.",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Lone Star State, whose college team meets Wake Forest in the Rose Bowl",
+      "medium": "US state whose football team plays in the Rose Bowl quarterfinal",
+      "hard": "Wake Forest's Rose Bowl rivals, nicknamed the Longhorns"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Pasadena Rose Parade postponed for first time in history due to weather as California braces for powerful storm",
+      "url": "https://www.hindustantimes.com/world-news/us-news/pasadena-rose-parade-postponed-for-first-time-in-history-due-to-weather-as-california-braces-for-powerful-storm-101798679783649.html",
+      "published_date": "2026-12-31"
+    }
+  }
+]

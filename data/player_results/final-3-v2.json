@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ALEENA"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "REELS"
+        },
+        {
+          "word": "6A",
+          "guess": "PANT"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "REEL"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": "MURMU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "REELS"
+        },
+        {
+          "word": "6A",
+          "guess": "PANT"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "5D",
+          "guess": "MURMU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SELFIE"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ALEENA"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "6A",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "5D",
+          "guess": "MURMU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "4D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "3A",
+          "guess": "ALENA"
+        },
+        {
+          "word": "2D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+]

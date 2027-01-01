@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "final-1-v1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "########B",
+    "####MESSI",
+    "##A###H#R",
+    "D#U###O#L",
+    "H#C###L#A",
+    "A#TEHRAN#",
+    "M#I###Y##",
+    "IPO######",
+    "##NADDA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BIRLA",
+      "clue": "Om, Lok Sabha Speaker who cautioned members against baseless allegations",
+      "level": "easy",
+      "candidate": {
+        "answer": "BIRLA",
+        "article_id": "A33",
+        "category": "politics",
+        "evidence": "Birla repeatedly tried to dissuade Gandhi.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Om, Lok Sabha Speaker who cautioned members against baseless allegations",
+          "medium": "Surname of the presiding officer who pulled up Rahul Gandhi over unproven claims",
+          "hard": "Rule 353 was his reminder; he shares a surname with a business dynasty"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "'Making baseless charges inappropriate': Speaker Om Birla after Rahul Gandhi's remarks on industrialists",
+          "url": "https://www.hindustantimes.com/india-news/making-baseless-charges-not-appropriate-speaker-om-birla-after-rahul-gandhi-remarks-on-industrialists-lok-sabha-adani-tribal-rights-land-101798529212595.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "MESSI",
+      "clue": "Lionel, Argentina's football great, who ended his international career in 2026",
+      "level": "easy",
+      "candidate": {
+        "answer": "MESSI",
+        "article_id": "A14",
+        "category": "sports",
+        "evidence": "Messi took Argentina to the 2026 World Cup final and left with a memorable farewell.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Lionel, Argentina's football great, who ended his international career in 2026",
+          "medium": "Surname of the forward who bowed out after taking Argentina to another final",
+          "hard": "Surname: he quit internationals in 2016, returned, and eventually left Scaloni tearful"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Year Ender 2026: Lionel Messi ends Argentina journey on his own terms; Cristiano Ronaldo leaves Portugal amid a storm",
+          "url": "https://www.hindustantimes.com/sports/football/year-ender-2026-lionel-messi-ends-argentina-journey-on-his-own-terms-cristiano-ronaldo-leaves-portugal-amid-a-storm-101798525443856.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SHOLAY",
+      "clue": "Title meaning embers; it lit the acting spark in a Telugu assistant director",
+      "level": "hard",
+      "candidate": {
+        "answer": "SHOLAY",
+        "article_id": "A17",
+        "category": "entertainment",
+        "evidence": "He also reveals how watching the iconic Sholay inspired him to become an actor",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "1975 classic with Gabbar Singh, the film that inspired Ravi Teja to act",
+          "medium": "Ramesh Sippy classic that made Ravi Teja want to become an actor",
+          "hard": "Title meaning embers; it lit the acting spark in a Telugu assistant director"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Chiranjeevi did not think Ravi Teja had the looks to become a hero when they first met",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-did-not-think-ravi-teja-had-the-looks-to-become-a-hero-when-they-first-met-101798553064745.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "AUCTION",
+      "clue": "Event with a hammer that had students jumping in Stubbs's university digs",
+      "level": "hard",
+      "candidate": {
+        "answer": "AUCTION",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "he was bought for R9.2 million by Sunrisers Eastern Cape at the 2022 auction",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Sale by bidding, like the one where Tristan Stubbs fetched R9.2 million",
+          "medium": "Bidding event that made young Tristan Stubbs South Africa's costliest cricketer",
+          "hard": "Event with a hammer that had students jumping in Stubbs's university digs"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Tristan Stubbs admits to have been under pressure to perform in inaugural SA20 after record price tag",
+          "url": "https://www.hindustantimes.com/cricket/tristan-stubbs-admits-to-have-been-under-pressure-to-perform-in-inaugural-sa20-after-record-price-tag-101798544886540.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "DHAMI",
+      "clue": "Surname hiding 'ham': he voiced hat-trick hopes around Saturday's Dehradun meeting",
+      "level": "hard",
+      "candidate": {
+        "answer": "DHAMI",
+        "article_id": "A31",
+        "category": "politics",
+        "evidence": "Dhami expressed confidence that the BJP would return to power for a third consecutive term.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Pushkar Singh, Uttarakhand chief minister confident of a third straight BJP term",
+          "medium": "Surname of the hill-state chief minister eyeing a BJP hat-trick in 2027",
+          "hard": "Surname hiding 'ham': he voiced hat-trick hopes around Saturday's Dehradun meeting"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "BJP appoints Ritu Khanduri Bhushan as Uttarakhand election campaign committee chairman ahead of 2027 Assembly polls",
+          "url": "https://www.hindustantimes.com/india-news/bjp-appoints-ritu-khanduri-bhushan-as-uttarakhand-election-campaign-committee-chairman-ahead-of-2027-assembly-polls-101798563626022.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "TEHRAN",
+      "clue": "ACP Rajeev Kumar's thriller shares its name with the Azadi Tower's city",
+      "level": "hard",
+      "candidate": {
+        "answer": "TEHRAN",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "John was most recently seen in Tehran, a 2025 Hindi-language spy thriller",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Iran's capital, and title of John Abraham's 2025 spy thriller",
+          "medium": "John Abraham's 2025 spy thriller, named after a Persian-speaking capital",
+          "hard": "ACP Rajeev Kumar's thriller shares its name with the Azadi Tower's city"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "John Abraham gets emotional as he reveals about his mother’s dementia, says it is heartbreaking that she no longer recognises him",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/john-abraham-gets-emotional-as-he-reveals-about-his-mother-s-dementia-says-it-is-heartbreaking-that-she-no-longer-recognises-him-101798513000699.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "IPO",
+      "clue": "Company's stock market debut, in short; Anthropic completed a record one in November",
+      "level": "easy",
+      "candidate": {
+        "answer": "IPO",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "The company has seen explosive growth this year and completed a record IPO in November.",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 4,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Company's stock market debut, in short; Anthropic completed a record one in November",
+          "medium": "Anthropic's record-breaking November share sale, in short",
+          "hard": "November milestone, in short, since which Claude's maker has gained around 90%"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.6,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Anthropic to delete user data collected in Claude Desktop fraud test after privacy backlash",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-to-delete-user-data-collected-in-claude-desktop-fraud-test-after-privacy-backlash-101798560335767.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NADDA",
+      "clue": "Minister, by surname, who cited 'Himachalvasi' to defend a disputed word",
+      "level": "hard",
+      "candidate": {
+        "answer": "NADDA",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Nadda on Tuesday pushed back against the Congress charge",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "JP, Union health minister, who defended the term 'Vanvasi' in Parliament",
+          "medium": "Surname of the BJP minister who sparred with Kharge over 'Vanvasi'",
+          "hard": "Minister, by surname, who cited 'Himachalvasi' to defend a disputed word"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "‘My community is ruined’: Kharge slams RSS, alleges tribals facing pressure in BJP-ruled states",
+          "url": "https://www.hindustantimes.com/india-news/my-community-is-ruined-kharge-slams-rss-alleges-tribals-facing-pressure-in-bjp-ruled-states-101798549652169.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.62,
+    "entertainment_fan": 5.92,
+    "current_affairs_fan": 6.01
+  }
+}

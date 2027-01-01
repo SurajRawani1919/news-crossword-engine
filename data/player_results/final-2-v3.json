@@ -1,0 +1,339 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHRAVANI"
+        },
+        {
+          "word": "6D",
+          "guess": "WICK"
+        },
+        {
+          "word": "3A",
+          "guess": "BUSEY"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KAPIL"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "6D",
+          "guess": "BAIL"
+        },
+        {
+          "word": "1D",
+          "guess": "MULL"
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "2D",
+          "guess": "PANIPAT"
+        },
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "1D",
+          "guess": "MUSE"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "6D",
+          "guess": "BAIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "3A",
+          "guess": "SEEBUS"
+        },
+        {
+          "word": "6D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "1D",
+          "guess": "MULL"
+        },
+        {
+          "word": "7A",
+          "guess": "HARSHITA"
+        },
+        {
+          "word": "2D",
+          "guess": "FLODDEN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CHAND"
+        },
+        {
+          "word": "6D",
+          "guess": "WICK"
+        },
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "1D",
+          "guess": "MULL"
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "3A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "2D",
+          "guess": "PANIPAT"
+        },
+        {
+          "word": "1D",
+          "guess": "MUSE"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "6D",
+          "guess": "FALL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "3A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "6D",
+          "guess": "RAIN"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "1D",
+          "guess": "MUSE"
+        },
+        {
+          "word": "2D",
+          "guess": "SALAMIS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHMIKA"
+        },
+        {
+          "word": "6D",
+          "guess": "BAIL"
+        },
+        {
+          "word": "1D",
+          "guess": "MUSE"
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BAT"
+        },
+        {
+          "word": "3A",
+          "guess": "BASSI"
+        },
+        {
+          "word": "1A",
+          "guess": "MISRI"
+        },
+        {
+          "word": "1D",
+          "guess": "MUSE"
+        },
+        {
+          "word": "2D",
+          "guess": "PANIPAT"
+        },
+        {
+          "word": "4D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "6D",
+          "guess": "WKTS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+]

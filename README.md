@@ -22,17 +22,17 @@ pip install -r requirements.txt
 
 python main.py train --rounds 5   # all five rounds, no input needed
 python main.py evaluate --puzzles 3   # three unseen days, ending yesterday
-python main.py control            # the same days with an untrained creator
+python main.py control            # trained against untrained creator, same days
 python main.py validate           # check_puzzle.py on every puzzle
 python main.py report             # rewrites docs/results.md
 pytest -v
 ```
 
-This repository already contains a finished run, so `train` and `evaluate` report the saved results. To run from scratch use `python main.py train --rounds 5 --fresh`, which moves the old run to `data/archive`. `--submission-date YYYY-MM-DD` fixes the dates: the final puzzles use the three days before it, and training uses the five days before those. A stopped run continues where it left off.
+This repository already contains a finished run, so `train` and `evaluate` report the saved results. To run from scratch use `python main.py train --rounds 5 --fresh`, which moves the old run to `data/archive`. `--submission-date YYYY-MM-DD` fixes the dates: the final puzzles use the three days before it. Training uses five earlier days, with a five-day gap in between (19–23 December for a 1 January submission), because those gap days were used while designing the system. A stopped run continues where it left off.
 
 `python main.py rollback 3` restores the strategy saved after round 3.
 
-One puzzle takes about four minutes and about $1.65 of Claude usage at list prices, nearly all of it the creator.
+In the saved run, collecting news and training took 34 minutes and $9.77 of Claude usage at list prices. The three final puzzles took 6 minutes and $5.59, and the comparison cost $5.87.
 
 ## How it works
 
@@ -41,7 +41,8 @@ flowchart TD
     A[Publishers' daily archives] --> B[Edition: about 45 dated, de-duplicated articles]
     B --> C[LLM proposes 42 answers<br/>Python checks each is printed in its article]
     C --> D[LLM writes easy, medium and hard clues<br/>second LLM pass checks them against the article]
-    D --> E[Backtracking and local search<br/>choose grid and clue levels]
+    D --> T[Test solver tries every clue<br/>from headlines alone]
+    T --> E[Backtracking and local search<br/>choose grid and clue levels]
     M[Learned player model<br/>and clue lessons] --> D
     M --> E
     E --> F[Validated puzzle]
@@ -74,6 +75,8 @@ Full article text belongs to the publishers, so it is kept out of Git. `data/new
 
 The LLM suggests answers and must quote the sentence each one comes from. Python then rejects anything that is not 3 to 9 letters, not printed in the article, not backed by a real quote, or a repeat of another answer. Each surviving answer gets three clues of different difficulty. A separate pass scores them for grounding, clarity, ambiguity and relevance, and weak ones are dropped.
 
+A test solver then tries each remaining clue five times, seeing only the day's headlines, the clue and the answer's length. How often it succeeds tells the creator how open the clue is to someone who did not read the story. The test solver belongs to the creator and never sees the players' results.
+
 ### Grid
 
 Filling the grid is a [constraint satisfaction problem](https://en.wikipedia.org/wiki/Constraint_satisfaction_problem). [Backtracking](https://en.wikipedia.org/wiki/Backtracking) with random restarts places eight words so that letters agree and no two words touch except where they cross. A local search then swaps one to three words at a time, over 3,000 steps, keeping whatever brings the predicted scores closer to target. A second validator, written separately, checks the result.
@@ -90,7 +93,9 @@ Everyone sees every headline. A player picks the clue it is surest of, makes one
 
 ### Learning
 
-The creator keeps a small [logistic regression](https://en.wikipedia.org/wiki/Logistic_regression) that estimates the chance that a given persona solves a given word. Its inputs are whether the topic is the persona's own, whether the answer was in the headline, how hard the clue is, whether it is a name, how familiar it is, and how many of its letters are crossed. It starts out knowing nothing: every word is assumed to be solved 5.5 times in 8.
+The creator keeps a small [logistic regression](https://en.wikipedia.org/wiki/Logistic_regression) that estimates the chance that a given persona solves a given word. It has four weights: a base rate, whether the topic is the persona's own, how often the test solver got the clue (for other personas' topics), and how hard the clue is. It starts out knowing nothing: every word is assumed to be solved 5.5 times in 8.
+
+In training each persona plays each puzzle three times, with no memory between games, so that luck counts for less.
 
 After each round:
 
@@ -115,7 +120,8 @@ Files follow `sample_puzzle.json` exactly. Two details:
 ## Known limits and next steps
 
 - LLM replies vary, so a fresh run gives different puzzles. The grid search is seeded, and every intermediate file is saved.
-- Five rounds give 120 persona-word results, which is little. More rounds, or several plays per puzzle, would sharpen the model.
+- Five rounds cover only 40 grid words, so the model knows little about which words are hard. More days would help more than more games.
+- The player and the test solver use the same model family, so the test solver is a better guide to this player than it would be to people.
 - Both sources are Indian and in English. A third source would protect against a site change.
 - The three clue levels are the LLM's own judgement. Real solve times would calibrate them better.
 

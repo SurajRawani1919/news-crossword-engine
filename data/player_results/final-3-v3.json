@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3A",
+          "guess": "OFFICE"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "5A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MAHARAJA"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "MAJHI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SHIELD"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BARNES"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "7A",
+          "guess": "DRAMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SHIELD"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "MAJHI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ROOTS"
+        },
+        {
+          "word": "3A",
+          "guess": "BIKE"
+        },
+        {
+          "word": "5A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "3A",
+          "guess": "PLAQUE"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PIPER"
+        },
+        {
+          "word": "3A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5A",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PADMAS"
+        },
+        {
+          "word": "5A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "6A",
+          "guess": "GROK"
+        },
+        {
+          "word": "1D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "BAHUBALI"
+        },
+        {
+          "word": "7A",
+          "guess": "IVANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+]

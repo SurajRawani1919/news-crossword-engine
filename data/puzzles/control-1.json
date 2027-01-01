@@ -1,0 +1,290 @@
+{
+  "puzzle_id": "control-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#S###G###",
+    "#U##COAL#",
+    "#H###L###",
+    "#AMBEDKAR",
+    "#N####A#A",
+    "#A####B#B",
+    "##MESSI#A",
+    "######N#D",
+    "###HASINA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SUHANA",
+      "clue": "Star kid sharing the screen with her father in King",
+      "level": "medium",
+      "candidate": {
+        "answer": "SUHANA",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "marks the theatrical debut of his daughter Suhana Khan",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Shah Rukh Khan's daughter, making her big-screen debut in King",
+          "medium": "Star kid sharing the screen with her father in King",
+          "hard": "Debutante praised with Abhishek and Anil, though the screenplay drew flak"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 5: Shah Rukh Khan film crosses ₹350 crore, still 30% behind the pace of Jawan, Pathaan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-5-shah-rukh-khan-film-crosses-rs-350-crore-still-30-behind-the-pace-of-jawan-pathaan-101798522365070.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "GOLD",
+      "clue": "Precious yellow metal that lost its safe-haven shine in 2026",
+      "level": "easy",
+      "candidate": {
+        "answer": "GOLD",
+        "article_id": "A39",
+        "category": "business",
+        "evidence": "gold is on pace for its worst year in more than a decade",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Precious yellow metal that lost its safe-haven shine in 2026",
+          "medium": "Metal that moved like a share in 2026, not a shelter",
+          "hard": "It topped $5,500 an ounce in January, then tumbled over 30%"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
+          "url": "https://www.hindustantimes.com/business/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-101798517238016.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "COAL",
+      "clue": "Black fuel that reached India's power plants in record quantity",
+      "level": "easy",
+      "candidate": {
+        "answer": "COAL",
+        "article_id": "A37",
+        "category": "business",
+        "evidence": "Total coal stocks at thermal power plants stood at 27.214 MT as of December 27",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Black fuel that reached India's power plants in record quantity",
+          "medium": "Thermal plants got a record daily delivery of this fuel",
+          "hard": "About 482 rakes a day carried it to the power sector in December"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Coal supply to power plants hits record 2.778 MT in a day; stocks cross 27 MT",
+          "url": "https://www.hindustantimes.com/business/coal-supply-to-power-plants-hits-record-2-778-mt-in-a-day-stocks-cross-27-mt-101798538326340.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "AMBEDKAR",
+      "clue": "He challenged Gandhi's term 'Harijan' at Yerwada Jail, Kharge recalled",
+      "level": "hard",
+      "candidate": {
+        "answer": "AMBEDKAR",
+        "article_id": "A32",
+        "category": "politics",
+        "evidence": "a conversation between Ambedkar and Mahatma Gandhi at Yerwada Jail during the Poona Pact",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Dalit icon whose oft-repeated name set Kharge against Shah",
+          "hard": "He challenged Gandhi's term 'Harijan' at Yerwada Jail, Kharge recalled"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "‘Have you reached heaven?’ Mallikarjun Kharge hits back at Amit Shah over Ambedkar remarks",
+          "url": "https://www.hindustantimes.com/india-news/have-you-reached-heaven-mallikarjun-kharge-hits-back-at-amit-shah-over-ambedkar-remarks-bjp-congress-rajya-sabha-101798533795120.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "KABINI",
+      "clue": "Holiday spot where Virat and Anushka's car was surrounded by fans",
+      "level": "medium",
+      "candidate": {
+        "answer": "KABINI",
+        "article_id": "A27",
+        "category": "entertainment",
+        "evidence": "were recently mobbed by fans during their holiday in Kabini",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.875,
+        "clues": {
+          "medium": "Holiday spot where Virat and Anushka's car was surrounded by fans",
+          "hard": "Vamika and Akaay were reportedly left scared on a family trip here"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sharma-after-kabini-incident-calls-cricketer-inspirational-8-years-after-criticising-him-101798509602688.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "RABADA",
+      "clue": "South African pace ace Kagiso, who helped rout England in the second Test",
+      "level": "easy",
+      "candidate": {
+        "answer": "RABADA",
+        "article_id": "A5",
+        "category": "sports",
+        "evidence": "Rabada started the collapse when he took three wickets in his opening spell",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "South African pace ace Kagiso, who helped rout England in the second Test",
+          "medium": "Proteas quick who shared the wrecking of England with Nortje",
+          "hard": "He removed Gay and Smith with successive deliveries"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.8,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "South Africa blow away England to win 2nd Test and square series",
+          "url": "https://www.hindustantimes.com/cricket/south-africa-blow-away-england-to-win-2nd-test-and-square-series-101798549699394.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "MESSI",
+      "clue": "Football great who bowed out in 2026 more happily than Ronaldo",
+      "level": "medium",
+      "candidate": {
+        "answer": "MESSI",
+        "article_id": "A14",
+        "category": "sports",
+        "evidence": "Messi took Argentina to the 2026 World Cup final and left with a memorable farewell.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Argentina football legend who ended his international career in 2026",
+          "medium": "Football great who bowed out in 2026 more happily than Ronaldo",
+          "hard": "He first quit international duty in 2016, then returned for another decade"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Year Ender 2026: Lionel Messi ends Argentina journey on his own terms; Cristiano Ronaldo leaves Portugal amid a storm",
+          "url": "https://www.hindustantimes.com/sports/football/year-ender-2026-lionel-messi-ends-argentina-journey-on-his-own-terms-cristiano-ronaldo-leaves-portugal-amid-a-storm-101798525443856.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "HASINA",
+      "clue": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+      "level": "easy",
+      "candidate": {
+        "answer": "HASINA",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "Hasina sought to return to Bangladesh via the Petrapole border post in West Bengal",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Former Bangladesh prime minister Sheikh ___, turned back at the border",
+          "medium": "Ex-prime minister whose bid to go home has Delhi and Dhaka sparring",
+          "hard": "She found the gates locked at Petrapole on December 28"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties",
+          "url": "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

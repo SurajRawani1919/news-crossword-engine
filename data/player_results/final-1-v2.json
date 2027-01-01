@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "NADDA"
+        },
+        {
+          "word": "5A",
+          "guess": "DHAMI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "NADDA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "DHAMI"
+        },
+        {
+          "word": "4A",
+          "guess": "WAUGH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SHAMI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "NADDA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NADDA"
+        },
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "DHAMI"
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SHOLAY"
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "3D",
+          "guess": "NADDA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROADIES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "DHAMI"
+        },
+        {
+          "word": "4A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "HOEDOWN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+]

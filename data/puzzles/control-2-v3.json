@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "control-2-v3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "#######M#",
+    "BAVUMA#I#",
+    "#####U#S#",
+    "#M#K#CAR#",
+    "SEBI#T#I#",
+    "#T#N#I###",
+    "#A#GROK##",
+    "#####N###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "MISRI",
+      "clue": "Outgoing top diplomat who has made way for Pavan Kapoor",
+      "level": "medium",
+      "candidate": {
+        "answer": "MISRI",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Veteran diplomat Pavan Kapoor took over as foreign secretary on Wednesday, replacing Vikram Misri",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Vikram, the foreign secretary who has handed over to Pavan Kapoor",
+          "medium": "Outgoing top diplomat who has made way for Pavan Kapoor",
+          "hard": "Once private secretary to three prime ministers, he earned Jaishankar's praise on Tuesday"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.2,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Senior diplomat Pavan Kapoor assumes charge as new foreign secretary",
+          "url": "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BAVUMA",
+      "clue": "Temba, South Africa's captain, now second among Test batters",
+      "level": "easy",
+      "candidate": {
+        "answer": "BAVUMA",
+        "article_id": "A4",
+        "category": "sports",
+        "evidence": "South Africa captain Temba Bavuma jumped two spots to take the second position in the ICC Test rankings",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Temba, South Africa's captain, now second among Test batters",
+          "medium": "South Africa's skipper, now with only Joe Root above him in Tests",
+          "hard": "Scores of 84 and 56 helped him displace Harry Brook"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Vaibhav Sooryavanshi breaks into ICC T20I top 15 after 27-place jump; Temba Bavuma rises to career-best No. 2 in Test",
+          "url": "https://www.hindustantimes.com/cricket/vaibhav-sooryavanshi-breaks-into-icc-t20i-top-15-after-27-place-jump-temba-bavuma-rises-to-career-best-no-2-in-test-101798627534684.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "AUCTION",
+      "clue": "Eighteen offers for one item here, all to help a Karachi hospital",
+      "level": "hard",
+      "candidate": {
+        "answer": "AUCTION",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "The bidding intensified considerably in the final days of the auction.",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Sale to the highest bidder, where Imran Khan's signed bat fetched $651,000",
+          "medium": "Charity event where Imran's autographed bat went under the hammer",
+          "hard": "Eighteen offers for one item here, all to help a Karachi hospital"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Imran Khan's signed bat attracts staggering $651,000 bid at charity auction, winning bidder gets emptional",
+          "url": "https://www.hindustantimes.com/cricket/imran-khans-signed-bat-attracts-staggering-651-000-bid-at-charity-auction-winning-bidder-gets-emptional-101798648364877.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "META",
+      "clue": "It bought 49% of Scale AI and now offers Muse",
+      "level": "hard",
+      "candidate": {
+        "answer": "META",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "Alexandr Wang is an American AI engineer and entrepreneur currently associated with Meta.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Facebook's parent company, whose AI chief Alexandr Wang has apologised",
+          "medium": "Zuckerberg's company, left red-faced by its AI chief's leaked remarks",
+          "hard": "It bought 49% of Scale AI and now offers Muse"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+          "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "KING",
+      "clue": "Suhana's big-screen debut, with brother Aryan in an uncredited cameo",
+      "level": "hard",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "Shah Rukh Khan proved that he is still the star to beat at the Hindi box office by delivering yet another impressive start with King.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Chess piece, or Shah Rukh Khan's new film nearing ₹400 crore",
+          "medium": "Shah Rukh's royal new release, already past Dilwale's lifetime total",
+          "hard": "Suhana's big-screen debut, with brother Aryan in an uncredited cameo"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross ₹400 crore amid slowdown",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-slowdown-400-crore-siddharth-anand-dilwale-happy-new-year-jawan-pathaan-101798602543243.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "CAR",
+      "clue": "Two hours of persuasion spared a filmmaker this; he already had one",
+      "level": "hard",
+      "candidate": {
+        "answer": "CAR",
+        "article_id": "A27",
+        "category": "entertainment",
+        "evidence": "Chiranjeevi offered to gift him a car",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.416666666666667,
+        "clues": {
+          "easy": "Four-wheeler Chiranjeevi offered director Bobby Kolli, who politely declined",
+          "medium": "Chiranjeevi's wheely generous gift offer, which Bobby Kolli refused",
+          "hard": "Two hours of persuasion spared a filmmaker this; he already had one"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Chiranjeevi offered Bobby Kolli a car after Waltair Veerayya's ₹200 crore success, director reveals he turned it down",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-offered-bobby-kolli-a-car-after-waltair-veerayya-200-crore-success-director-reveals-he-turned-it-down-101798602413435.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SEBI",
+      "clue": "India's stock market regulator, in short, tightening property rules for its staff",
+      "level": "easy",
+      "candidate": {
+        "answer": "SEBI",
+        "article_id": "A35",
+        "category": "business",
+        "evidence": "The Securities and Exchange Board of India (SEBI) has tightened rules governing property transactions by its employees",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "India's stock market regulator, in short, tightening property rules for its staff",
+          "medium": "Market watchdog, in short, now policing its own staff's property deals",
+          "hard": "In short, its new Regulation 65A sends staff to an ethics office first"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.6
+        },
+        "source": {
+          "title": "SEBI tightens property transaction rules for employees, mandates prior nod for dealings with official contacts",
+          "url": "https://www.hindustantimes.com/business/sebi-tightens-property-transaction-rules-for-employees-mandates-prior-nod-for-dealings-with-official-contacts-101798627891429.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "GROK",
+      "clue": "Musk's chatbot, whose trainers have lost access to Claude",
+      "level": "medium",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "had secretly used the technology to train Grok, a rival AI chatbot developed by xAI",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+          "medium": "Musk's chatbot, whose trainers have lost access to Claude",
+          "hard": "Distillation of a competitor's answers reportedly helped school this xAI product"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

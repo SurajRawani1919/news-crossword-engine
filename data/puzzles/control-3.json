@@ -1,0 +1,290 @@
+{
+  "puzzle_id": "control-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##I######",
+    "GOVERNOR#",
+    "I#A#A#L#T",
+    "L#N#E#Y#E",
+    "L#A#E#M#L",
+    "####S#P#U",
+    "#####KING",
+    "######C#U",
+    "#CENSUS##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "IVANA",
+      "clue": "Stage name Aleena Shaji adopted when director Bala wanted something easier",
+      "level": "hard",
+      "candidate": {
+        "answer": "IVANA",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Actor Ivana is engaged to her boyfriend, Rijin Sam.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Love Today actress who just got engaged to Rijin Sam",
+          "medium": "Tamil film star, known by one name, newly engaged to Rijin Sam",
+          "hard": "Stage name Aleena Shaji adopted when director Bala wanted something easier"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.4
+        },
+        "source": {
+          "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "GOVERNOR",
+      "clue": "One gets five years under Article 156; a Kolkata academic lasted under two",
+      "level": "hard",
+      "candidate": {
+        "answer": "GOVERNOR",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "Punjab governor Gulab Chand Kataria has been appointed to discharge the functions of the Haryana governor",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "State's constitutional head, like the one Haryana just lost",
+          "medium": "Raj Bhavan resident; Punjab's is now covering for Haryana's too",
+          "hard": "One gets five years under Article 156; a Kolkata academic lasted under two"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+          "url": "https://www.hindustantimes.com/india-news/haryana-governor-ashim-kumar-ghosh-ceases-office-with-immediate-effect-gulab-chand-kataria-steps-in-101798708161912.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "GILL",
+      "clue": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+      "level": "easy",
+      "candidate": {
+        "answer": "GILL",
+        "article_id": "A13",
+        "category": "sports",
+        "evidence": "Agarkar and his committee eventually settled on Shubman Gill.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+          "medium": "India captain whose batting hasn't suffered from leadership, says Agarkar",
+          "hard": "Punjab batter handed the Test reins weeks before the 2025 England tour"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Captaincy hasn't weighed Shubman Gill down, his numbers speak for themselves: Ajit Agarkar",
+          "url": "https://www.hindustantimes.com/cricket/captaincy-hasnt-weighed-shubman-gill-down-his-numbers-speak-for-themselves-ajit-agarkar-101798725661669.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "RAEES",
+      "clue": "Its heroine couldn't travel to India to promote it in 2017",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAEES",
+        "article_id": "A18",
+        "category": "entertainment",
+        "evidence": "Pakistani actor Mahira Khan, who made her Bollywood debut with Raees in 2017",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Mahira Khan's only Bollywood film, after which she refused further offers",
+          "hard": "Its heroine couldn't travel to India to promote it in 2017"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Mahira Khan says she rejected multiple Bollywood offers after debut with Raees; is unsure of returning if ban is lifted",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/mahira-khan-says-she-rejected-multiple-bollywood-offers-after-raees-debut-is-unsure-of-returning-if-ban-is-lifted-101798718183680.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "OLYMPICS",
+      "clue": "India's cricketers have booked their tickets to this Los Angeles sporting extravaganza",
+      "level": "medium",
+      "candidate": {
+        "answer": "OLYMPICS",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "The men's and the women's Indian cricket teams have both qualified for the 2028 Los Angeles Olympics.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Global Games where India's cricketers will play in Los Angeles in 2028",
+          "medium": "India's cricketers have booked their tickets to this Los Angeles sporting extravaganza",
+          "hard": "Pomona's Fairgrounds will stage bat-and-ball battles during these"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "India's men's and women's cricket teams qualify for 2028 Los Angeles Olympics",
+          "url": "https://www.hindustantimes.com/cricket/indias-mens-and-womens-cricket-teams-qualify-for-2028-los-angeles-olympics-101798724757525.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "TELUGU",
+      "clue": "It gave a Mysore star his livelihood, though he isn't fluent in it",
+      "level": "hard",
+      "candidate": {
+        "answer": "TELUGU",
+        "article_id": "A19",
+        "category": "entertainment",
+        "evidence": "The recently concluded Bigg Boss Telugu 10 saw TV actor Mukesh Gowda being crowned the winner",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Language of the Bigg Boss edition won by Kannadiga actor Mukesh Gowda",
+          "hard": "It gave a Mysore star his livelihood, though he isn't fluent in it"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Bigg Boss Telugu 10 winner Mukesh Gowda faces flak for claiming he was targeted for being Kannadiga by co-contestants",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-telugu-10-winner-mukesh-gowda-faces-flak-for-claiming-he-was-targeted-for-being-kannadiga-by-co-contestants-101798714595045.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Monarch, and title of Shah Rukh Khan's latest film, past ₹400 crore",
+      "level": "easy",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "King is directed by Siddharth Anand and marks the theatrical debut of",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Monarch, and title of Shah Rukh Khan's latest film, past ₹400 crore",
+          "medium": "Shah Rukh's regal release tops ₹400 crore but trails Jawan",
+          "hard": "Suhana Khan's theatrical debut, with brother Aryan in a post-credits surprise"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 7: Shah Rukh Khan film finally crosses ₹400 crore, beats Happy New Year lifetime but lags 40% behind Jawan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-7-shah-rukh-khan-suhana-khan-film-crosses-400-crore-siddharth-anand-beats-happy-new-year-jawan-pathaan-101798687377937.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CENSUS",
+      "clue": "The 2011 one looks set to shape the new constituency boundaries",
+      "level": "hard",
+      "candidate": {
+        "answer": "CENSUS",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Constituency boundaries will be based on the latest census published when the law came into force",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Official population count that will guide India's redrawn constituencies",
+          "medium": "Delimitation panel will lean on this national headcount to redraw seats",
+          "hard": "The 2011 one looks set to shape the new constituency boundaries"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Ex-SC judge to head Delimitation Commission, CEC Gyanesh Kumar to serve as ex officio member",
+          "url": "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

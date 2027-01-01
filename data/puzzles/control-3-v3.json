@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "control-3-v3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "GROK#####",
+    "#A#IYER##",
+    "#M#N#####",
+    "#A#G###C#",
+    "#Y##G##E#",
+    "#A##IVANA",
+    "INTEL##S#",
+    "#A##L##U#",
+    "#######S#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GROK",
+      "clue": "Musk's AI chatbot, in the news amid the Anthropic access row",
+      "level": "easy",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He said Grok, the AI chatbot developed by his company xAI, was trained using about 130 trillion tokens.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Musk's AI chatbot, in the news amid the Anthropic access row",
+          "medium": "Claude's chatty rival from the Musk stable, as Anthropic dispute ends",
+          "hard": "About 130 trillion tokens went into training it"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+          "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RAMAYANA",
+      "clue": "Valmiki's epic, now India's most expensive film",
+      "level": "easy",
+      "candidate": {
+        "answer": "RAMAYANA",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "But beyond the sparkly visuals, Ramayana had heart, too.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Valmiki's epic, now India's most expensive film",
+          "medium": "Ancient epic turned costly screen spectacle, among 2026's best Indian films",
+          "hard": "Nitesh Tiwari told only half of this in three hours"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "From a ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/the-10-best-indian-films-of-2026-satluj-balan-the-boy-assi-ikkis-main-vaapas-aaunga-dorothy-bethlehem-kudumba-unit-ramayana-makkal-kaavalan-angh-101798695142763.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KING",
+      "clue": "Shah Rukh's regal release tops ₹400 crore but trails Jawan",
+      "level": "medium",
+      "candidate": {
+        "answer": "KING",
+        "article_id": "A15",
+        "category": "entertainment",
+        "evidence": "King is directed by Siddharth Anand and marks the theatrical debut of",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Monarch, and title of Shah Rukh Khan's latest film, past ₹400 crore",
+          "medium": "Shah Rukh's regal release tops ₹400 crore but trails Jawan",
+          "hard": "Suhana Khan's theatrical debut, with brother Aryan in a post-credits surprise"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "King worldwide box office collection day 7: Shah Rukh Khan film finally crosses ₹400 crore, beats Happy New Year lifetime but lags 40% behind Jawan",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-7-shah-rukh-khan-suhana-khan-film-crosses-400-crore-siddharth-anand-beats-happy-new-year-jawan-pathaan-101798687377937.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "IYER",
+      "clue": "Shreyas, who replaced Suryakumar Yadav as India's T20I captain",
+      "level": "easy",
+      "candidate": {
+        "answer": "IYER",
+        "article_id": "A8",
+        "category": "sports",
+        "evidence": "Shreyas Iyer took over as captain, with Tilak Varma as his deputy.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Shreyas, who replaced Suryakumar Yadav as India's T20I captain",
+          "medium": "Batter handed Suryakumar's T20I captaincy in one of 2026's big calls",
+          "hard": "His reign began with a 2-0 loss in Ireland, Tilak Varma his deputy"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+          "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "CENSUS",
+      "clue": "Delimitation panel will lean on this national headcount to redraw seats",
+      "level": "medium",
+      "candidate": {
+        "answer": "CENSUS",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Constituency boundaries will be based on the latest census published when the law came into force",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Official population count that will guide India's redrawn constituencies",
+          "medium": "Delimitation panel will lean on this national headcount to redraw seats",
+          "hard": "The 2011 one looks set to shape the new constituency boundaries"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Ex-SC judge to head Delimitation Commission, CEC Gyanesh Kumar to serve as ex officio member",
+          "url": "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "India captain whose batting hasn't suffered from leadership, says Agarkar",
+      "level": "medium",
+      "candidate": {
+        "answer": "GILL",
+        "article_id": "A13",
+        "category": "sports",
+        "evidence": "Agarkar and his committee eventually settled on Shubman Gill.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+          "medium": "India captain whose batting hasn't suffered from leadership, says Agarkar",
+          "hard": "Punjab batter handed the Test reins weeks before the 2025 England tour"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Captaincy hasn't weighed Shubman Gill down, his numbers speak for themselves: Ajit Agarkar",
+          "url": "https://www.hindustantimes.com/cricket/captaincy-hasnt-weighed-shubman-gill-down-his-numbers-speak-for-themselves-ajit-agarkar-101798725661669.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "IVANA",
+      "clue": "Stage name Aleena Shaji adopted when director Bala wanted something easier",
+      "level": "hard",
+      "candidate": {
+        "answer": "IVANA",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Actor Ivana is engaged to her boyfriend, Rijin Sam.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Love Today actress who just got engaged to Rijin Sam",
+          "medium": "Tamil film star, known by one name, newly engaged to Rijin Sam",
+          "hard": "Stage name Aleena Shaji adopted when director Bala wanted something easier"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.4
+        },
+        "source": {
+          "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "INTEL",
+      "clue": "Chipmaker of Core processors that helped make PCs exciting again in 2026",
+      "level": "easy",
+      "candidate": {
+        "answer": "INTEL",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "PCs, after many years, feel exciting again, with Intel having also solved a rather longstanding handheld gaming console conundrum.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Chipmaker of Core processors that helped make PCs exciting again in 2026",
+          "medium": "Chip giant whose comeback helped PCs shine in 2026",
+          "hard": "Its Panther Lake series gave AMD a fight in handheld gaming"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rewind 2026: PCs and foldables shine as AI boom drives up tech prices",
+          "url": "https://www.hindustantimes.com/india-news/rewind-2026-pcs-and-foldables-shine-as-ai-boom-drives-up-tech-prices-101798684680620.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

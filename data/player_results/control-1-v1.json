@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        },
+        {
+          "word": "5D",
+          "guess": "VARANASI"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": "BAGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        },
+        {
+          "word": "5D",
+          "guess": "VARANASI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "VARANASI"
+        },
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        },
+        {
+          "word": "1D",
+          "guess": "BAGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "5D",
+          "guess": "VARANASI"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COAL"
+        },
+        {
+          "word": "6A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KABINI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+]

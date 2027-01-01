@@ -1,0 +1,294 @@
+{
+  "puzzle_id": "final-1-v3",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##A#A###A",
+    "##L#NEHRU",
+    "##P#A###C",
+    "##H#N###T",
+    "#NADDA##I",
+    "##B###S#O",
+    "#TEHRAN#N",
+    "##T###O##",
+    "####VOW##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ALPHABET",
+      "clue": "Filer of a Form 8-K on stolen code; it has 26 characters",
+      "level": "hard",
+      "candidate": {
+        "answer": "ALPHABET",
+        "article_id": "A43",
+        "category": "tech",
+        "evidence": "According to a regulatory disclosure from parent company Alphabet Inc.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "A to Z, or Google's parent company, which disclosed the Gemini code theft",
+          "medium": "Google's parent, which reported the theft of Gemini code to regulators",
+          "hard": "Filer of a Form 8-K on stolen code; it has 26 characters"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Google confirms code of two Gemini AI models stolen in cyberattack; no customer data accessed",
+          "url": "https://www.newindianexpress.com/tech/2026/Dec/29/google-confirms-code-of-two-gemini-ai-models-stolen-in-cyberattack-no-customer-data-accessed",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ANAND",
+      "clue": "Surname of the mentor whose 2003 and 2017 triumphs finally have Indian company",
+      "level": "hard",
+      "candidate": {
+        "answer": "ANAND",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "Five-time world champion Viswanathan Anand is the only other Indian to win the world rapid title.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Viswanathan, five-time world chess champion, who hailed Pranav V's rapid title",
+          "medium": "Only other Indian chess player to win the title Pranav V just took",
+          "hard": "Surname of the mentor whose 2003 and 2017 triumphs finally have Indian company"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Ambitious Pranav V sets sights on bigger prize",
+          "url": "https://www.hindustantimes.com/sports/others/ambitious-pranav-v-sets-sights-on-bigger-prize-101798563106893.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "AUCTION",
+      "clue": "Event with a hammer that had students jumping in Stubbs's university digs",
+      "level": "hard",
+      "candidate": {
+        "answer": "AUCTION",
+        "article_id": "A7",
+        "category": "sports",
+        "evidence": "he was bought for R9.2 million by Sunrisers Eastern Cape at the 2022 auction",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Sale by bidding, like the one where Tristan Stubbs fetched R9.2 million",
+          "medium": "Bidding event that made young Tristan Stubbs South Africa's costliest cricketer",
+          "hard": "Event with a hammer that had students jumping in Stubbs's university digs"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Tristan Stubbs admits to have been under pressure to perform in inaugural SA20 after record price tag",
+          "url": "https://www.hindustantimes.com/cricket/tristan-stubbs-admits-to-have-been-under-pressure-to-perform-in-inaugural-sa20-after-record-price-tag-101798544886540.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "NEHRU",
+      "clue": "His 1958 five-point approach to tribal development was recalled; jackets bear his name",
+      "level": "hard",
+      "candidate": {
+        "answer": "NEHRU",
+        "article_id": "A32",
+        "category": "politics",
+        "evidence": "Pandit Jawaharlal Nehru laid down five fundamental principles for tribal development",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Jawaharlal, India's first prime minister, whose tribal principles Kharge invoked",
+          "medium": "Surname of the former PM whose five tribal principles Kharge cited in Parliament",
+          "hard": "His 1958 five-point approach to tribal development was recalled; jackets bear his name"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "‘Have you reached heaven?’ Mallikarjun Kharge hits back at Amit Shah over Ambedkar remarks",
+          "url": "https://www.hindustantimes.com/india-news/have-you-reached-heaven-mallikarjun-kharge-hits-back-at-amit-shah-over-ambedkar-remarks-bjp-congress-rajya-sabha-101798533795120.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "NADDA",
+      "clue": "Minister, by surname, who cited 'Himachalvasi' to defend a disputed word",
+      "level": "hard",
+      "candidate": {
+        "answer": "NADDA",
+        "article_id": "A30",
+        "category": "politics",
+        "evidence": "Nadda on Tuesday pushed back against the Congress charge",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "JP, Union health minister, who defended the term 'Vanvasi' in Parliament",
+          "medium": "Surname of the BJP minister who sparred with Kharge over 'Vanvasi'",
+          "hard": "Minister, by surname, who cited 'Himachalvasi' to defend a disputed word"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "‘My community is ruined’: Kharge slams RSS, alleges tribals facing pressure in BJP-ruled states",
+          "url": "https://www.hindustantimes.com/india-news/my-community-is-ruined-kharge-slams-rss-alleges-tribals-facing-pressure-in-bjp-ruled-states-101798549652169.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "SNOW",
+      "clue": "It could make Interstate 80 treacherous; also Jon's surname in Game of Thrones",
+      "level": "hard",
+      "candidate": {
+        "answer": "SNOW",
+        "article_id": "A46",
+        "category": "other",
+        "evidence": "some higher-elevation locations in the Sierra Nevada could receive up to 12 feet of snow through the weekend",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "White winter flakes, up to 12 feet of which threaten California's mountains",
+          "medium": "Sierra Nevada peaks may get 12 feet of this white stuff",
+          "hard": "It could make Interstate 80 treacherous; also Jon's surname in Game of Thrones"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "California weather alert: Heavy rain, flooding and 12 feet of snow threaten New Year's Eve travel",
+          "url": "https://www.hindustantimes.com/world-news/us-news/california-weather-alert-heavy-rain-floods-12-feet-of-snow-threaten-new-years-eve-travel-in-san-francisco-lake-tahoe-santa-monica-santa-barbara-101798559725699.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "TEHRAN",
+      "clue": "ACP Rajeev Kumar's thriller shares its name with the Azadi Tower's city",
+      "level": "hard",
+      "candidate": {
+        "answer": "TEHRAN",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "John was most recently seen in Tehran, a 2025 Hindi-language spy thriller",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Iran's capital, and title of John Abraham's 2025 spy thriller",
+          "medium": "John Abraham's 2025 spy thriller, named after a Persian-speaking capital",
+          "hard": "ACP Rajeev Kumar's thriller shares its name with the Azadi Tower's city"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "John Abraham gets emotional as he reveals about his mother’s dementia, says it is heartbreaking that she no longer recognises him",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/john-abraham-gets-emotional-as-he-reveals-about-his-mother-s-dementia-says-it-is-heartbreaking-that-she-no-longer-recognises-him-101798513000699.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "VOW",
+      "clue": "Removing young Ayaan's beads ended it; a bride or groom makes one too",
+      "level": "hard",
+      "candidate": {
+        "answer": "VOW",
+        "article_id": "A19",
+        "category": "entertainment",
+        "evidence": "Arjun posted a video of a priest helping Ayaan complete his vow by removing the sacred beads he wore.",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Solemn promise, like the Ayyappa one Allu Arjun's son Ayaan completed",
+          "medium": "Allu Arjun's young son fulfilled this sacred promise to Ayyappa",
+          "hard": "Removing young Ayaan's beads ended it; a bride or groom makes one too"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Allu Arjun is a proud dad as 12-year-old son Ayaan completes voluntary spiritual vow for Ayyappa",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/allu-arjun-is-a-proud-dad-as-12-year-old-son-ayaan-completes-voluntary-spiritual-vow-for-ayyappa-101798536115041.html",
+          "published_date": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 6.28,
+    "entertainment_fan": 5.69,
+    "current_affairs_fan": 5.76
+  }
+}

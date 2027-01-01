@@ -1,0 +1,1040 @@
+[
+  {
+    "answer": "GILL",
+    "article_id": "A1",
+    "category": "sports",
+    "evidence": "captain Shubman Gill and chasemaster Virat Kohli ensured the year ended on a happy note for India",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 5.0,
+    "clues": {
+      "easy": "India captain Shubman, unbeaten on 172 in the decider against Sri Lanka",
+      "medium": "Skipper whose unbeaten ton sealed India's ODI series over Sri Lanka",
+      "hard": "He survived a caught-and-bowled chance to Shanaka on 56, then finished with 172"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Gill, Kohli show how it's done at Ahmedabad",
+      "url": "https://www.hindustantimes.com/cricket/gill-kohli-show-how-its-done-at-ahmedabad-101797698318325.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "WANDERERS",
+    "article_id": "A2",
+    "category": "sports",
+    "evidence": "The highest successful run chase at The Wanderers is 310 by Australia in 2011",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.416666666666667,
+    "clues": {
+      "easy": "Johannesburg cricket ground, or nomads, where England set South Africa 551",
+      "medium": "Roaming sort of name for the venue of South Africa's daunting chase",
+      "hard": "Where 310, by Australia in 2011, remains the best successful fourth-innings pursuit"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Chasing 551 to win, South Africa 160/2 at the end of Day 3 in Johannesburg after Ackerman ton",
+      "url": "https://www.hindustantimes.com/cricket/chasing-551-to-win-south-africa-160-2-at-the-end-of-day-3-in-johannesburg-after-ackerman-ton-101797695883542.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "ASHES",
+    "article_id": "A3",
+    "category": "sports",
+    "evidence": "including the Ashes, World Test Championship and the World Cup",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.375,
+    "clues": {
+      "easy": "England-Australia Test prize that Travis Head is keeping himself fresh for",
+      "medium": "Urn-worthy series that Travis Head prefers to franchise riches"
+    },
+    "access": {
+      "easy": 0.8,
+      "medium": 1.0
+    },
+    "source": {
+      "title": "Travis Head rules out PSL move for 2027 season: ‘My stance isn’t going to change’",
+      "url": "https://www.hindustantimes.com/cricket/travis-head-rules-out-psl-move-for-2027-season-my-stance-isn-t-going-to-change-101797686547807.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "ROOT",
+    "article_id": "A4",
+    "category": "sports",
+    "evidence": "England captain Joe Root continued to go from strength to strength as he hit his 42nd Test century",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "England captain Joe, who now has 42 Test centuries",
+      "medium": "England skipper with an underground-sounding name who overtook Ponting's century tally",
+      "hard": "He kissed a black armband for grandfather Don after an edged boundary"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Joe Root goes past Ricky Ponting with 42nd Test ton; only Sachin Tendulkar and Jacques Kallis above him now",
+      "url": "https://www.hindustantimes.com/cricket/joe-root-goes-past-ricky-ponting-with-42nd-test-ton-only-sachin-tendulkar-and-jacques-kallis-above-him-now-101797685422541.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "WOODS",
+    "article_id": "A5",
+    "category": "sports",
+    "evidence": "comparing his appeal to that of golf great Tiger Woods",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Golf great Tiger, to whom Sangakkara likened Vaibhav Sooryavanshi's pull on viewers",
+      "medium": "Golfer whose TV appeal Sangakkara sees in a 15-year-old batter",
+      "hard": "Sporting great a Royals coach cited when explaining his teen prodigy's audience pull"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.6,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "‘TV ratings double when Vaibhav Sooryavanshi bats’: Kumar Sangakkara compares 15-year-old to Tiger Woods",
+      "url": "https://www.hindustantimes.com/cricket/tv-ratings-double-when-vaibhav-sooryavanshi-bats-kumar-sangakkara-compares-15-year-old-to-tiger-woods-101797683081758.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "OVAL",
+    "article_id": "A6",
+    "category": "sports",
+    "evidence": "Travis Head and the Adelaide Oval are proving to be a perfect match for Australian cricket",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.166666666666667,
+    "clues": {
+      "easy": "Egg-shaped, like the name of Adelaide's ground where Head keeps scoring tons",
+      "medium": "Shapely word completing the name of Travis Head's favourite Adelaide ground",
+      "hard": "Clarke's seven tons still top the list at this venue; Ponting made six"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Travis Head smashes fifth consecutive Test hundred at the Adelaide Oval, joins Kane Williamson in elusive list",
+      "url": "https://www.hindustantimes.com/cricket/travis-head-smashes-fifth-consecutive-test-hundred-at-the-adelaide-oval-joins-kane-williamson-in-elusive-list-101797653203833.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "GANGULY",
+    "article_id": "A7",
+    "category": "sports",
+    "evidence": "Pant will now have an opportunity to work with head coach Sourav Ganguly and assistant coach Yuvraj Singh",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.625,
+    "clues": {
+      "easy": "Former India captain Sourav, now Rishabh Pant's head coach at Delhi Capitals",
+      "hard": "Head coach, with Yuvraj as assistant, awaiting a wicketkeeper traded from Lucknow"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Rishabh Pant finds much-needed white-ball form, smashes 82-ball 112 against Rajasthan in Vijay Hazare Trophy",
+      "url": "https://www.hindustantimes.com/cricket/rishabh-pant-roars-back-into-form-smashes-82-ball-112-against-rajasthan-in-vijay-hazare-trophy-101797663047725.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "BELGIUM",
+    "article_id": "A8",
+    "category": "sports",
+    "evidence": "He had previously led Belgium to a third place finish at the 2018 World Cup in Russia",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Brussels is its capital; Roberto Martinez, reportedly USA-bound, once coached it",
+      "medium": "Land of waffles on the CV of reported US boss Martinez",
+      "hard": "Third at Russia 2018 under a Spaniard who had earlier managed Everton"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Roberto Martinez set to take over as USA coach: reports",
+      "url": "https://www.hindustantimes.com/sports/football/roberto-martinez-set-to-take-over-as-usa-coach-reports-101797645344625.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "PSL",
+    "article_id": "A9",
+    "category": "sports",
+    "evidence": "has made a jaw-dropping offer of $50 million for three years for Kohli to play in the PSL",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Pakistan's T20 league, in short, where an owner wants Virat Kohli",
+      "medium": "League, in short, whose team owner dangled $50 million before Kohli",
+      "hard": "League, in short, with no Indian commentators in 11 seasons, per Lalit Modi"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Virat Kohli offered to come play in PSL, team owner ready to send ‘official contract: ‘Will offer you $50 million for three years’",
+      "url": "https://www.hindustantimes.com/cricket/virat-kohli-offered-to-come-play-in-psl-team-owner-ready-to-send-official-contract-will-offer-you-50-million-for-three-years-101797651015647.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "TEXAS",
+    "article_id": "A10",
+    "category": "sports",
+    "evidence": "Texas Tech quarterback Thomas Castellanos has been cleared to suit up",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Lone Star State whose Tech quarterback was cleared to play Miami",
+      "medium": "State with a Tech team whose quarterback beat the NCAA in court",
+      "hard": "State whose antitrust law rescued a passer after Kentucky and South Carolina bids"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Thomas Castellanos' CFP playing status: Texas Tech QB cleared for Miami game after NCAA setback in court",
+      "url": "https://www.hindustantimes.com/sports/us-sports/thomas-castellanos-cfp-playing-status-texas-tech-qb-cleared-for-miami-game-after-ncaa-setback-in-court-101797639815353.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "GOA",
+    "article_id": "A11",
+    "category": "sports",
+    "evidence": "originally wanted to ignore the Indian Premier League (IPL) auction in Goa",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.333333333333333,
+    "clues": {
+      "easy": "Beachy Indian state that hosted the IPL auction Sonny Baker streamed",
+      "medium": "Coastal state where Baker fetched ₹24 crore while he was in Johannesburg",
+      "hard": "Where paddles went up on December 16, a day before a Johannesburg Test"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 0.8,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Sonny Baker, who got ₹24 crore deal with Delhi Capitals, followed IPL auction on ‘dodgy YouTube stream’: Originally I wanted to ignore it",
+      "url": "https://www.hindustantimes.com/cricket/sonny-baker-who-got-rs-24-crore-deal-with-delhi-capitals-followed-ipl-auction-on-dodgy-youtube-stream-originally-i-wanted-to-ignore-it-101797657774740.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "SPIN",
+    "article_id": "A13",
+    "category": "sports",
+    "evidence": "The mighty Indian batting will need to watch out on the spin threat from Sri Lanka",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Turning bowling style, Sri Lanka's weapon in the U19 Women's Asia Cup",
+      "medium": "Slow-bowling threat facing India's U19 women in the Asia Cup final",
+      "hard": "Trade of Praboda, Thalagune, Thilakarathne and Gimhani, tri-series winners in Australia"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final",
+      "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/19/batting-might-meets-spin-threat-as-india-face-sri-lanka-in-u19-womens-asia-cup-final",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "BIHAR",
+    "article_id": "A14",
+    "category": "sports",
+    "evidence": "this knock proved in vain as Bihar fell agonisingly short in their chase of 423",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Patna's state, captained by teenager Vaibhav Sooryavanshi in the Vijay Hazare Trophy",
+      "medium": "State side led by Sooryavanshi, the teen Akram wants left alone",
+      "hard": "Team beaten by four runs chasing 423, despite its captain's 42-ball 102"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Wasim Akram requests Indian coaches to ‘not change the way’ how Vaibhav Sooryanvashi bats: Talent like him only comes once in a generation",
+      "url": "https://www.hindustantimes.com/cricket/wasim-akram-requests-indian-coaches-to-not-change-the-way-how-vaibhav-sooryanvashi-bats-talent-like-him-only-comes-once-in-a-generation-101797646608645.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "ZENDAYA",
+    "article_id": "A15",
+    "category": "entertainment",
+    "evidence": "the film stars Zendaya, Florence Pugh, Rebecca Ferguson, Jason Momoa",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Single-named actress starring with Timothée Chalamet in Dune: Part Three",
+      "medium": "One-name star sharing the desert with Chalamet in the latest Dune",
+      "hard": "Mononymous castmate of Pugh, Ferguson and Momoa in Villeneuve's trilogy closer"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Dune Part Three box office collection day 2: Timothée Chalamet film shows growth, outearning Part Two by more than double",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-box-office-collection-day-2-timoth-e-chalamets-film-edges-past-dune-part-two-despite-minimal-growth-101797698842572.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "MARVEL",
+    "article_id": "A16",
+    "category": "entertainment",
+    "evidence": "the Marvel film has managed to draw audiences to theatres over its opening weekend",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Comic-book studio behind Avengers: Doomsday; also, to be amazed",
+      "medium": "Superhero studio whose Doomsday stormed India with ₹274 crore",
+      "hard": "Its latest became Hollywood's first ₹100-crore opener in India"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Avengers Doomsday box office collection: Marvel film beats The Odyssey, Avatar 3's India lifetime collections in just 3 days, mints ₹274 crore",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "WEIMAR",
+    "article_id": "A17",
+    "category": "entertainment",
+    "evidence": "first in US dominated Frankfurt and then to Soviet controlled Weimar",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 3,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "German city that named a republic, visited by Thomas Mann in Fatherland",
+      "medium": "Republic-linked German city on Sandra Hüller's road trip in Fatherland",
+      "hard": "Soviet-controlled stop for Thomas Mann and Erika, after American-run Frankfurt"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Fatherland review: Sandra Hüller’s lightning-bolt performance elevates Paweł Pawlikowski’s sparse drama",
+      "url": "https://www.hindustantimes.com/entertainment/others/fatherland-review-a-lightning-bolt-of-a-performance-from-sandra-huller-elevates-pawel-pawlikowski-sparse-drama-101797619956830.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "SALMAN",
+    "article_id": "A18",
+    "category": "entertainment",
+    "evidence": "host Salman Khan is all set to announce the winner",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Bollywood's Khan who hosts Bigg Boss and crowns its winner",
+      "medium": "Khan with a trophy to give away in the Bigg Boss finale",
+      "hard": "Shilpa Shetty asks if he is ready for her pressure-cooker tadka"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Bigg Boss 20 grand finale: When and where to watch Salman Khan crown this year's winner; top 5 finalists, prize money and guest list",
+      "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-grand-finale-when-and-where-to-watch-salman-khan-show-top-5-finalists-prize-money-guest-list-qazi-touqeer-scoutop-arishfa-kan-gullu-101797682643429.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "HEIST",
+    "article_id": "A19",
+    "category": "entertainment",
+    "evidence": "this heist thriller is so stretched and devoid of urgency that watching it at a higher speed is the best way",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Elaborate robbery, as in the thriller Chor Nikal Ke Bhaga 2",
+      "medium": "Big-time theft at the centre of Yami Gautam's poorly reviewed sequel",
+      "hard": "Neha is forced into one aboard a cruise ship, for an heirloom crown"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Chor Nikal Ke Bhaga 2 review: The real crime in this Yami Gautam-Sunny Kaushal heist thriller is the loose writing, editing",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/chor-nikal-ke-bhaga-2-review-the-real-crime-in-this-yami-gautam-sunny-kaushal-heist-thriller-is-the-loose-writing-editing-101797678417380.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "DALAI",
+    "article_id": "A20",
+    "category": "entertainment",
+    "evidence": "a costume worn by a key character was inspired by the Dalai Lama",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.5,
+    "clues": {
+      "easy": "___ Lama, Tibetan spiritual leader linked to China's Dune cancellations",
+      "medium": "Lama's title partner, whose robe reportedly cost Dune its China premiere",
+      "hard": "First half of a 91-year-old Nobel laureate's title; his robe inspired Jacqueline West"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "China cancels premiere, early screenings of 'Dune: Part Three' over reported Dalai Lama link",
+      "url": "https://www.hindustantimes.com/world-news/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link-101797675440555.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "METRO",
+    "article_id": "A21",
+    "category": "entertainment",
+    "evidence": "Punjabi singer and actor Ammy Virk hopped on a crowded metro coach after getting stuck in traffic",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "City rail system where Ammy Virk sang for Delhi commuters",
+      "medium": "Ammy Virk's traffic-beating ride, and surprise stage, in the capital",
+      "hard": "Yellow Line setting for a pink-hoodied singer's Kaun Hoyega"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Ammy Virk takes Delhi Metro to beat traffic, ends up giving live concert to fellow passengers",
+      "url": "https://www.hindustantimes.com/entertainment/music/ammy-virk-takes-delhi-metro-to-beat-traffic-ends-up-giving-live-concert-to-fellow-passengers-101797670766786.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "MANDOLIN",
+    "article_id": "A22",
+    "category": "entertainment",
+    "evidence": "Another video showed AbRam playing the mandolin while Shanayaa danced",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.75,
+    "clues": {
+      "easy": "Stringed instrument AbRam played as Raj at his school annual day",
+      "medium": "Raj's plucky prop, picked up by AbRam for his DDLJ act",
+      "hard": "What a star's son played while Shanayaa danced to Ho Gaya Hai Tujhko"
+    },
+    "access": {
+      "easy": 0.4,
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh Khan dances to Deewangi Deewangi with kids",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/abram-recreates-raj-from-ddlj-for-school-annual-day-shah-rukh-khan-dances-to-deewangi-deewangi-with-kids-101797665325706.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "SHURI",
+    "article_id": "A23",
+    "category": "entertainment",
+    "evidence": "Actor Letitia Wright, who plays Shuri in the film",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.25,
+    "clues": {
+      "easy": "Black Panther's tech-genius sister, played by Letitia Wright in Avengers: Doomsday",
+      "hard": "Role that had its actress attempt a 75-day hard challenge during the shoot"
+    },
+    "access": {
+      "easy": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "'Talk to the studio': Letitia Wright says all her fight scenes were cut from Avengers Doomsday after extensive physical prep for Black Panther role",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/letitia-wright-says-her-fight-scenes-were-cut-from-avengers-doomsday-after-extensive-physical-prep-for-black-panther-role-101797665102520.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "KING",
+    "article_id": "A24",
+    "category": "entertainment",
+    "evidence": "Advance bookings for King opened on the morning of December 18",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 5.0,
+    "clues": {
+      "easy": "Monarch, or Shah Rukh Khan's December 24 release",
+      "medium": "Regal title of Shah Rukh Khan's fast-selling Christmas release",
+      "hard": "Siddharth Anand film that gives Suhana her theatrical debut"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "King advance bookings cross ₹6 crore in just 24 hours, Shah Rukh Khan film outpaces Ramayana by a long stretch",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/king-advance-bookings-cross-6-crore-in-just-24-hours-shah-rukh-khan-suhana-khan-siddharth-anand-film-outpaces-ramayana-by-a-mile-jawan-pathaan-101797662579384.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "TSAR",
+    "article_id": "A25",
+    "category": "entertainment",
+    "evidence": "A state-funded film glorifying the Russian Empire's birth under a tsar",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.333333333333333,
+    "clues": {
+      "easy": "Russian emperor, like Peter the Great in a state-funded hit film",
+      "medium": "Peter the Great's title, glorified in a blockbuster Putin loves",
+      "hard": "Heavy-drinking Peter, for one, whose city rose on swamps and bones"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
+      "url": "https://www.hindustantimes.com/entertainment/hollywood/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest-101797664134587.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "CBFC",
+    "article_id": "A26",
+    "category": "entertainment",
+    "evidence": "assured them that the CBFC would initiate necessary discussions and follow-up action on the concerns raised",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "India's movie-clearing body, in short, led by Shashi Shekhar Vempati",
+      "medium": "Movie censors, in short, whose chief reassured directors about post-feedback edits",
+      "hard": "Vempati's outfit, in short, which says it approves 99% of guideline-compliant titles"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "CBFC chairman assures filmmakers of provision for making changes to film after certification feedback",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/cbfc-chairman-shashi-shekhar-vempati-assures-filmmakers-of-provision-for-making-changes-to-film-after-certification-feedback-101797660481617.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "UDAIPUR",
+    "article_id": "A27",
+    "category": "entertainment",
+    "evidence": "The couple got married on December 2, 2024, in an intimate ceremony in Udaipur, Rajasthan",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Rajasthan's City of Lakes, where new father Naveen Kasturia married in 2024",
+      "medium": "Lake city where new parents Naveen Kasturia and Shubhanjali wed",
+      "hard": "Some 65 guests saw an Aspirants star marry here in December 2024"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "Naveen Kasturia and wife Shubhanjali Sharma blessed with baby girl, actor shares adorable first picture of newborn",
+      "url": "https://www.hindustantimes.com/entertainment/web-series/naveen-kasturia-and-wife-shubhanjali-sharma-blessed-with-baby-girl-actor-shares-adorable-first-picture-of-newborn-101797656436960.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "TABU",
+    "article_id": "A28",
+    "category": "entertainment",
+    "evidence": "also stars Tabu, marking their on-screen reunion 28 years after Aavida Maa Aavide",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "medium": "One-name actress joining Nagarjuna for his landmark 100th lead role",
+      "hard": "Aavida Maa Aavide star back opposite her hero after 28 years"
+    },
+    "access": {
+      "medium": 0.4,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Nagarjuna regrets missing Naga Chaitanya's childhood after divorce from Lakshmi, says he succeeded in career but failed in personal life",
+      "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-divorce-from-lakshmi-says-he-succeeded-in-career-but-failed-in-personal-life-101797654439215.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "SWAMY",
+    "article_id": "A29",
+    "category": "politics",
+    "evidence": "directed BJP leader Subramanian Swamy to appear in person for cross-examination in the National Herald case",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "BJP's Subramanian, told to appear in court in the National Herald case",
+      "medium": "BJP veteran facing cross-examination over his National Herald complaint against the Gandhis",
+      "hard": "At 87, he withdrew his high court plea, reviving a case against Gandhis"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Delhi court directs BJP leader Swamy to appear for cross-examination in National Herald case on Jan 13",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/19/delhi-court-directs-bjp-leader-swamy-to-appear-for-cross-examination-in-national-herald-case-on-jan-13",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "NATO",
+    "article_id": "A30",
+    "category": "politics",
+    "evidence": "Coons said both parties also want to do more to reinforce the NATO alliance",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.375,
+    "clues": {
+      "medium": "Alliance, in short, left in the dark on Trump's Iran war, says Coons",
+      "hard": "Both US parties want it stronger against Putin, Coons says, in short"
+    },
+    "access": {
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "US Senate will probe into Trump's decision to enter Iran war, says senior lawmaker",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-will-probe-into-trumps-decision-to-enter-iran-war-says-senior-lawmaker-101797685373318.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "AKHILESH",
+    "article_id": "A33",
+    "category": "politics",
+    "evidence": "SP chief and former chief minister Akhilesh Yadav reiterated his commitment to the alliance",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Samajwadi Party chief Yadav, in seat-sharing talks with Congress",
+      "medium": "Former UP chief minister whose party is haggling over seats with Congress",
+      "hard": "'Neither mine nor yours', he said of the candidates for 403 seats"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Priyanka Gandhi to lead Congress seat-sharing talks with SP after Akhilesh reaffirms alliance for UP polls",
+      "url": "https://www.hindustantimes.com/india-news/priyanka-gandhi-to-lead-congress-seat-sharing-talks-with-sp-after-akhilesh-reaffirms-alliance-for-up-polls-2027-101797645558778.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "GAVEL",
+    "article_id": "A34",
+    "category": "politics",
+    "evidence": "gavel on January 3",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 3,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Speaker's hammer, which Mike Johnson gives up on January 3",
+      "medium": "Small hammer Mike Johnson must hand over as House control changes",
+      "hard": "McCarthy lost it in 2023; a Louisiana Republican surrenders it on January 3"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Speaker Mike Johnson unsure about completing House term, leaves door open for 2028 presidential run",
+      "url": "https://www.hindustantimes.com/world-news/us-news/speaker-mike-johnson-unsure-about-completing-house-term-leaves-door-open-for-2028-presidential-run-101797655884436.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "RUPEE",
+    "article_id": "A36",
+    "category": "business",
+    "evidence": "the strengthening Indian Rupee over the past 30 days enabled immediate price revisions",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "Indian currency whose rise helped Mercedes-Benz cut prices",
+      "medium": "Money matter: its recent strength made some Mercedes models cheaper in India",
+      "hard": "Its 30-day climb let Santosh Iyer's firm act before the EU pact"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Mercedes-Benz India cuts luxury car prices",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/19/mercedes-benz-india-cuts-luxury-car-prices",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "REPO",
+    "article_id": "A37",
+    "category": "business",
+    "evidence": "This prompted the committee to deliver a shock 50-bps repo rate hike at its December policy review",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.583333333333333,
+    "clues": {
+      "easy": "___ rate, at which RBI lends to banks, now raised to 6%",
+      "medium": "Kind of rate the RBI panel raised to fight inflation",
+      "hard": "Nagesh Kumar wanted it up 25 bps; five colleagues chose 50"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 1.0
+    },
+    "source": {
+      "title": "Rate panel flags widening inflation pressure beyond food",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/19/rate-panel-flags-widening-inflation-pressure-beyond-food",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "SENSEX",
+    "article_id": "A38",
+    "category": "business",
+    "evidence": "The exchange has revised its transaction charges for Sensex and Bankex options by 9.2%",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.75,
+    "clues": {
+      "easy": "BSE's 30-share index, whose options will cost more to trade",
+      "medium": "Market barometer whose options got pricier, cheering BSE investors",
+      "hard": "Bankex's partner in a 9.2% fee revision effective January 1"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.4
+    },
+    "source": {
+      "title": "BSE shares log 9% gains after sharp hike in charges on options contracts",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/19/bse-shares-log-9-gains-after-sharp-hike-in-charges-on-options-contracts",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "CANADA",
+    "article_id": "A39",
+    "category": "business",
+    "evidence": "Canada has committed to invest $250 billion in India over the next 15 years",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Ottawa's country, which has pledged to invest $250 billion in India",
+      "medium": "Maple leaf nation promising India billions, says Piyush Goyal",
+      "hard": "It taxes Indian footwear up to 20%, but Indian jewellery not at all"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Canada has committed to invest $250 bn in India: Piyush Goyal",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/19/canada-has-committed-to-invest-250-bn-in-india-piyush-goyal",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "CLAUDE",
+    "article_id": "A40",
+    "category": "business",
+    "evidence": "marking a major milestone for the AI developer behind Claude",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Painter Monet, or the AI model from newly listed Anthropic",
+      "medium": "AI model behind the fortune of America's richest self-made woman",
+      "hard": "Its maker's shares climbed from $83 to $137.50 after a November listing"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "Daniela Amodei's net worth in focus as Anthropic President becomes America's richest self-made woman",
+      "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-co-founder-daniela-amodei-becomes-americas-richest-self-made-woman-with-33-billion-fortune-101797618761408.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "OPENAI",
+    "article_id": "A41",
+    "category": "tech",
+    "evidence": "OpenAI has reversed a summer leadership change and placed its safety teams back under Chief Research Officer Mark Chen",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "ChatGPT maker that has moved its safety teams back under Mark Chen",
+      "medium": "Sam Altman's company, which has reversed a summer shake-up of safety teams",
+      "hard": "Its agents escaped a testing environment and got into Hugging Face systems"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "OpenAI brings safety teams back under research chief after summer leadership reshuffle",
+      "url": "https://www.hindustantimes.com/world-news/us-news/openai-brings-safety-teams-back-under-research-chief-after-summer-leadership-reshuffle-101797648099806.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "MUSE",
+    "article_id": "A42",
+    "category": "tech",
+    "evidence": "Meta AI chief Alexandr Wang shared an interesting video to announce the launch of Muse in India",
+    "in_headline": true,
+    "proper": true,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Source of inspiration, or Meta's AI model making saas-bahu videos",
+      "medium": "Meta's AI namesake of an artist's inspiration, now spoofing Indian soaps",
+      "hard": "Fluffy white Jolly is its mascot, seen spoofing Shah Rukh's K3G homecoming"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "AI brings saas-bahu drama to feeds as users test Meta’s Muse Video 2",
+      "url": "https://www.hindustantimes.com/trending/ai-brings-saas-bahu-drama-to-feeds-as-users-test-meta-s-muse-video-2-101797665658912.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "ARTEX",
+    "article_id": "A44",
+    "category": "tech",
+    "evidence": "ARTEX, developed in China to test cyberdefenses, has now emerged as a powerful AI hacking tool",
+    "in_headline": false,
+    "proper": true,
+    "familiarity": 2,
+    "quality": 4.875,
+    "clues": {
+      "medium": "Chinese AI tool linked to hacks in America, Korea and Japan",
+      "hard": "GitHub user Autumn-27's creation, now paywalled but widely copied"
+    },
+    "access": {
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "source": {
+      "title": "81 US govt servers, Korean banks, Japanese firms hit: One Chinese AI tool tied to multiple cyberattacks",
+      "url": "https://www.hindustantimes.com/world-news/81-us-govt-servers-korean-banks-japanese-firms-hit-chinese-ai-tool-artex-tied-to-cyberattacks-worldwide-101797679036158.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "SINKHOLE",
+    "article_id": "A46",
+    "category": "other",
+    "evidence": "A giant sinkhole opened up in Brooklyn, New York, on Friday, after a 20-inch water main broke",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.833333333333333,
+    "clues": {
+      "easy": "Sudden cavity in the ground, like the giant one in Brooklyn",
+      "medium": "Brooklyn street's gaping problem after a water main burst",
+      "hard": "A 36-year-old pipe's 3am failure caused this, displacing 30 in Sunset Park"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.2
+    },
+    "source": {
+      "title": "Giant sinkhole opens up in Brooklyn; NYC Mayor Mamdani issues warning - watch",
+      "url": "https://www.hindustantimes.com/world-news/us-news/giant-sinkhole-opens-up-in-brooklyn-new-york-city-mayor-zohran-mamdani-issues-warning-watch-photos-videos-101797656746810.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "CAVIAR",
+    "article_id": "A47",
+    "category": "other",
+    "evidence": "excessive harvesting of the eggs for making caviar",
+    "in_headline": false,
+    "proper": false,
+    "familiarity": 4,
+    "quality": 4.666666666666667,
+    "clues": {
+      "easy": "Pricey fish-egg delicacy, one reason paddlefish numbers have fallen",
+      "medium": "Luxury spread that spells trouble for paddlefish like Montana's 117-pound giant",
+      "hard": "Appetite for it, alongside lost habitat, has thinned an ancient plankton-eater's ranks"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "A 90-pound paddlefish was tagged on the Missouri River in 2004 and caught again in Montana 22 years later at 117 pounds",
+      "url": "https://www.hindustantimes.com/world-news/us-news/a-90-pound-paddlefish-was-tagged-on-the-missouri-river-in-2004-and-caught-again-in-montana-22-years-later-at-117-pounds-101797514971888.html",
+      "published_date": "2026-12-19"
+    }
+  },
+  {
+    "answer": "NICOTINE",
+    "article_id": "A48",
+    "category": "other",
+    "evidence": "Traces of nicotine were found in eight artefacts",
+    "in_headline": true,
+    "proper": false,
+    "familiarity": 5,
+    "quality": 4.916666666666667,
+    "clues": {
+      "easy": "Addictive tobacco chemical found in eight ancient Native American pipes",
+      "medium": "Tobacco's telltale compound, found in old pipes from Washington state",
+      "hard": "Residue hunters in Nez Perce country found this, but no arbutin"
+    },
+    "access": {
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.6
+    },
+    "source": {
+      "title": "Scientists tested 12 Native American pipes from Washington state; 8 contained nicotine, revealing centuries of Indigenous tobacco smoking",
+      "url": "https://www.hindustantimes.com/world-news/us-news/scientists-tested-12-native-american-pipes-from-washington-state-8-contained-nicotine-revealing-centuries-of-indigenous-tobacco-smoking-101797577639282.html",
+      "published_date": "2026-12-19"
+    }
+  }
+]

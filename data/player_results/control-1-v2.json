@@ -1,0 +1,359 @@
+[
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "7A",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "7A",
+          "guess": "BODHANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANANYA"
+        },
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ANDREEA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "1A",
+          "guess": "SETTINGS"
+        },
+        {
+          "word": "7A",
+          "guess": "BODHANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "7A",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ANSWER"
+        },
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "1A",
+          "guess": "HOGWARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SNOW"
+        },
+        {
+          "word": "8A",
+          "guess": "COAL"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "1A",
+          "guess": "SETTINGS"
+        },
+        {
+          "word": "7A",
+          "guess": "SADEEVA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+]

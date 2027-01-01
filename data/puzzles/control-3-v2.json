@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "control-3-v2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "GROK###O#",
+    "#A##GILL#",
+    "#M#####Y#",
+    "#ABRAHAM#",
+    "#Y#A###P#",
+    "#A#E###I#",
+    "INTEL##C#",
+    "#A#S#ROSE",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GROK",
+      "clue": "About 130 trillion tokens went into training it",
+      "level": "hard",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He said Grok, the AI chatbot developed by his company xAI, was trained using about 130 trillion tokens.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Musk's AI chatbot, in the news amid the Anthropic access row",
+          "medium": "Claude's chatty rival from the Musk stable, as Anthropic dispute ends",
+          "hard": "About 130 trillion tokens went into training it"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+          "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RAMAYANA",
+      "clue": "Nitesh Tiwari told only half of this in three hours",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAMAYANA",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "But beyond the sparkly visuals, Ramayana had heart, too.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Valmiki's epic, now India's most expensive film",
+          "medium": "Ancient epic turned costly screen spectacle, among 2026's best Indian films",
+          "hard": "Nitesh Tiwari told only half of this in three hours"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "From a ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/the-10-best-indian-films-of-2026-satluj-balan-the-boy-assi-ikkis-main-vaapas-aaunga-dorothy-bethlehem-kudumba-unit-ramayana-makkal-kaavalan-angh-101798695142763.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "OLYMPICS",
+      "clue": "Pomona's Fairgrounds will stage bat-and-ball battles during these",
+      "level": "hard",
+      "candidate": {
+        "answer": "OLYMPICS",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "The men's and the women's Indian cricket teams have both qualified for the 2028 Los Angeles Olympics.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Global Games where India's cricketers will play in Los Angeles in 2028",
+          "medium": "India's cricketers have booked their tickets to this Los Angeles sporting extravaganza",
+          "hard": "Pomona's Fairgrounds will stage bat-and-ball battles during these"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "India's men's and women's cricket teams qualify for 2028 Los Angeles Olympics",
+          "url": "https://www.hindustantimes.com/cricket/indias-mens-and-womens-cricket-teams-qualify-for-2028-los-angeles-olympics-101798724757525.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "Punjab batter handed the Test reins weeks before the 2025 England tour",
+      "level": "hard",
+      "candidate": {
+        "answer": "GILL",
+        "article_id": "A13",
+        "category": "sports",
+        "evidence": "Agarkar and his committee eventually settled on Shubman Gill.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shubman, India's Test and ODI captain praised by Ajit Agarkar",
+          "medium": "India captain whose batting hasn't suffered from leadership, says Agarkar",
+          "hard": "Punjab batter handed the Test reins weeks before the 2025 England tour"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Captaincy hasn't weighed Shubman Gill down, his numbers speak for themselves: Ajit Agarkar",
+          "url": "https://www.hindustantimes.com/cricket/captaincy-hasnt-weighed-shubman-gill-down-his-numbers-speak-for-themselves-ajit-agarkar-101798725661669.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ABRAHAM",
+      "clue": "He'll play ex-cop Rakesh Maria and return for a third Force",
+      "level": "hard",
+      "candidate": {
+        "answer": "ABRAHAM",
+        "article_id": "A28",
+        "category": "entertainment",
+        "evidence": "Bollywood star John Abraham is the latest in that line.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Actor John, who says AI can slash film budgets",
+          "medium": "Bollywood star who reckons AI can shrink big film budgets by two-thirds",
+          "hard": "He'll play ex-cop Rakesh Maria and return for a third Force"
+        },
+        "access": {
+          "easy": 0.8,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "John Abraham calls AI a positive for film industry, says it can make a ₹100 crore film in ₹30 crore",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/john-abraham-calls-ai-a-positive-for-film-industry-says-it-can-make-a-100-crore-film-in-30-crore-bollywood-artificial-intelligence-101798688556030.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "RAEES",
+      "clue": "Mahira Khan's only Bollywood film, after which she refused further offers",
+      "level": "medium",
+      "candidate": {
+        "answer": "RAEES",
+        "article_id": "A18",
+        "category": "entertainment",
+        "evidence": "Pakistani actor Mahira Khan, who made her Bollywood debut with Raees in 2017",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Mahira Khan's only Bollywood film, after which she refused further offers",
+          "hard": "Its heroine couldn't travel to India to promote it in 2017"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Mahira Khan says she rejected multiple Bollywood offers after debut with Raees; is unsure of returning if ban is lifted",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/mahira-khan-says-she-rejected-multiple-bollywood-offers-after-raees-debut-is-unsure-of-returning-if-ban-is-lifted-101798718183680.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "INTEL",
+      "clue": "Chip giant whose comeback helped PCs shine in 2026",
+      "level": "medium",
+      "candidate": {
+        "answer": "INTEL",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "PCs, after many years, feel exciting again, with Intel having also solved a rather longstanding handheld gaming console conundrum.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Chipmaker of Core processors that helped make PCs exciting again in 2026",
+          "medium": "Chip giant whose comeback helped PCs shine in 2026",
+          "hard": "Its Panther Lake series gave AMD a fight in handheld gaming"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rewind 2026: PCs and foldables shine as AI boom drives up tech prices",
+          "url": "https://www.hindustantimes.com/india-news/rewind-2026-pcs-and-foldables-shine-as-ai-boom-drives-up-tech-prices-101798684680620.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "ROSE",
+      "clue": "Bloom in the name of Pasadena's rain-checked parade",
+      "level": "medium",
+      "candidate": {
+        "answer": "ROSE",
+        "article_id": "A47",
+        "category": "other",
+        "evidence": "Rose Parade has been postponed",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Thorny flower that names Pasadena's storm-delayed New Year parade",
+          "medium": "Bloom in the name of Pasadena's rain-checked parade",
+          "hard": "One of 17,000 in water tubes on Sierra Madre's 'Barn Dance' entry"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "Pasadena Rose Parade postponed for first time in history due to weather as California braces for powerful storm",
+          "url": "https://www.hindustantimes.com/world-news/us-news/pasadena-rose-parade-postponed-for-first-time-in-history-due-to-weather-as-california-braces-for-powerful-storm-101798679783649.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.5
+  }
+}

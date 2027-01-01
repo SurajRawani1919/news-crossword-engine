@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-21",
+  "grid": [
+    "######T#M",
+    "##KEELADI",
+    "######R#S",
+    "KABADDI#T",
+    "H#O#U#F#R",
+    "A#C#N#F#Y",
+    "R#A#E####",
+    "G########",
+    "ECLIPSE##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TARIFF",
+      "clue": "Import tax, refunds of which are helping Costco cut prices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Costco using millions of dollars in tariff refunds to slash prices on popular products, passing nearly $490m in savings back to shoppers",
+        "url": "https://www.hindustantimes.com/world-news/us-news/costco-using-millions-of-dollars-in-tariff-refunds-to-slash-prices-on-popular-products-passing-nearly-490m-in-savings-back-to-shoppers-101797843240930.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MISTRY",
+      "clue": "Sounds like a whodunit, but he had high tea at Cuffe Parade",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts plan trustee, charity commissioner nod for SP buyback",
+        "url": "https://www.hindustantimes.com/business/tata-trusts-plan-trustee-charity-commissioner-nod-for-sp-buyback-101797817056829.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "KEELADI",
+      "clue": "Vaigai-side village with an open-air museum and an eleventh round of digging",
+      "topic": "other",
+      "source": {
+        "title": "2 skeletons believed to be 3,000 years old unearthed in Tamil Nadu's Tenkasi in ‘milestone’ discovery: CMO",
+        "url": "https://www.hindustantimes.com/india-news/2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tamil-nadus-tenkasi-in-milestone-discovery-101797844817125.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KABADDI",
+      "clue": "Breath-holding pursuit that Josh Kennedy trained for in New Delhi",
+      "topic": "sports",
+      "source": {
+        "title": "PKL Melbourne Raid returns for second edition on February 19 as Kabaddi goes global again",
+        "url": "https://www.hindustantimes.com/sports/others/pkl-melbourne-raid-returns-for-second-edition-on-february-19-as-kabaddi-goes-global-again-101797849922908.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "KHARGE",
+      "clue": "Mallikarjun, the Congress president who met Akhilesh Yadav over UP seats",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Akhilesh terms Uttar Pradesh seat-sharing talks 'positive’, says SP ‘bigger than' Congress in state",
+        "url": "https://www.hindustantimes.com/india-news/positive-conversation-akhilesh-yadav-amid-seat-sharing-talks-with-congress-says-sp-is-bigger-in-up-101797839270808.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "BOCA",
+      "clue": "___ Juniors, Buenos Aires club whose stadium hosted Carlos Tevez's farewell",
+      "topic": "sports",
+      "source": {
+        "title": "Messi hat-trick, Maradona tribute headline Carlos Tevez’s farewell as football legends reunite in Argentina",
+        "url": "https://www.hindustantimes.com/sports/football/messi-hat-trick-maradona-tribute-headline-carlos-tevez-s-farewell-as-football-legends-reunite-in-argentina-101797825114270.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "DUNE",
+      "clue": "Jaisalmer sight that managed ₹2.10 crore from 2,695 shows on Monday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 5: MCU film sees 74% drop on first Monday, crosses ₹378 crore",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-5-mcu-film-collects-11-crore-despite-monday-dip-crosses-368-crore-101797868593190.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ECLIPSE",
+      "clue": "Shadowy event pictured beside the words 'All signs lead to December 25'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naga Chaitanya's Vrushakarma to stream on Zee5 from Christmas, just 21 days after theatrical release",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/vrushakarma-ott-release-naga-chaitanya-film-streaming-on-zee5-from-christmas-21-days-after-theatrical-release-101797851041149.html",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "KILLER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ECLIPSE"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "6D",
+          "guess": "FORT"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "2D",
+          "guess": "TIFFIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "CONSPIRACY"
+        },
+        {
+          "word": "3A",
+          "guess": "KEELADI"
+        },
+        {
+          "word": "1D",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "2D",
+          "guess": "MISTRY"
+        },
+        {
+          "word": "5D",
+          "guess": "BOCA"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

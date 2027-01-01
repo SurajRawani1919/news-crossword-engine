@@ -1,0 +1,288 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####F####",
+    "##R#U####",
+    "THAILAND#",
+    "##M#H####",
+    "IVANA#G#R",
+    "Y#Y#MURMU",
+    "E#A###O#P",
+    "R#N###K#E",
+    "##A#####E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "FULHAM",
+      "clue": "West London club at Craven Cottage, beaten 2-1 by Arsenal",
+      "level": "easy",
+      "candidate": {
+        "answer": "FULHAM",
+        "article_id": "A5",
+        "category": "sports",
+        "evidence": "Arsenal recovered from an early setback to win 2-1 at lowly Fulham",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "West London club at Craven Cottage, beaten 2-1 by Arsenal",
+          "medium": "London football club that led Arsenal early but lost 2-1",
+          "hard": "Calvin Bassey's club, whose Thames-side lead lasted only until Hincapie's equaliser"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.8,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Arsenal restore six-point lead, Manchester United register back-to-back wins; Liverpool hammer Villa",
+          "url": "https://www.hindustantimes.com/sports/football/arsenal-restore-six-point-lead-manchester-united-register-back-to-back-wins-liverpool-hammer-villa-101798681429198.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "RAMAYANA",
+      "clue": "Costliest Indian film yet, which leaves half its exiled prince's story untold",
+      "level": "hard",
+      "candidate": {
+        "answer": "RAMAYANA",
+        "article_id": "A25",
+        "category": "entertainment",
+        "evidence": "Pathbreaking would be the apt word to describe Nitesh Tiwari’s Ramayana.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "medium": "Ancient epic behind Nitesh Tiwari's record-budget Hindi film",
+          "hard": "Costliest Indian film yet, which leaves half its exiled prince's story untold"
+        },
+        "access": {
+          "medium": 1.0,
+          "hard": 0.2
+        },
+        "source": {
+          "title": "From a ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/the-10-best-indian-films-of-2026-satluj-balan-the-boy-assi-ikkis-main-vaapas-aaunga-dorothy-bethlehem-kudumba-unit-ramayana-makkal-kaavalan-angh-101798695142763.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "THAILAND",
+      "clue": "Kingdom where four debt-ridden friends shoot on a shoestring, years after Goa",
+      "level": "hard",
+      "candidate": {
+        "answer": "THAILAND",
+        "article_id": "A23",
+        "category": "entertainment",
+        "evidence": "they land in Thailand to shoot a film on a shoestring budget",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Bangkok's country, where the ENE Repeat friends go to shoot a film",
+          "medium": "Southeast Asian country where ENE Repeat's broke buddies try filmmaking",
+          "hard": "Kingdom where four debt-ridden friends shoot on a shoestring, years after Goa"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.6,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "10 best underrated films of 2026: From Pyre to Babita Singh Reporting",
+          "url": "https://www.hindustantimes.com/entertainment/others/10-best-underrated-films-of-2026-from-pyre-to-babita-singh-reporting-101798636149601.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "IVANA",
+      "clue": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump",
+      "level": "hard",
+      "candidate": {
+        "answer": "IVANA",
+        "article_id": "A20",
+        "category": "entertainment",
+        "evidence": "Actor Ivana is engaged to her boyfriend, Rijin Sam.",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 2,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Love Today actress, single-named, now engaged to Rijin Sam",
+          "medium": "Stage name of Rijin Sam's fiancée, an actress: 'a vain' rearranged",
+          "hard": "Easy screen name Aleena Shaji took on Bala's advice, shared with a Trump"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Love Today actor Ivana gets engaged to boyfriend Rijin Sam in intimate ceremony; shares video",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/love-today-actor-ivana-gets-engaged-to-boyfriend-rijin-sam-in-intimate-ceremony-shares-video-101798710472936.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "IYER",
+      "clue": "Surname of the batter who inherited India's T20I captaincy from Suryakumar",
+      "level": "medium",
+      "candidate": {
+        "answer": "IYER",
+        "article_id": "A8",
+        "category": "sports",
+        "evidence": "Shreyas Iyer took over as captain, with Tilak Varma as his deputy.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Shreyas, who replaced Suryakumar Yadav as India's T20I captain",
+          "medium": "Surname of the batter who inherited India's T20I captaincy from Suryakumar"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.0
+        },
+        "source": {
+          "title": "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+          "url": "https://www.hindustantimes.com/cricket/from-vaibhav-sooryavanshis-debut-to-suryakumar-yadavs-t20i-exit-indias-7-biggest-selection-calls-of-2026-101798625829392.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "GROK",
+      "clue": "Elon Musk's AI chatbot, in the news over Anthropic's technology",
+      "level": "easy",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He said Grok, the AI chatbot developed by his company xAI, was trained using about 130 trillion tokens.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, in the news over Anthropic's technology",
+          "medium": "xAI's chatbot, whose engineers reportedly leaned on rival Claude"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+          "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "RUPEE",
+      "clue": "Currency that fared second-worst in Asia in 2026, ahead of the rupiah",
+      "level": "medium",
+      "candidate": {
+        "answer": "RUPEE",
+        "article_id": "A39",
+        "category": "business",
+        "evidence": "The rupee is set to end 2026 as one of the worst performing currencies among Asian peers.",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "India's currency, down 4 per cent against the dollar in 2026",
+          "medium": "Currency that fared second-worst in Asia in 2026, ahead of the rupiah",
+          "hard": "Hundred-paise unit that Axis Bank sees at 100 by December 2027"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.4,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "Rupee among Asia’s worst performers",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/31/rupee-among-asias-worst-performers",
+          "published_date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MURMU",
+      "clue": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay",
+      "level": "hard",
+      "candidate": {
+        "answer": "MURMU",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "President Droupadi Murmu has ordered Ashim Kumar Ghosh to cease holding office as Haryana governor",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 5,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Droupadi, the President who ended Ashim Kumar Ghosh's term as Haryana governor",
+          "medium": "President's surname on the order removing Haryana's governor",
+          "hard": "Surname of the Odisha-born leader who ended Ashim Kumar Ghosh's Raj Bhavan stay"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+          "url": "https://www.hindustantimes.com/india-news/haryana-governor-ashim-kumar-ghosh-ceases-office-with-immediate-effect-gulab-chand-kataria-steps-in-101798708161912.html",
+          "published_date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.53,
+    "entertainment_fan": 6.36,
+    "current_affairs_fan": 5.75
+  }
+}

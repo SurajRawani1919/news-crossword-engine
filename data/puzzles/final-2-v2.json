@@ -1,0 +1,292 @@
+{
+  "puzzle_id": "final-2-v2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##SWEEP##",
+    "######R##",
+    "#O####O#T",
+    "GROK##T#R",
+    "#A#O##E#A",
+    "#M#F##A#I",
+    "###FOSSIL",
+    "MUSE####E",
+    "###E####R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SWEEP",
+      "clue": "Broom's work that would lift India to 62.96 percentage points",
+      "level": "hard",
+      "candidate": {
+        "answer": "SWEEP",
+        "article_id": "A3",
+        "category": "sports",
+        "evidence": "Former chief selector Ajit Agarkar is hoping for a clean sweep when India take on Australia in the Border-Gavaskar Trophy Test series next month.",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Clean ___: winning every match, as Agarkar wants India to against Australia",
+          "medium": "Agarkar's 5-0 dream: a clean one, or a shot played on one knee",
+          "hard": "Broom's work that would lift India to 62.96 percentage points"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Agarkar's wish list for Indian cricket in 2027: A 5-0 win BGT and a World Cup",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/agarkars-wish-list-for-indian-cricket-in-2027-a-5-0-win-bgt-and-a-world-cup",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PROTEAS",
+      "clue": "Blooming title-holders: two wins from three matches will see them through",
+      "level": "hard",
+      "candidate": {
+        "answer": "PROTEAS",
+        "article_id": "A1",
+        "category": "sports",
+        "evidence": "Despite a couple of blips in this cycle, the Proteas have continued to play dominant cricket.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.5,
+        "clues": {
+          "easy": "South Africa's cricketers, named after a flower, leading the Test Championship race",
+          "medium": "Centurion win puts these floral-nicknamed cricketers on the brink of a Test final",
+          "hard": "Blooming title-holders: two wins from three matches will see them through"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "WTC final race heats up as Australia falter, India hopes hang by a thread; South Africa, New Zealand in pole position",
+          "url": "https://www.hindustantimes.com/cricket/wtc-final-race-heats-up-as-australia-falter-india-hopes-hang-by-a-thread-south-africa-new-zealand-in-pole-position-101798621586570.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ORAM",
+      "clue": "Roam around for this Odisha MP's surname; the PM praised his grassroots experience",
+      "level": "hard",
+      "candidate": {
+        "answer": "ORAM",
+        "article_id": "A29",
+        "category": "politics",
+        "evidence": "Modi also praised Union Tribal Affairs Minister Jual Oram for his speech in Parliament",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 3,
+        "quality": 4.666666666666667,
+        "clues": {
+          "easy": "Jual, Union Tribal Affairs Minister, praised by Modi for his Parliament speech",
+          "medium": "Tribal Affairs Minister's surname: Modi hailed his speech in the House debate",
+          "hard": "Roam around for this Odisha MP's surname; the PM praised his grassroots experience"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/30/parliament-discussion-exposed-lies-pm-modi-slams-opposition-over-tribal-debate",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "TRAILER",
+      "clue": "Short film promo, like the one just out for Ajith's Gladiators",
+      "level": "easy",
+      "candidate": {
+        "answer": "TRAILER",
+        "article_id": "A19",
+        "category": "entertainment",
+        "evidence": "The trailer ends with old footage of a young Ajith saying",
+        "in_headline": true,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.916666666666667,
+        "clues": {
+          "easy": "Short film promo, like the one just out for Ajith's Gladiators",
+          "medium": "Ajith's Gladiators got this multilingual preview ahead of its January 14 release",
+          "hard": "Something towed; this one runs 2 minutes 19 seconds, in several languages"
+        },
+        "access": {
+          "easy": 0.8,
+          "medium": 1.0,
+          "hard": 0.8
+        },
+        "source": {
+          "title": "Gladiators trailer: Ajith Kumar insists he loves both cinema and racing in documentary hitting screens on January 14",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/gladiators-trailer-ajith-kumar-insists-he-loves-both-cinema-and-racing-in-documentary-hitting-screens-on-january-14-101798634310093.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GROK",
+      "clue": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+      "level": "easy",
+      "candidate": {
+        "answer": "GROK",
+        "article_id": "A41",
+        "category": "tech",
+        "evidence": "had secretly used the technology to train Grok, a rival AI chatbot developed by xAI",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 5.0,
+        "clues": {
+          "easy": "Elon Musk's AI chatbot, allegedly trained using rival Claude",
+          "medium": "Musk's chatbot at the centre of Anthropic's block on SpaceX engineers"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0
+        },
+        "source": {
+          "title": "Anthropic blocks SpaceX engineers from Claude AI over use in training Grok, report says",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-blocks-spacex-engineers-from-claude-ai-over-use-in-training-grok-report-says-101798651944600.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "KOFFEE",
+      "clue": "Title beverage, oddly spelt, on a show Rangoon's stars visited in 2017",
+      "level": "hard",
+      "candidate": {
+        "answer": "KOFFEE",
+        "article_id": "A17",
+        "category": "entertainment",
+        "evidence": "Kangana Ranaut appeared on the fifth season of Koffee with Karan in 2017",
+        "in_headline": true,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.75,
+        "clues": {
+          "easy": "Karan Johar's chat-show brew, spelt with a K, where Kangana cried nepotism",
+          "medium": "Misspelt drink in the talk-show title where Kangana's nepotism jibe stayed in",
+          "hard": "Title beverage, oddly spelt, on a show Rangoon's stars visited in 2017"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 0.2,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Karan Johar refused to remove Kangana Ranaut's ‘flag bearer of nepotism’ remark from Koffee with Karan episode, says there are repercussions still now",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-says-he-refused-to-remove-kangana-ranaut-flag-bearer-of-nepotism-remark-from-the-episode-admits-there-are-repercussions-still-now-101798644405245.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "FOSSIL",
+      "clue": "Preserved prehistoric trace, like the dinosaur footprint a Welsh girl spotted",
+      "level": "easy",
+      "candidate": {
+        "answer": "FOSSIL",
+        "article_id": "A47",
+        "category": "other",
+        "evidence": "the fossil was carefully taken to National Museum Cardiff",
+        "in_headline": false,
+        "proper": false,
+        "familiarity": 5,
+        "quality": 4.833333333333333,
+        "clues": {
+          "easy": "Preserved prehistoric trace, like the dinosaur footprint a Welsh girl spotted",
+          "medium": "Rock-bound relic: what Lily, four, spotted on a Welsh beach",
+          "hard": "Old fogey, or Lily's ten-centimetre find now kept in Cardiff"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 1.0
+        },
+        "source": {
+          "title": "A 4-year-old girl walking on a Welsh beach with her father in 2021 spotted a dinosaur footprint; it was 220 million years old",
+          "url": "https://www.hindustantimes.com/world-news/a-4-year-old-girl-walking-on-a-welsh-beach-with-her-father-in-2021-spotted-a-dinosaur-footprint-it-was-220-million-years-old-101798544750283.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MUSE",
+      "clue": "Ponder this: the product plugged at the end of a tech chief's apology",
+      "level": "hard",
+      "candidate": {
+        "answer": "MUSE",
+        "article_id": "A42",
+        "category": "tech",
+        "evidence": "He concluded the post by talking about Meta’s new AI product Muse.",
+        "in_headline": false,
+        "proper": true,
+        "familiarity": 4,
+        "quality": 4.583333333333333,
+        "clues": {
+          "easy": "Artist's inspiration, and the Meta AI product praised in Alexandr Wang's apology",
+          "medium": "Meta AI product, named like a Greek goddess of arts, that Wang touts",
+          "hard": "Ponder this: the product plugged at the end of a tech chief's apology"
+        },
+        "access": {
+          "easy": 1.0,
+          "medium": 1.0,
+          "hard": 0.0
+        },
+        "source": {
+          "title": "Meta AI chief Alexandr Wang apologises after calling humans 'so stupid' in leaked audio",
+          "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+          "published_date": "2026-12-30"
+        }
+      }
+    }
+  ],
+  "predicted": {
+    "sports_fan": 5.91,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 5.89
+  }
+}
